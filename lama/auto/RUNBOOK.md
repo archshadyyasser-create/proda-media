@@ -46,20 +46,16 @@ Reply to him in Egyptian Arabic. No emojis in posts.
   Hook shots: no dialogue; describe the visual event + one SFX + ambience, "No dialogue."
 - Uploading a frame: fetch the image from raw GitHub inside the page and drop it on the page with a synthetic DragEvent
   (DataTransfer with a File). Then pick it as Start.
-- DOWNLOAD (Shady approved on 15 Dec: Claude in Chrome may be used ONLY to download Flow clips; generate in the built-in browser):
-  Flow clips can't be fetched by curl (cookies + his IP). Use Claude in Chrome (his real Chrome saves straight to
-  C:\Users\shady\Downloads, no dialog): open https://flow.google.com/u/N/project/<id> in Chrome, right-click the clip
-  tile -> Download -> 720p, then device_stage_files from C:\Users\shady\Downloads. If the file still shows as
-  <uuid>.tmp after ~20 s, it is usually complete: ffprobe it via device_bash and stage the .tmp.
-  ACCOUNT NUMBERS DIFFER between the two browsers:
-    built-in u/0 info@proda-sa.com  = Chrome u/2
-    built-in u/1 arch.shady.yasser  = Chrome u/0
-    built-in u/2 shady.y.ksa        = Chrome u/1
-    built-in u/3 sh.yasser@proda-sa.com = NOT signed in to Chrome -> do NOT generate video there (it can't be downloaded);
-      use it only for free images.
-  Do not create projects, upload or type prompts in Chrome (auto mode blocks it; it is outside what Shady approved).
-  Credits refresh at different times per account (arch 03:50, shady.y.ksa 13:03; check the others in the avatar menu).
-  Spend each account's credits before ITS refresh time.
+- DOWNLOAD — built-in browser only (Shady, 15 Dec: "rely on your own browser always"; he must never have to click Save):
+  Flow's Download builds the clip as a blob in the page and clicks a hidden <a download>. In the built-in browser run
+  FLOW_JS_INSTALL from tools/lama/flow_pull.py (cancels that click, keeps the blob -> no Save dialog on his PC), then
+  right-click the clip tile -> Download (-> 720p if a submenu shows), run FLOW_JS_PREP, then FLOW_JS_CHUNK for each chunk
+  (~250 KB base64 each, ~18 per 5 s clip; each result is saved to a file) and rebuild with
+  `python3 tools/lama/flow_pull.py shots/sN.mp4 <chunk files in order>`. Check the byte count. Verified byte-exact 15 Dec.
+  Re-run FLOW_JS_INSTALL after every page navigation. Never use the Download menu without it installed.
+  All four accounts can be used for video (u/0 info@, u/1 arch, u/2 shady.y.ksa, u/3 sh.yasser@proda-sa.com).
+  Do not use Claude in Chrome. Credits refresh at different times per account (arch 03:50, shady.y.ksa 13:03; check
+  the others in the avatar menu): spend each account's credits before ITS refresh time.
 - Moving a frame image to another account: in the built-in browser, fetch the tile's /asb/...=s0 URL on the source
   account page, keep it as a dataURL in localStorage, open the target account's project and drop it on the
   composer's parent DIV with a synthetic DragEvent.
