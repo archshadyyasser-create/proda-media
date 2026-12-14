@@ -66,7 +66,7 @@ Reply to him in Egyptian Arabic. No emojis in posts.
   pass QA), save them to `lama/auto/out/<slug>/shots/` in the repo, set that idea's status to `prepped` with a note of
   which shots are done, and push. The next run finishes a `prepped` idea first (only the missing shots), then starts
   a new one, so one run can schedule two reels.
-- Never schedule two Lama reels on the same day; the extra reel takes the next free 20:30 slot.
+- Never schedule two Lama reels on the same day; an extra reel keeps its own slot from queue.json.
 
 ## 3. QA per shot — Shady wants ZERO mistakes in what Lama says and in lip sync
 - Omni often opens Lama's mouth ~0.3-0.6 s BEFORE the voice starts. Plot mouth vs voice (see LOG 15 Dec) and set the
@@ -119,7 +119,14 @@ Shady does not want money wasted. ElevenLabs Creator renews ~6 Jan 2027 (about 2
 - Save mp4 + cover to Shady's PC: `C:\Users\shady\Videos\PRODA Studio\02_Output\PRODA Lama Daily\<slug>\` (device_commit_files).
 
 ## 7. Schedule (Metricool, blogId 8132934, Asia/Riyadh)
-- Publish date: 2 days after the run, 20:30. If that day already has a feed reel at 20:30, use the next free day.
+- Publish date: the idea's `slot` in queue.json, 20:30 (story 20:35). Work on ideas in slot order (queue.json is sorted
+  by slot): first a `prepped` / `in_progress` one, else the earliest `todo` whose slot is at least 1 day ahead.
+  Slots were set on 15 Dec so that no Lama reel shares a day with another post about the same subject.
+- SAME-TOPIC RULE (Shady, 15 Dec: no repeating the same subject on the same day): before creating the posts, read
+  that day and the day before/after with getScheduledPosts. If any other post (any platform, LinkedIn included) is
+  about the same subject (e.g. lantern, crescent, tent/ghabga, restaurant facade, souq, majlis, horse/Founding Day
+  symbols, stage, deadline, booth), move this reel to the nearest day without that subject, and change the slot in
+  queue.json. The same post on several platforms the same day is fine; two different posts on one subject are not.
 - Post A: providers instagram + tiktok + youtube. instagramData {type REEL, isAiGenerated true}, tiktokData {title, isAigc true,
   privacyOption PUBLIC_TO_EVERYONE}, youtubeData {type short, title "<title_ar> | برودا #shorts", madeForKids false,
   isAiGeneratedContent true, category HOWTO_STYLE}, videoThumbnailUrl = cover. Caption: Saudi dialect 2–3 lines +

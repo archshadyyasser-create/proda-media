@@ -2,57 +2,6 @@
  "version": 1,
  "ideas": [
   {
-   "n": 1,
-   "slug": "ramadan-lantern-6m",
-   "pillar": "رمضان",
-   "title_ar": "فانوس بطول ٦ أمتار… من مصنعنا لمكانك",
-   "title_en": "A 6-meter lantern, from our factory to your venue",
-   "status": "scheduled",
-   "shots": [
-    {
-     "sec": 4,
-     "mode": "sfx",
-     "scene": "modern Riyadh mall atrium at night, a giant 6-meter traditional Ramadan lantern hangs from steel cables: octagonal gold-painted steel frame, laser-cut gold metal side panels with fine Islamic geometric patterns, onion dome with crescent finial, shoppers below (approved preview image)",
-     "action": "the lantern lights up from inside, patterned light spreads across the marble floor, shoppers look up",
-     "line_ar": null,
-     "sub_en": null
-    },
-    {
-     "sec": 5,
-     "mode": "sync",
-     "scene": "PRODA metal factory: Lama stands beside the lantern's upright octagonal steel frame, a CNC laser cutter cutting a gold metal sheet behind her, stacks of laser-cut gold panels on a rack",
-     "action": "Lama turns to camera and speaks while the laser cutter works behind her",
-     "line_ar": "هذا الفانوس بدأ ألواح معدن نقصّها بالليزر في مصنعنا",
-     "sub_en": "This lantern started as metal sheets we laser-cut in our factory"
-    },
-    {
-     "sec": 5,
-     "mode": "sync",
-     "scene": "same factory: workers fit laser-cut gold panels onto the frame and weld a seam with bright sparks, the onion dome waits on a pallet, Lama in the foreground",
-     "action": "sparks fly behind her, Lama speaks",
-     "line_ar": "لحام، دهان ذهبي، وإضاءة… كل شي عندنا",
-     "sub_en": "Welding, gold finish and lighting, all in-house"
-    },
-    {
-     "sec": 5,
-     "mode": "sync",
-     "scene": "mall atrium, Lama standing under the finished glowing lantern, shoppers passing",
-     "action": "Lama gestures up at the lantern and speaks",
-     "line_ar": "ونركّبه في مكانك قبل رمضان",
-     "sub_en": "And we install it at your venue before Ramadan"
-    },
-    {
-     "sec": 4,
-     "mode": "sync",
-     "scene": "close medium shot of Lama in the atrium, lantern bokeh behind",
-     "action": "Lama smiles and speaks",
-     "line_ar": "احجز قبل ٢٠ يناير",
-     "sub_en": "Book before 20 January"
-    }
-   ],
-   "note": "Produced manually 15 Dec. Reel: lama/auto/out/ramadan-lantern-6m/. Metricool 468590295 (IG/TT/YT 17 Dec 20:30) + story 468590357 (20:35). Voice: flow-native."
-  },
-  {
    "n": 2,
    "slug": "booth-3-mistakes",
    "pillar": "معارض",
@@ -101,57 +50,8 @@
      "sub_en": "Leave your booth to us, from idea to opening"
     }
    ],
-   "note": "15 Dec prep. Frames: Flow u/2 (shady.y.ksa) project c8ff9803-f630-4a2f-b7f8-01141f22dcb4 (close-medium frames: grey-booth wall, cramped white booth, empty-booth hook). Done: s1_hook.mp4 (4 s, booth lights dim — subtle, redo only if credits are left over). s3_candidate.mp4 (line 3 words PASS, lip sync doubtful: mouth seems to trail voice ~0.4 s; look closely, regenerate if it shows). TODO: shot 2 (first take failed lip sync, regenerate), shots 4 and 5."
-  },
-  {
-   "n": 3,
-   "slug": "founding-souq-office",
-   "pillar": "يوم التأسيس",
-   "title_ar": "سوق شعبي داخل مقر شركتك",
-   "title_en": "A heritage souq inside your headquarters",
-   "status": "todo",
-   "shots": [
-    {
-     "sec": 4,
-     "mode": "sfx",
-     "scene": "a plain modern office lobby",
-     "action": "the lobby transforms into a heritage souq: wooden stalls, lanterns and sadu fabrics appear, warm light",
-     "line_ar": null,
-     "sub_en": null
-    },
-    {
-     "sec": 5,
-     "mode": "sync",
-     "scene": "Lama in the heritage souq set inside the office lobby",
-     "action": "Lama speaks to camera",
-     "line_ar": "يوم التأسيس هالسنة يوافق ١٥ رمضان",
-     "sub_en": "Founding Day falls on 15 Ramadan this year"
-    },
-    {
-     "sec": 5,
-     "mode": "sync",
-     "scene": "Lama beside a wooden stall with traditional goods, employees browsing",
-     "action": "Lama gestures to the stalls and speaks",
-     "line_ar": "نحوّل مقر شركتك لسوق شعبي يعيشه موظفينك",
-     "sub_en": "We turn your HQ into a souq your staff can live"
-    },
-    {
-     "sec": 5,
-     "mode": "sync",
-     "scene": "close detail of dakakeen, lanterns and sadu pattern, Lama in frame",
-     "action": "Lama touches the carved wood and speaks",
-     "line_ar": "دكاكين وبسطات وتفاصيل تراثية… من مصنعنا",
-     "sub_en": "Stalls and heritage details, from our factory"
-    },
-    {
-     "sec": 4,
-     "mode": "sync",
-     "scene": "medium close shot of Lama in the souq",
-     "action": "Lama smiles and speaks",
-     "line_ar": "احجز باقتك قبل ٣١ يناير",
-     "sub_en": "Book your package before 31 January"
-    }
-   ]
+   "note": "15 Dec prep. Frames: Flow u/2 (shady.y.ksa) project c8ff9803-f630-4a2f-b7f8-01141f22dcb4 (close-medium frames: grey-booth wall, cramped white booth, empty-booth hook). Done: s1_hook.mp4 (4 s, booth lights dim — subtle, redo only if credits are left over). s3_candidate.mp4 (line 3 words PASS, lip sync doubtful: mouth seems to trail voice ~0.4 s; look closely, regenerate if it shows). TODO: shot 2 (first take failed lip sync, regenerate), shots 4 and 5.",
+   "slot": "2026-12-17"
   },
   {
    "n": 4,
@@ -201,57 +101,8 @@
      "line_ar": "أسرع جناح سويناه: ٢٤ ساعة تصنيع و٩ ساعات تركيب",
      "sub_en": "Our fastest: 24 hours to build, 9 hours to install"
     }
-   ]
-  },
-  {
-   "n": 5,
-   "slug": "ramadan-crescent-entrance",
-   "pillar": "رمضان",
-   "title_ar": "الهلال… أول شي يشوفه زوارك",
-   "title_en": "The crescent: the first thing your visitors see",
-   "status": "todo",
-   "shots": [
-    {
-     "sec": 4,
-     "mode": "sfx",
-     "scene": "mall entrance plaza at dusk, sky above",
-     "action": "a huge illuminated golden crescent descends slowly from the sky and settles above the entrance, soft dust and glow",
-     "line_ar": null,
-     "sub_en": null
-    },
-    {
-     "sec": 5,
-     "mode": "sync",
-     "scene": "Lama at the mall entrance under the glowing crescent",
-     "action": "Lama looks up then to camera and speaks",
-     "line_ar": "أول شي يشوفه زوارك في رمضان… الهلال",
-     "sub_en": "In Ramadan, the first thing visitors see: the crescent"
-    },
-    {
-     "sec": 5,
-     "mode": "sync",
-     "scene": "factory, Lama beside a crescent frame being fitted with LED strips",
-     "action": "Lama speaks while a worker fits lights",
-     "line_ar": "نصنعه بأي مقاس وتصميم في مصنعنا",
-     "sub_en": "Any size and design, made in our factory"
-    },
-    {
-     "sec": 5,
-     "mode": "sync",
-     "scene": "Lama in a hotel lobby with a crescent installation",
-     "action": "Lama speaks to camera",
-     "line_ar": "لمول، فندق، أو مقر شركتك",
-     "sub_en": "For a mall, a hotel or your HQ"
-    },
-    {
-     "sec": 4,
-     "mode": "sync",
-     "scene": "medium close shot of Lama at night with crescent bokeh",
-     "action": "Lama smiles and speaks",
-     "line_ar": "نركّبه قبل رمضان ونفكّه بعد العيد",
-     "sub_en": "Installed before Ramadan, removed after Eid"
-    }
-   ]
+   ],
+   "slot": "2026-12-18"
   },
   {
    "n": 6,
@@ -301,7 +152,8 @@
      "line_ar": "للمقرات، المعارض، والافتتاحات",
      "sub_en": "For HQs, exhibitions and openings"
     }
-   ]
+   ],
+   "slot": "2026-12-19"
   },
   {
    "n": 7,
@@ -351,107 +203,60 @@
      "line_ar": "كلمنا ونجهز لك المكان كامل",
      "sub_en": "Call us and we set up the whole space"
     }
-   ]
+   ],
+   "slot": "2026-12-20"
   },
   {
-   "n": 8,
-   "slug": "ramadan-restaurant-facade",
+   "n": 1,
+   "slug": "ramadan-lantern-6m",
    "pillar": "رمضان",
-   "title_ar": "واجهة مطعمك في رمضان",
-   "title_en": "Your restaurant facade for Ramadan",
-   "status": "todo",
+   "title_ar": "فانوس بطول ٦ أمتار… من مصنعنا لمكانك",
+   "title_en": "A 6-meter lantern, from our factory to your venue",
+   "status": "scheduled",
    "shots": [
     {
      "sec": 4,
      "mode": "sfx",
-     "scene": "night street, a plain restaurant facade",
-     "action": "golden arches and lanterns light up across the facade one by one, warm glow, passers-by turn to look",
+     "scene": "modern Riyadh mall atrium at night, a giant 6-meter traditional Ramadan lantern hangs from steel cables: octagonal gold-painted steel frame, laser-cut gold metal side panels with fine Islamic geometric patterns, onion dome with crescent finial, shoppers below (approved preview image)",
+     "action": "the lantern lights up from inside, patterned light spreads across the marble floor, shoppers look up",
      "line_ar": null,
      "sub_en": null
     },
     {
      "sec": 5,
      "mode": "sync",
-     "scene": "Lama in front of the plain restaurant facade in the evening",
-     "action": "Lama speaks to camera",
-     "line_ar": "الزبون يقرر من الواجهة… قبل لا يدخل",
-     "sub_en": "Guests decide at the facade, before they walk in"
+     "scene": "PRODA metal factory: Lama stands beside the lantern's upright octagonal steel frame, a CNC laser cutter cutting a gold metal sheet behind her, stacks of laser-cut gold panels on a rack",
+     "action": "Lama turns to camera and speaks while the laser cutter works behind her",
+     "line_ar": "هذا الفانوس بدأ ألواح معدن نقصّها بالليزر في مصنعنا",
+     "sub_en": "This lantern started as metal sheets we laser-cut in our factory"
     },
     {
      "sec": 5,
      "mode": "sync",
-     "scene": "Lama under a golden arch entrance with lanterns at night",
-     "action": "Lama gestures to the arch and speaks",
-     "line_ar": "أقواس ذهبية، فوانيس، وإضاءة دافية",
-     "sub_en": "Golden arches, lanterns and warm light"
+     "scene": "same factory: workers fit laser-cut gold panels onto the frame and weld a seam with bright sparks, the onion dome waits on a pallet, Lama in the foreground",
+     "action": "sparks fly behind her, Lama speaks",
+     "line_ar": "لحام، دهان ذهبي، وإضاءة… كل شي عندنا",
+     "sub_en": "Welding, gold finish and lighting, all in-house"
     },
     {
      "sec": 5,
      "mode": "sync",
-     "scene": "Lama at an outdoor suhoor seating area by the restaurant",
-     "action": "Lama speaks while guests sit behind",
-     "line_ar": "وجلسة سحور برّا تشد الناس",
-     "sub_en": "And an outdoor suhoor corner that draws people in"
+     "scene": "mall atrium, Lama standing under the finished glowing lantern, shoppers passing",
+     "action": "Lama gestures up at the lantern and speaks",
+     "line_ar": "ونركّبه في مكانك قبل رمضان",
+     "sub_en": "And we install it at your venue before Ramadan"
     },
     {
      "sec": 4,
      "mode": "sync",
-     "scene": "medium close shot of Lama at night",
+     "scene": "close medium shot of Lama in the atrium, lantern bokeh behind",
      "action": "Lama smiles and speaks",
-     "line_ar": "جهّز مطعمك قبل ٢٠ يناير",
-     "sub_en": "Get your restaurant ready before 20 January"
+     "line_ar": "احجز قبل ٢٠ يناير",
+     "sub_en": "Book before 20 January"
     }
-   ]
-  },
-  {
-   "n": 9,
-   "slug": "founding-horse",
-   "pillar": "يوم التأسيس",
-   "title_ar": "الخيل العربية… مجسم بطول ٣ أمتار",
-   "title_en": "The Arabian horse as a 3-meter sculpture",
-   "status": "todo",
-   "shots": [
-    {
-     "sec": 4,
-     "mode": "sfx",
-     "scene": "a desert plaza at golden hour, an Arabian horse galloping toward camera",
-     "action": "the horse rears and freezes into a gold sculpture with a burst of dust",
-     "line_ar": null,
-     "sub_en": null
-    },
-    {
-     "sec": 5,
-     "mode": "sync",
-     "scene": "factory, Lama beside a large carved foam horse",
-     "action": "Lama speaks to camera",
-     "line_ar": "الخيل العربية… من رموز يوم التأسيس",
-     "sub_en": "The Arabian horse, a Founding Day symbol"
-    },
-    {
-     "sec": 5,
-     "mode": "sync",
-     "scene": "paint booth, horse sculpture being finished, Lama in frame",
-     "action": "Lama speaks",
-     "line_ar": "ننحتها بالحجم اللي تبيه ونشطبها في مصنعنا",
-     "sub_en": "Carved to any size and finished in our factory"
-    },
-    {
-     "sec": 5,
-     "mode": "sync",
-     "scene": "public plaza with the gold horse sculpture and visitors taking photos, Lama beside it",
-     "action": "Lama gestures to visitors and speaks",
-     "line_ar": "وتصير نقطة التصوير في احتفالك",
-     "sub_en": "It becomes the photo spot of your celebration"
-    },
-    {
-     "sec": 4,
-     "mode": "sync",
-     "scene": "medium close shot of Lama in the plaza",
-     "action": "Lama smiles and speaks",
-     "line_ar": "احجز قبل ٣١ يناير",
-     "sub_en": "Book before 31 January"
-    }
-   ]
+   ],
+   "note": "Produced manually 15 Dec. Reel: lama/auto/out/ramadan-lantern-6m/. Metricool 468612480 (IG/TT/YT 21 Dec 20:30) + story 468612499 (20:35); moved from 17 Dec so it does not share a day with the LinkedIn 6 m lantern post. Voice: flow-native.",
+   "slot": "2026-12-21"
   },
   {
    "n": 10,
@@ -501,57 +306,8 @@
      "line_ar": "والباقي علينا… من التصميم للتركيب",
      "sub_en": "We handle the rest, from design to install"
     }
-   ]
-  },
-  {
-   "n": 11,
-   "slug": "ramadan-tent-corporate",
-   "pillar": "رمضان",
-   "title_ar": "غبقة شركتك علينا",
-   "title_en": "Your company ghabga, set up by us",
-   "status": "todo",
-   "shots": [
-    {
-     "sec": 4,
-     "mode": "sfx",
-     "scene": "an office courtyard at night with a large white tent, dark inside",
-     "action": "the tent lights switch on revealing a lantern-lit majlis inside",
-     "line_ar": null,
-     "sub_en": null
-    },
-    {
-     "sec": 5,
-     "mode": "sync",
-     "scene": "Lama inside the Ramadan tent with majlis seating",
-     "action": "Lama speaks to camera",
-     "line_ar": "خيمة رمضان داخل مقر شركتك",
-     "sub_en": "A Ramadan tent inside your headquarters"
-    },
-    {
-     "sec": 5,
-     "mode": "sync",
-     "scene": "Lama beside lanterns, carpets and a hospitality table",
-     "action": "Lama gestures and speaks",
-     "line_ar": "جلسات، فوانيس، سجاد، وضيافة",
-     "sub_en": "Seating, lanterns, carpets and hospitality"
-    },
-    {
-     "sec": 5,
-     "mode": "sync",
-     "scene": "employees gathering in the tent, Lama in foreground",
-     "action": "Lama speaks",
-     "line_ar": "للإفطار، السحور، أو الغبقة",
-     "sub_en": "For iftar, suhoor or ghabga"
-    },
-    {
-     "sec": 4,
-     "mode": "sync",
-     "scene": "medium close shot of Lama in the tent",
-     "action": "Lama smiles and speaks",
-     "line_ar": "جاهزة على يومك… من مصنعنا ومخزوننا",
-     "sub_en": "Ready on your day, from our factory and stock"
-    }
-   ]
+   ],
+   "slot": "2026-12-22"
   },
   {
    "n": 12,
@@ -601,57 +357,8 @@
      "line_ar": "صمّم معنا… ونصنّعه لك",
      "sub_en": "Design it with us, we build it for you"
     }
-   ]
-  },
-  {
-   "n": 13,
-   "slug": "najdi-majlis",
-   "pillar": "يوم التأسيس",
-   "title_ar": "مجلس نجدي داخل مقرك",
-   "title_en": "A Najdi majlis inside your headquarters",
-   "status": "todo",
-   "shots": [
-    {
-     "sec": 4,
-     "mode": "sfx",
-     "scene": "closed carved wooden double doors in a modern hall",
-     "action": "the doors swing open revealing a Najdi majlis with sadu cushions, steam rising from a dallah",
-     "line_ar": null,
-     "sub_en": null
-    },
-    {
-     "sec": 5,
-     "mode": "sync",
-     "scene": "Lama sitting in the Najdi majlis",
-     "action": "Lama speaks to camera",
-     "line_ar": "مجلس نجدي كامل… داخل مقر شركتك",
-     "sub_en": "A full Najdi majlis inside your HQ"
-    },
-    {
-     "sec": 5,
-     "mode": "sync",
-     "scene": "Lama holding a dallah beside finjan cups, sadu patterns around",
-     "action": "Lama pours coffee and speaks",
-     "line_ar": "جلسات سدو، دلال، وإضاءة دافية",
-     "sub_en": "Sadu seating, dallahs and warm light"
-    },
-    {
-     "sec": 5,
-     "mode": "sync",
-     "scene": "guests being welcomed into the majlis, Lama in foreground",
-     "action": "Lama speaks",
-     "line_ar": "لاستقبال ضيوفك في يوم التأسيس",
-     "sub_en": "To welcome your guests on Founding Day"
-    },
-    {
-     "sec": 4,
-     "mode": "sync",
-     "scene": "medium close shot of Lama in the majlis",
-     "action": "Lama smiles and speaks",
-     "line_ar": "احجز باقتك قبل ٣١ يناير",
-     "sub_en": "Book your package before 31 January"
-    }
-   ]
+   ],
+   "slot": "2026-12-23"
   },
   {
    "n": 14,
@@ -701,7 +408,8 @@
      "line_ar": "نصممه ونركّبه قبل رمضان",
      "sub_en": "Designed and installed before Ramadan"
     }
-   ]
+   ],
+   "slot": "2026-12-25"
   },
   {
    "n": 15,
@@ -751,7 +459,8 @@
      "line_ar": "قول لنا وين ومتى… ونختار لك الأنسب",
      "sub_en": "Tell us where and when, we pick the right one"
     }
-   ]
+   ],
+   "slot": "2026-12-26"
   },
   {
    "n": 16,
@@ -801,57 +510,8 @@
      "line_ar": "والصبح… جناحك جاهز لزواره",
      "sub_en": "By morning, your booth is ready for visitors"
     }
-   ]
-  },
-  {
-   "n": 17,
-   "slug": "ramadan-deadline",
-   "pillar": "رمضان",
-   "title_ar": "آخر موعد لحجز ديكور رمضان: ٢٠ يناير",
-   "title_en": "Ramadan decor booking deadline: 20 January",
-   "status": "todo",
-   "shots": [
-    {
-     "sec": 4,
-     "mode": "sfx",
-     "scene": "factory at full production, lanterns and crescents lined up",
-     "action": "fast camera push through the busy factory, sparks and gold dust",
-     "line_ar": null,
-     "sub_en": null
-    },
-    {
-     "sec": 5,
-     "mode": "sync",
-     "scene": "Lama in the busy factory",
-     "action": "Lama speaks to camera",
-     "line_ar": "جداول التصنيع لرمضان قاعدة تمتلي",
-     "sub_en": "Our Ramadan production schedule is filling up"
-    },
-    {
-     "sec": 5,
-     "mode": "sync",
-     "scene": "Lama beside rows of finished lanterns",
-     "action": "Lama speaks",
-     "line_ar": "آخر موعد للحجز: ٢٠ يناير",
-     "sub_en": "Booking deadline: 20 January"
-    },
-    {
-     "sec": 5,
-     "mode": "sync",
-     "scene": "Lama next to a crescent, a tent and a facade arch",
-     "action": "Lama gestures and speaks",
-     "line_ar": "فوانيس، أهلّة، خيام، وواجهات",
-     "sub_en": "Lanterns, crescents, tents and facades"
-    },
-    {
-     "sec": 4,
-     "mode": "sync",
-     "scene": "medium close shot of Lama",
-     "action": "Lama smiles and speaks",
-     "line_ar": "كلمنا اليوم على الواتساب",
-     "sub_en": "Message us on WhatsApp today"
-    }
-   ]
+   ],
+   "slot": "2026-12-27"
   },
   {
    "n": 18,
@@ -901,57 +561,8 @@
      "line_ar": "برودا آركيتكتس… نفس الجودة",
      "sub_en": "PRODA Architects, the same quality"
     }
-   ]
-  },
-  {
-   "n": 19,
-   "slug": "gov-stage-founding",
-   "pillar": "يوم التأسيس",
-   "title_ar": "منصة احتفال تليق بجهتك",
-   "title_en": "A celebration stage worthy of your entity",
-   "status": "todo",
-   "shots": [
-    {
-     "sec": 4,
-     "mode": "sfx",
-     "scene": "a dark formal event hall with a stage",
-     "action": "stage lights sweep on and an LED wall glows with an abstract heritage pattern, no text",
-     "line_ar": null,
-     "sub_en": null
-    },
-    {
-     "sec": 5,
-     "mode": "sync",
-     "scene": "Lama on the formal stage",
-     "action": "Lama speaks to camera",
-     "line_ar": "منصة احتفال تليق بجهتك",
-     "sub_en": "A celebration stage worthy of your entity"
-    },
-    {
-     "sec": 5,
-     "mode": "sync",
-     "scene": "Lama beside a heritage backdrop with carved patterns",
-     "action": "Lama gestures and speaks",
-     "line_ar": "خلفية تراثية، إضاءة، وصوت",
-     "sub_en": "Heritage backdrop, lighting and sound"
-    },
-    {
-     "sec": 5,
-     "mode": "sync",
-     "scene": "Lama in the hall with guests seated",
-     "action": "Lama speaks",
-     "line_ar": "بما يتوافق مع الهوية الرسمية ليوم التأسيس",
-     "sub_en": "In line with the official Founding Day identity"
-    },
-    {
-     "sec": 4,
-     "mode": "sync",
-     "scene": "medium close shot of Lama by the stage",
-     "action": "Lama smiles and speaks",
-     "line_ar": "تصميم وتنفيذ برودا",
-     "sub_en": "Designed and delivered by PRODA"
-    }
-   ]
+   ],
+   "slot": "2026-12-28"
   },
   {
    "n": 20,
@@ -1001,7 +612,416 @@
      "line_ar": "خلّ افتتاحك يتصور… ويتشارك",
      "sub_en": "Make your opening the one everyone shares"
     }
-   ]
+   ],
+   "slot": "2026-12-29"
+  },
+  {
+   "n": 19,
+   "slug": "gov-stage-founding",
+   "pillar": "يوم التأسيس",
+   "title_ar": "منصة احتفال تليق بجهتك",
+   "title_en": "A celebration stage worthy of your entity",
+   "status": "todo",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "a dark formal event hall with a stage",
+     "action": "stage lights sweep on and an LED wall glows with an abstract heritage pattern, no text",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama on the formal stage",
+     "action": "Lama speaks to camera",
+     "line_ar": "منصة احتفال تليق بجهتك",
+     "sub_en": "A celebration stage worthy of your entity"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama beside a heritage backdrop with carved patterns",
+     "action": "Lama gestures and speaks",
+     "line_ar": "خلفية تراثية، إضاءة، وصوت",
+     "sub_en": "Heritage backdrop, lighting and sound"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama in the hall with guests seated",
+     "action": "Lama speaks",
+     "line_ar": "بما يتوافق مع الهوية الرسمية ليوم التأسيس",
+     "sub_en": "In line with the official Founding Day identity"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close shot of Lama by the stage",
+     "action": "Lama smiles and speaks",
+     "line_ar": "تصميم وتنفيذ برودا",
+     "sub_en": "Designed and delivered by PRODA"
+    }
+   ],
+   "slot": "2026-12-31"
+  },
+  {
+   "n": 8,
+   "slug": "ramadan-restaurant-facade",
+   "pillar": "رمضان",
+   "title_ar": "واجهة مطعمك في رمضان",
+   "title_en": "Your restaurant facade for Ramadan",
+   "status": "todo",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "night street, a plain restaurant facade",
+     "action": "golden arches and lanterns light up across the facade one by one, warm glow, passers-by turn to look",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama in front of the plain restaurant facade in the evening",
+     "action": "Lama speaks to camera",
+     "line_ar": "الزبون يقرر من الواجهة… قبل لا يدخل",
+     "sub_en": "Guests decide at the facade, before they walk in"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama under a golden arch entrance with lanterns at night",
+     "action": "Lama gestures to the arch and speaks",
+     "line_ar": "أقواس ذهبية، فوانيس، وإضاءة دافية",
+     "sub_en": "Golden arches, lanterns and warm light"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama at an outdoor suhoor seating area by the restaurant",
+     "action": "Lama speaks while guests sit behind",
+     "line_ar": "وجلسة سحور برّا تشد الناس",
+     "sub_en": "And an outdoor suhoor corner that draws people in"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close shot of Lama at night",
+     "action": "Lama smiles and speaks",
+     "line_ar": "جهّز مطعمك قبل ٢٠ يناير",
+     "sub_en": "Get your restaurant ready before 20 January"
+    }
+   ],
+   "slot": "2027-01-04"
+  },
+  {
+   "n": 3,
+   "slug": "founding-souq-office",
+   "pillar": "يوم التأسيس",
+   "title_ar": "سوق شعبي داخل مقر شركتك",
+   "title_en": "A heritage souq inside your headquarters",
+   "status": "todo",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "a plain modern office lobby",
+     "action": "the lobby transforms into a heritage souq: wooden stalls, lanterns and sadu fabrics appear, warm light",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama in the heritage souq set inside the office lobby",
+     "action": "Lama speaks to camera",
+     "line_ar": "يوم التأسيس هالسنة يوافق ١٥ رمضان",
+     "sub_en": "Founding Day falls on 15 Ramadan this year"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama beside a wooden stall with traditional goods, employees browsing",
+     "action": "Lama gestures to the stalls and speaks",
+     "line_ar": "نحوّل مقر شركتك لسوق شعبي يعيشه موظفينك",
+     "sub_en": "We turn your HQ into a souq your staff can live"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "close detail of dakakeen, lanterns and sadu pattern, Lama in frame",
+     "action": "Lama touches the carved wood and speaks",
+     "line_ar": "دكاكين وبسطات وتفاصيل تراثية… من مصنعنا",
+     "sub_en": "Stalls and heritage details, from our factory"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close shot of Lama in the souq",
+     "action": "Lama smiles and speaks",
+     "line_ar": "احجز باقتك قبل ٣١ يناير",
+     "sub_en": "Book your package before 31 January"
+    }
+   ],
+   "slot": "2027-01-07"
+  },
+  {
+   "n": 5,
+   "slug": "ramadan-crescent-entrance",
+   "pillar": "رمضان",
+   "title_ar": "الهلال… أول شي يشوفه زوارك",
+   "title_en": "The crescent: the first thing your visitors see",
+   "status": "todo",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "mall entrance plaza at dusk, sky above",
+     "action": "a huge illuminated golden crescent descends slowly from the sky and settles above the entrance, soft dust and glow",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama at the mall entrance under the glowing crescent",
+     "action": "Lama looks up then to camera and speaks",
+     "line_ar": "أول شي يشوفه زوارك في رمضان… الهلال",
+     "sub_en": "In Ramadan, the first thing visitors see: the crescent"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "factory, Lama beside a crescent frame being fitted with LED strips",
+     "action": "Lama speaks while a worker fits lights",
+     "line_ar": "نصنعه بأي مقاس وتصميم في مصنعنا",
+     "sub_en": "Any size and design, made in our factory"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama in a hotel lobby with a crescent installation",
+     "action": "Lama speaks to camera",
+     "line_ar": "لمول، فندق، أو مقر شركتك",
+     "sub_en": "For a mall, a hotel or your HQ"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close shot of Lama at night with crescent bokeh",
+     "action": "Lama smiles and speaks",
+     "line_ar": "نركّبه قبل رمضان ونفكّه بعد العيد",
+     "sub_en": "Installed before Ramadan, removed after Eid"
+    }
+   ],
+   "slot": "2027-01-08"
+  },
+  {
+   "n": 9,
+   "slug": "founding-horse",
+   "pillar": "يوم التأسيس",
+   "title_ar": "الخيل العربية… مجسم بطول ٣ أمتار",
+   "title_en": "The Arabian horse as a 3-meter sculpture",
+   "status": "todo",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "a desert plaza at golden hour, an Arabian horse galloping toward camera",
+     "action": "the horse rears and freezes into a gold sculpture with a burst of dust",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "factory, Lama beside a large carved foam horse",
+     "action": "Lama speaks to camera",
+     "line_ar": "الخيل العربية… من رموز يوم التأسيس",
+     "sub_en": "The Arabian horse, a Founding Day symbol"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "paint booth, horse sculpture being finished, Lama in frame",
+     "action": "Lama speaks",
+     "line_ar": "ننحتها بالحجم اللي تبيه ونشطبها في مصنعنا",
+     "sub_en": "Carved to any size and finished in our factory"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "public plaza with the gold horse sculpture and visitors taking photos, Lama beside it",
+     "action": "Lama gestures to visitors and speaks",
+     "line_ar": "وتصير نقطة التصوير في احتفالك",
+     "sub_en": "It becomes the photo spot of your celebration"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close shot of Lama in the plaza",
+     "action": "Lama smiles and speaks",
+     "line_ar": "احجز قبل ٣١ يناير",
+     "sub_en": "Book before 31 January"
+    }
+   ],
+   "slot": "2027-01-09"
+  },
+  {
+   "n": 11,
+   "slug": "ramadan-tent-corporate",
+   "pillar": "رمضان",
+   "title_ar": "غبقة شركتك علينا",
+   "title_en": "Your company ghabga, set up by us",
+   "status": "todo",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "an office courtyard at night with a large white tent, dark inside",
+     "action": "the tent lights switch on revealing a lantern-lit majlis inside",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama inside the Ramadan tent with majlis seating",
+     "action": "Lama speaks to camera",
+     "line_ar": "خيمة رمضان داخل مقر شركتك",
+     "sub_en": "A Ramadan tent inside your headquarters"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama beside lanterns, carpets and a hospitality table",
+     "action": "Lama gestures and speaks",
+     "line_ar": "جلسات، فوانيس، سجاد، وضيافة",
+     "sub_en": "Seating, lanterns, carpets and hospitality"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "employees gathering in the tent, Lama in foreground",
+     "action": "Lama speaks",
+     "line_ar": "للإفطار، السحور، أو الغبقة",
+     "sub_en": "For iftar, suhoor or ghabga"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close shot of Lama in the tent",
+     "action": "Lama smiles and speaks",
+     "line_ar": "جاهزة على يومك… من مصنعنا ومخزوننا",
+     "sub_en": "Ready on your day, from our factory and stock"
+    }
+   ],
+   "slot": "2027-01-10"
+  },
+  {
+   "n": 13,
+   "slug": "najdi-majlis",
+   "pillar": "يوم التأسيس",
+   "title_ar": "مجلس نجدي داخل مقرك",
+   "title_en": "A Najdi majlis inside your headquarters",
+   "status": "todo",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "closed carved wooden double doors in a modern hall",
+     "action": "the doors swing open revealing a Najdi majlis with sadu cushions, steam rising from a dallah",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama sitting in the Najdi majlis",
+     "action": "Lama speaks to camera",
+     "line_ar": "مجلس نجدي كامل… داخل مقر شركتك",
+     "sub_en": "A full Najdi majlis inside your HQ"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama holding a dallah beside finjan cups, sadu patterns around",
+     "action": "Lama pours coffee and speaks",
+     "line_ar": "جلسات سدو، دلال، وإضاءة دافية",
+     "sub_en": "Sadu seating, dallahs and warm light"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "guests being welcomed into the majlis, Lama in foreground",
+     "action": "Lama speaks",
+     "line_ar": "لاستقبال ضيوفك في يوم التأسيس",
+     "sub_en": "To welcome your guests on Founding Day"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close shot of Lama in the majlis",
+     "action": "Lama smiles and speaks",
+     "line_ar": "احجز باقتك قبل ٣١ يناير",
+     "sub_en": "Book your package before 31 January"
+    }
+   ],
+   "slot": "2027-01-11"
+  },
+  {
+   "n": 17,
+   "slug": "ramadan-deadline",
+   "pillar": "رمضان",
+   "title_ar": "آخر موعد لحجز ديكور رمضان: ٢٠ يناير",
+   "title_en": "Ramadan decor booking deadline: 20 January",
+   "status": "todo",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "factory at full production, lanterns and crescents lined up",
+     "action": "fast camera push through the busy factory, sparks and gold dust",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama in the busy factory",
+     "action": "Lama speaks to camera",
+     "line_ar": "جداول التصنيع لرمضان قاعدة تمتلي",
+     "sub_en": "Our Ramadan production schedule is filling up"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama beside rows of finished lanterns",
+     "action": "Lama speaks",
+     "line_ar": "آخر موعد للحجز: ٢٠ يناير",
+     "sub_en": "Booking deadline: 20 January"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama next to a crescent, a tent and a facade arch",
+     "action": "Lama gestures and speaks",
+     "line_ar": "فوانيس، أهلّة، خيام، وواجهات",
+     "sub_en": "Lanterns, crescents, tents and facades"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close shot of Lama",
+     "action": "Lama smiles and speaks",
+     "line_ar": "كلمنا اليوم على الواتساب",
+     "sub_en": "Message us on WhatsApp today"
+    }
+   ],
+   "slot": "2027-01-12"
   }
  ]
 }
