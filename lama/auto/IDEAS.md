@@ -5,9 +5,9 @@
 ## 1. فانوس بطول ٦ أمتار… من مصنعنا لمكانك
 *A 6-meter lantern, from our factory to your venue*  ·  رمضان
 
-1. افتتاحية (4 ث، صوت فقط): the lantern is lowered into place and its lights flick on, warm glow fills the atrium
-2. (5 ث) لمى: «هذا الفانوس بدأ بلوك فوم هنا في مصنعنا»
-3. (5 ث) لمى: «نحت، تذهيب، وإضاءة… كل شي عندنا»
+1. افتتاحية (4 ث، صوت فقط): the lantern lights up from inside, patterned light spreads across the marble floor, shoppers look up
+2. (5 ث) لمى: «هذا الفانوس بدأ ألواح معدن نقصّها بالليزر في مصنعنا»
+3. (5 ث) لمى: «لحام، دهان ذهبي، وإضاءة… كل شي عندنا»
 4. (5 ث) لمى: «ونركّبه في مكانك قبل رمضان»
 5. (4 ث) لمى: «احجز قبل ٢٠ يناير»
 

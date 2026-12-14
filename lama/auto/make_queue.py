@@ -4,9 +4,9 @@ import json
 H = 'sfx'; S = 'sync'
 IDEAS = [
  ('ramadan-lantern-6m', 'رمضان', 'فانوس بطول ٦ أمتار… من مصنعنا لمكانك', 'A 6-meter lantern, from our factory to your venue', [
-  (4, H, 'mall atrium at night, a giant golden Ramadan lantern hanging from a crane cable', 'the lantern is lowered into place and its lights flick on, warm glow fills the atrium', None, None),
-  (5, S, 'PRODA factory, Lama beside a half-carved white foam lantern, workers carving behind', 'Lama turns to camera and speaks', 'هذا الفانوس بدأ بلوك فوم هنا في مصنعنا', 'This lantern started as a foam block in our factory'),
-  (5, S, 'paint booth, Lama beside the lantern while a worker gilds it gold', 'gold mist in the light, Lama speaks', 'نحت، تذهيب، وإضاءة… كل شي عندنا', 'Carving, gilding and lighting, all in-house'),
+  (4, H, 'modern Riyadh mall atrium at night, a giant 6-meter traditional Ramadan lantern hangs from steel cables: octagonal gold-painted steel frame, laser-cut gold metal side panels with fine Islamic geometric patterns, onion dome with crescent finial, shoppers below (approved preview image)', 'the lantern lights up from inside, patterned light spreads across the marble floor, shoppers look up', None, None),
+  (5, S, 'PRODA metal factory: Lama stands beside the lantern\'s upright octagonal steel frame, a CNC laser cutter cutting a gold metal sheet behind her, stacks of laser-cut gold panels on a rack', 'Lama turns to camera and speaks while the laser cutter works behind her', 'هذا الفانوس بدأ ألواح معدن نقصّها بالليزر في مصنعنا', 'This lantern started as metal sheets we laser-cut in our factory'),
+  (5, S, 'same factory: workers fit laser-cut gold panels onto the frame and weld a seam with bright sparks, the onion dome waits on a pallet, Lama in the foreground', 'sparks fly behind her, Lama speaks', 'لحام، دهان ذهبي، وإضاءة… كل شي عندنا', 'Welding, gold finish and lighting, all in-house'),
   (5, S, 'mall atrium, Lama standing under the finished glowing lantern, shoppers passing', 'Lama gestures up at the lantern and speaks', 'ونركّبه في مكانك قبل رمضان', 'And we install it at your venue before Ramadan'),
   (4, S, 'close medium shot of Lama in the atrium, lantern bokeh behind', 'Lama smiles and speaks', 'احجز قبل ٢٠ يناير', 'Book before 20 January')]),
  ('booth-3-mistakes', 'معارض', '٣ أخطاء تخرب بوثك في المعرض', '3 mistakes that ruin your exhibition booth', [

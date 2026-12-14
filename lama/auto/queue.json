@@ -12,26 +12,26 @@
     {
      "sec": 4,
      "mode": "sfx",
-     "scene": "mall atrium at night, a giant golden Ramadan lantern hanging from a crane cable",
-     "action": "the lantern is lowered into place and its lights flick on, warm glow fills the atrium",
+     "scene": "modern Riyadh mall atrium at night, a giant 6-meter traditional Ramadan lantern hangs from steel cables: octagonal gold-painted steel frame, laser-cut gold metal side panels with fine Islamic geometric patterns, onion dome with crescent finial, shoppers below (approved preview image)",
+     "action": "the lantern lights up from inside, patterned light spreads across the marble floor, shoppers look up",
      "line_ar": null,
      "sub_en": null
     },
     {
      "sec": 5,
      "mode": "sync",
-     "scene": "PRODA factory, Lama beside a half-carved white foam lantern, workers carving behind",
-     "action": "Lama turns to camera and speaks",
-     "line_ar": "هذا الفانوس بدأ بلوك فوم هنا في مصنعنا",
-     "sub_en": "This lantern started as a foam block in our factory"
+     "scene": "PRODA metal factory: Lama stands beside the lantern's upright octagonal steel frame, a CNC laser cutter cutting a gold metal sheet behind her, stacks of laser-cut gold panels on a rack",
+     "action": "Lama turns to camera and speaks while the laser cutter works behind her",
+     "line_ar": "هذا الفانوس بدأ ألواح معدن نقصّها بالليزر في مصنعنا",
+     "sub_en": "This lantern started as metal sheets we laser-cut in our factory"
     },
     {
      "sec": 5,
      "mode": "sync",
-     "scene": "paint booth, Lama beside the lantern while a worker gilds it gold",
-     "action": "gold mist in the light, Lama speaks",
-     "line_ar": "نحت، تذهيب، وإضاءة… كل شي عندنا",
-     "sub_en": "Carving, gilding and lighting, all in-house"
+     "scene": "same factory: workers fit laser-cut gold panels onto the frame and weld a seam with bright sparks, the onion dome waits on a pallet, Lama in the foreground",
+     "action": "sparks fly behind her, Lama speaks",
+     "line_ar": "لحام، دهان ذهبي، وإضاءة… كل شي عندنا",
+     "sub_en": "Welding, gold finish and lighting, all in-house"
     },
     {
      "sec": 5,

@@ -16,6 +16,11 @@ Reply to him in Egyptian Arabic. No emojis in posts.
   fastest booth 24 h build + 9 h install, a 7-m chair for a mall opening); Lama is a digital host — never present her as a real employee.
 
 ## 1. Start frames (images)
+- Idea 1 (ramadan-lantern-6m): Shady approved the lantern look on 15 Dec. Its two approved images are in Flow
+  /u/0/ project d76dd95e-cc46-4487-ada8-3cb6702ac971 (edit ids ce641774-d949-400d-a846-e69166e1cf93 = mall atrium,
+  59ac0be8-8c09-4073-9e9c-edb4840c6ca9 = factory frame + laser cutter). Use the mall one as the hook start frame and keep
+  the same lantern design in every shot.
+- Flow images (Nano Banana 3) cost 0 credits.
 - Lama refs: `lama/ref/lama_face.png`, `lama/ref/lama_full.png` (long dark wavy hair, no hijab, open black abaya-style
   long coat over a cream top and cream trousers). Keep her identical in every frame.
 - Make one 9:16 start frame per shot in Flow (Nano Banana image, uses the refs as ingredients) on account u/1 or u/2.
@@ -25,11 +30,11 @@ Reply to him in Egyptian Arabic. No emojis in posts.
 
 ## 2. Video in Flow
 - Domain is now https://flow.google.com (old labs.google redirects). Accounts in the built-in browser:
-  `/u/1/` arch.shady.yasser@gmail.com and `/u/2/` shady.y.ksa@gmail.com work. `/u/0/` info@proda-sa.com and
-  `/u/3/` sh.yasser@proda-sa.com currently ask "Verify it's you" (password) — skip them; never type a password.
-  If they work again, use them too.
+  all four work (Shady re-signed u/0 and u/3 on 15 Dec): `/u/0/` info@proda-sa.com, `/u/1/` arch.shady.yasser,
+  `/u/2/` shady.y.ksa, `/u/3/` sh.yasser@proda-sa.com = 200 credits/day. If one asks "Verify it's you", skip it
+  (never type a password) and tell Shady in one line.
 - Free plan: 50 credits/day per account. Omni Flash 720p = 3 credits/s (4 s = 12, 5 s = 15, 6 s = 18).
-  A reel is ~23 s = ~69 credits; keep the rest for 1–2 retakes. Flow blocks free generations ~17:00–20:00 Riyadh.
+  A reel is ~23 s = ~69 credits; the rest is for retakes (regenerate freely until every shot passes QA). Flow blocks free generations ~17:00–20:00 Riyadh.
 - Mode: Frames (Start = the shot's frame), 9:16, Omni Flash, duration = shot `sec`.
 - Prompt template (English, see the veo-prompts skill):
   `Single continuous unbroken shot, no scene cuts. Locked-off static camera on a tripod: framing stays exactly as in the
@@ -46,9 +51,21 @@ Reply to him in Egyptian Arabic. No emojis in posts.
   `https://flow-content.google/video/<id>?Expires=…&KeyName=…&Signature=…` URL (unescape `\u003d`→`=`, `\u0026`→`&`)
   → `curl -o shots/sN.mp4 "<url>"` in the cloud workspace. Verified working 15 Dec 2026.
 
-## 3. QA per shot (redo while credits remain)
-- Contact sheet of 4 frames per shot; check face/outfit consistency, hands, no text/subtitles, no camera push/warp.
-- `faster-whisper` (medium, ar) on each dialogue shot: every word of `line_ar` must be heard. Note where speech starts/ends.
+## 3. QA per shot — Shady wants ZERO mistakes in what Lama says and in lip sync
+Run on every dialogue shot BEFORE using it, and again on the final reel:
+- `python3 tools/lama/check_speech.py shots/sN.mp4 "<line_ar>"` (setup lines are in its header).
+  It whispers the clip, matches every scripted word (dialect spelling tolerated), and scores lip sync.
+- FAIL on words = regenerate the shot (change nothing in the line; add "says every word clearly" and slow the pace).
+- FAIL on lip sync = make a mouth contact sheet at the word times (ffmpeg fps=6 crop on her face, tile) and LOOK.
+  If the mouth visibly does not match the words, or she talks while turned away, regenerate. Only a measurement
+  artifact (face too small/turned with closed mouth) may pass, and you must say why in LOG.md.
+- Prompts must keep her face clear: medium shot, facing camera, face at least ~1/6 of frame height, no turning away
+  while she speaks, no hands over the mouth. She starts speaking within 0.3 s and stops with closed lips.
+- Also check: face/outfit identical to the refs, correct hands, no text/subtitles/logos in the frame, no camera push/warp,
+  no Christmas look, the object is physically believable (a lantern is laser-cut metal or CNC wood, not foam; a big
+  sculpture is foam + fiberglass).
+- After the voice changer (step 4) run check_speech.py again with `--audio` on the converted track for each shot.
+- Final reel: whisper the whole file and compare to all lines in order; look at a frame at every subtitle cue.
 
 ## 4. Voice
 - Cut the dialogue of all sync shots onto one track aligned to the edit (same in/len as the spec), export dialog_native.wav.
