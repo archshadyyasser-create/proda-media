@@ -7,7 +7,7 @@
    "pillar": "رمضان",
    "title_ar": "فانوس بطول ٦ أمتار… من مصنعنا لمكانك",
    "title_en": "A 6-meter lantern, from our factory to your venue",
-   "status": "todo",
+   "status": "manual_in_progress",
    "shots": [
     {
      "sec": 4,
@@ -49,7 +49,8 @@
      "line_ar": "احجز قبل ٢٠ يناير",
      "sub_en": "Book before 20 January"
     }
-   ]
+   ],
+   "note": "being produced in the chat session on 15 Dec 01:30 with u/0 + u/3 credits; scheduled runs must skip it"
   },
   {
    "n": 2,

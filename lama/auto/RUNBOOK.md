@@ -6,7 +6,8 @@ Reply to him in Egyptian Arabic. No emojis in posts.
 
 ## 0. Start
 - Clone: `git clone https://github.com/archshadyyasser-create/proda-media && cd proda-media` (push with `git -c push.negotiate=true push origin main`).
-- Pick the first idea in `lama/auto/queue.json` with status `todo` (or `in_progress` from a failed run, resume it).
+- Pick the first idea in `lama/auto/queue.json` with status `todo` (or `in_progress` from a failed run / `prepped` from yesterday's leftover credits — resume those first).
+  Skip any status starting with `manual` (a chat session is producing it).
   Set it `in_progress`, commit. If fewer than 5 `todo` ideas remain, write 10 new ones in the same format
   (edit `make_queue.py`, rerun) — new angles: exhibitions, sculptures, Ramadan (deadline 20 Jan), Founding Day
   (15 Ramadan, deadline 31 Jan), furniture rental (~4,000 pieces), PRODA Architects interiors, tips/FAQ.
@@ -50,6 +51,14 @@ Reply to him in Egyptian Arabic. No emojis in posts.
   `read_network_requests` urlPattern `as29s` → read the last one's body by requestId → take the
   `https://flow-content.google/video/<id>?Expires=…&KeyName=…&Signature=…` URL (unescape `\u003d`→`=`, `\u0026`→`&`)
   → `curl -o shots/sN.mp4 "<url>"` in the cloud workspace. Verified working 15 Dec 2026.
+
+## 2b. Use ALL the credits, every day (Shady's rule, 15 Dec)
+- Credits that are not used before the daily refresh are lost. After today's reel passes QA and is scheduled, keep
+  going on every account that still has >= 12 credits: produce the shots of the NEXT `todo` idea (frames + clips that
+  pass QA), save them to `lama/auto/out/<slug>/shots/` in the repo, set that idea's status to `prepped` with a note of
+  which shots are done, and push. The next run finishes a `prepped` idea first (only the missing shots), then starts
+  a new one, so one run can schedule two reels.
+- Never schedule two Lama reels on the same day; the extra reel takes the next free 20:30 slot.
 
 ## 3. QA per shot — Shady wants ZERO mistakes in what Lama says and in lip sync
 Run on every dialogue shot BEFORE using it, and again on the final reel:
