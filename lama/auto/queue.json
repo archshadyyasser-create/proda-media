@@ -58,7 +58,7 @@
    "pillar": "معارض",
    "title_ar": "٣ أخطاء تخرب بوثك في المعرض",
    "title_en": "3 mistakes that ruin your exhibition booth",
-   "status": "todo",
+   "status": "prepped",
    "shots": [
     {
      "sec": 4,
@@ -100,7 +100,8 @@
      "line_ar": "خلّ بوثك علينا… من الفكرة للافتتاح",
      "sub_en": "Leave your booth to us, from idea to opening"
     }
-   ]
+   ],
+   "note": "15 Dec prep. Frames: Flow u/2 (shady.y.ksa) project c8ff9803-f630-4a2f-b7f8-01141f22dcb4 (close-medium frames: grey-booth wall, cramped white booth, empty-booth hook). Done: s1_hook.mp4 (4 s, booth lights dim — subtle, redo only if credits are left over). s3_candidate.mp4 (line 3 words PASS, lip sync doubtful: mouth seems to trail voice ~0.4 s; look closely, regenerate if it shows). TODO: shot 2 (first take failed lip sync, regenerate), shots 4 and 5."
   },
   {
    "n": 3,
