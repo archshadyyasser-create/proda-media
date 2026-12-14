@@ -17,7 +17,10 @@ to /tmp/face_landmarker.task
 """
 import sys, re, subprocess, numpy as np
 
+NUMS = {'20': 'عشرين', '٢٠': 'عشرين', '10': 'عشره', '15': 'خمسطعش', '30': 'ثلاثين', '1': 'واحد', '2': 'اثنين', '3': 'ثلاث'}
+
 def norm(t):
+    t = ' '.join(NUMS.get(w, w) for w in re.sub(r'([0-9\u0660-\u0669]+)', r' \1 ', t).split())  # Whisper writes numbers as digits
     t = re.sub(r'[\u064B-\u0652\u0640]', '', t)            # diacritics, tatweel
     t = re.sub('[إأآا]', 'ا', t).replace('ى', 'ي').replace('ة', 'ه').replace('ؤ', 'و').replace('ئ', 'ي')
     t = re.sub(r'[^\u0621-\u064A0-9\u0660-\u0669 ]', ' ', t)
