@@ -67,13 +67,19 @@ Run on every dialogue shot BEFORE using it, and again on the final reel:
 - After the voice changer (step 4) run check_speech.py again with `--audio` on the converted track for each shot.
 - Final reel: whisper the whole file and compare to all lines in order; look at a frame at every subtitle cue.
 
-## 4. Voice
-- Cut the dialogue of all sync shots onto one track aligned to the edit (same in/len as the spec), export dialog_native.wav.
-- ElevenLabs voice changer: model `eleven_multilingual_sts_v2`, voice Noura `rW7uwwRaxyvZHzBOTZYF` (Lama's voice),
-  one take only. Check the ElevenLabs balance first (account_get_usage); if under 2,000 credits, skip the voice changer
-  and keep Flow's native voice.
-- `python3 tools/lama/sibfix.py lama dialog_native.wav dialog_sts.wav dialog_fix.wav` then use dialog_fix.wav.
-- Whisper the final track again.
+## 4. Voice — goal: stop paying for ElevenLabs if Google's own voice is good enough
+Shady does not want money wasted. ElevenLabs Creator renews ~6 Jan 2027 (about 24,700 credits left on 15 Dec, ~220 per reel).
+- TRIAL (ideas 1–3): generate Lama's dialogue natively in Flow with ONE fixed voice for all shots (Ingredients mode with
+  Lama's ref image + the same built-in voice preset every time, if Flow offers presets; otherwise the same voice
+  description in every prompt: "warm, confident young Saudi woman, natural Najdi accent, medium pace").
+  Then judge the native track: check_speech.py PASS on every shot, same voice timbre across shots (compare by ear-proxy:
+  pitch median within ~10% between shots, and your own listening via the transcript/energy), natural Saudi accent.
+  - If it passes: use the native track, skip ElevenLabs, write "voice: flow-native PASS" in LOG.md.
+  - If it fails: ElevenLabs voice changer (model `eleven_multilingual_sts_v2`, voice Noura `rW7uwwRaxyvZHzBOTZYF`,
+    one take), then `python3 tools/lama/sibfix.py lama dialog_native.wav dialog_sts.wav dialog_fix.wav`.
+- After 3 trial reels, if flow-native passed at least 2 of 3, tell Shady in one line that ElevenLabs is no longer
+  needed before its renewal date and that you can cancel it for him (he must approve a cancellation).
+- Never let the voice change between shots of the same reel. Whisper the final track again.
 
 ## 5. Edit
 - Endcard: copy `tools/lama/endcard/`, set the Arabic slogan to the idea's `title_ar` if it fits one line, else keep
