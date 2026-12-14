@@ -16,7 +16,7 @@ Reply to him in Egyptian Arabic. No emojis in posts.
   fastest booth 24 h build + 9 h install, a 7-m chair for a mall opening); Lama is a digital host — never present her as a real employee.
 
 ## 1. Start frames (images)
-- Idea 1 (ramadan-lantern-6m): Shady approved the lantern look on 15 Dec. Its two approved images are in Flow
+- Idea 1 (ramadan-lantern-6m): the lantern look (laser-cut gold metal, not foam) was shown to Shady on 15 Dec. Its two preview images are in Flow
   /u/0/ project d76dd95e-cc46-4487-ada8-3cb6702ac971 (edit ids ce641774-d949-400d-a846-e69166e1cf93 = mall atrium,
   59ac0be8-8c09-4073-9e9c-edb4840c6ca9 = factory frame + laser cutter). Use the mall one as the hook start frame and keep
   the same lantern design in every shot.
