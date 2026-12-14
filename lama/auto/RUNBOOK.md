@@ -46,15 +46,23 @@ Reply to him in Egyptian Arabic. No emojis in posts.
   Hook shots: no dialogue; describe the visual event + one SFX + ambience, "No dialogue."
 - Uploading a frame: fetch the image from raw GitHub inside the page and drop it on the page with a synthetic DragEvent
   (DataTransfer with a File). Then pick it as Start.
-- DOWNLOAD — IMPORTANT (15 Dec 02:00): after Flow moved to flow.google.com, NEW clips are served from
-  lh3.googleusercontent.com / googlevideo.com URLs that need Shady's cookies and his IP, so curl from the cloud or from
-  device_bash fails (403 / sign-in page), and the built-in browser's Download menu opens a Save dialog on his PC.
-  Only clips made before the move had public flow-content.google signed URLs.
-  Working method (only if Shady approved it): use Claude in Chrome (his real Chrome, which saves downloads straight to
-  C:\Users\shady\Downloads without a dialog): open the clip in flow.google.com/u/N/project/<id>, right-click the tile →
-  Download → 720p, then device_stage_files from C:\Users\shady\Downloads (access is approved permanently) into the workspace.
-  BEFORE spending any video credits, test the download path on one existing clip. If it does not work, do NOT generate:
-  tell Shady in one line and stop (credits are better kept than wasted on clips we cannot fetch).
+- DOWNLOAD (Shady approved on 15 Dec: Claude in Chrome may be used ONLY to download Flow clips; generate in the built-in browser):
+  Flow clips can't be fetched by curl (cookies + his IP). Use Claude in Chrome (his real Chrome saves straight to
+  C:\Users\shady\Downloads, no dialog): open https://flow.google.com/u/N/project/<id> in Chrome, right-click the clip
+  tile -> Download -> 720p, then device_stage_files from C:\Users\shady\Downloads. If the file still shows as
+  <uuid>.tmp after ~20 s, it is usually complete: ffprobe it via device_bash and stage the .tmp.
+  ACCOUNT NUMBERS DIFFER between the two browsers:
+    built-in u/0 info@proda-sa.com  = Chrome u/2
+    built-in u/1 arch.shady.yasser  = Chrome u/0
+    built-in u/2 shady.y.ksa        = Chrome u/1
+    built-in u/3 sh.yasser@proda-sa.com = NOT signed in to Chrome -> do NOT generate video there (it can't be downloaded);
+      use it only for free images.
+  Do not create projects, upload or type prompts in Chrome (auto mode blocks it; it is outside what Shady approved).
+  Credits refresh at different times per account (arch 03:50, shady.y.ksa 13:03; check the others in the avatar menu).
+  Spend each account's credits before ITS refresh time.
+- Moving a frame image to another account: in the built-in browser, fetch the tile's /asb/...=s0 URL on the source
+  account page, keep it as a dataURL in localStorage, open the target account's project and drop it on the
+  composer's parent DIV with a synthetic DragEvent.
 
 ## 2b. Use ALL the credits, every day (Shady's rule, 15 Dec)
 - Credits that are not used before the daily refresh are lost. After today's reel passes QA and is scheduled, keep
@@ -65,6 +73,10 @@ Reply to him in Egyptian Arabic. No emojis in posts.
 - Never schedule two Lama reels on the same day; the extra reel takes the next free 20:30 slot.
 
 ## 3. QA per shot — Shady wants ZERO mistakes in what Lama says and in lip sync
+- Omni often opens Lama's mouth ~0.3-0.6 s BEFORE the voice starts. Plot mouth vs voice (see LOG 15 Dec) and set the
+  shot's `in` to just before the first syllable; re-run check_speech.py on the trimmed clip (ffmpeg -ss in).
+- Najdi speech: the masculine suffix -ه is spoken -ah (ونركّبه = wanrakkbah); Whisper writes it ونركبها. That is correct
+  dialect, not a wrong word; keep the standard spelling in the subtitle.
 Run on every dialogue shot BEFORE using it, and again on the final reel:
 - `python3 tools/lama/check_speech.py shots/sN.mp4 "<line_ar>"` (setup lines are in its header).
   It whispers the clip, matches every scripted word (dialect spelling tolerated), and scores lip sync.
