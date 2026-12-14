@@ -46,11 +46,15 @@ Reply to him in Egyptian Arabic. No emojis in posts.
   Hook shots: no dialogue; describe the visual event + one SFX + ambience, "No dialogue."
 - Uploading a frame: fetch the image from raw GitHub inside the page and drop it on the page with a synthetic DragEvent
   (DataTransfer with a File). Then pick it as Start.
-- DOWNLOAD (no Save dialog — never use the Download menu, it pops a dialog on Shady's PC):
-  open the clip's edit view (`/u/N/project/<project>/edit/<workflowId>` — click the tile), then
-  `read_network_requests` urlPattern `as29s` → read the last one's body by requestId → take the
-  `https://flow-content.google/video/<id>?Expires=…&KeyName=…&Signature=…` URL (unescape `\u003d`→`=`, `\u0026`→`&`)
-  → `curl -o shots/sN.mp4 "<url>"` in the cloud workspace. Verified working 15 Dec 2026.
+- DOWNLOAD — IMPORTANT (15 Dec 02:00): after Flow moved to flow.google.com, NEW clips are served from
+  lh3.googleusercontent.com / googlevideo.com URLs that need Shady's cookies and his IP, so curl from the cloud or from
+  device_bash fails (403 / sign-in page), and the built-in browser's Download menu opens a Save dialog on his PC.
+  Only clips made before the move had public flow-content.google signed URLs.
+  Working method (only if Shady approved it): use Claude in Chrome (his real Chrome, which saves downloads straight to
+  C:\Users\shady\Downloads without a dialog): open the clip in flow.google.com/u/N/project/<id>, right-click the tile →
+  Download → 720p, then device_stage_files from C:\Users\shady\Downloads (access is approved permanently) into the workspace.
+  BEFORE spending any video credits, test the download path on one existing clip. If it does not work, do NOT generate:
+  tell Shady in one line and stop (credits are better kept than wasted on clips we cannot fetch).
 
 ## 2b. Use ALL the credits, every day (Shady's rule, 15 Dec)
 - Credits that are not used before the daily refresh are lost. After today's reel passes QA and is scheduled, keep
