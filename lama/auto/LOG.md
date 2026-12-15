@@ -26,3 +26,5 @@
 - 15 Dec ~15:00 (PC back): logo-sculpture s2/s3/s4 generated on shady.y.ksa (45 cr). One Flow Download click went out before the interceptor was
   re-installed (page had been reloaded) -> one clip may be in Shady's Downloads; ALWAYS re-run FLOW_JS_INSTALL after any navigation, even "back".
   Narrow pane layout: the tile menu's Download downloads directly (no 720p submenu). Shady then said he doesn't like the emblem -> idea on hold, 4 alternatives proposed.
+- 15 Dec ~16:00: Shady shared sculpture references (abstract, large). Made 4 original concepts on sh.yasser; he liked faceted pair + balanced stones,
+  chose balanced stones for the 19 Dec reel with a new script (title «مجسم يغيّر الاستقبال كله»). New frames on arch (free). Emblem clips (45 cr) discarded.

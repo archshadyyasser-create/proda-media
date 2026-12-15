@@ -65,30 +65,30 @@
    "n": 6,
    "slug": "logo-sculpture",
    "pillar": "مجسمات",
-   "title_ar": "شعار شركتك… مجسم في الاستقبال",
-   "title_en": "Your logo as a sculpture in your lobby",
+   "title_ar": "مجسم يغيّر الاستقبال كله",
+   "title_en": "One sculpture that changes the whole reception",
    "status": "prepped",
    "shots": [
     {
      "sec": 4,
      "mode": "sfx",
-     "scene": "corporate lobby with an empty plinth",
-     "action": "the glossy gold and white ribbon sculpture slowly turns on its plinth while a soft light sweep glides across its surface; slow push-in",
+     "scene": "double-height corporate lobby, 2.4 m sculpture of three stacked balanced stones (charcoal black + polished gold top stone) on a round black base",
+     "action": "a soft light sweep glides across the gold top stone, slow push-in",
      "line_ar": null,
      "sub_en": null
     },
     {
      "sec": 5,
      "mode": "sync",
-     "scene": "Lama at a screen showing an abstract emblem as a 3D model",
-     "action": "Lama turns and speaks",
-     "line_ar": "عندك شعار؟ نحوله مجسم ثلاثي الأبعاد",
-     "sub_en": "Have a logo? We turn it into a 3D sculpture"
+     "scene": "design studio, monitor shows a 3D render of the stacked stones",
+     "action": "Lama faces camera and speaks",
+     "line_ar": "نصمّم مجسمك ثلاثي الأبعاد على مقاس مكانك",
+     "sub_en": "We design your sculpture in 3D, to fit your space"
     },
     {
      "sec": 5,
      "mode": "sync",
-     "scene": "factory, Lama beside a CNC cutting a foam emblem",
+     "scene": "factory, CNC router carving a large white foam stone",
      "action": "foam dust in the light, Lama speaks",
      "line_ar": "نقصّه بالمقاس، ونكسيه فايبر ودهان",
      "sub_en": "Cut to size, coated in fiberglass and paint"
@@ -96,22 +96,22 @@
     {
      "sec": 5,
      "mode": "sync",
-     "scene": "Lama in an elegant corporate reception next to the glossy emblem sculpture",
-     "action": "Lama gestures to it and speaks",
+     "scene": "Lama waist-up in the lobby, the stones sculpture behind her",
+     "action": "Lama speaks",
      "line_ar": "ويصير أول شي يشوفه ضيفك في الاستقبال",
      "sub_en": "The first thing your guests see at reception"
     },
     {
      "sec": 4,
      "mode": "sync",
-     "scene": "medium close shot of Lama in the lobby",
+     "scene": "chest-up close shot of Lama in the lobby, stones blurred behind",
      "action": "Lama smiles and speaks",
-     "line_ar": "للمقرات، المعارض، والافتتاحات",
-     "sub_en": "For HQs, exhibitions and openings"
+     "line_ar": "للمقرات، الفنادق، والمولات",
+     "sub_en": "For HQs, hotels and malls"
     }
    ],
    "slot": "2026-12-19",
-   "note": "15 Dec 05:20: all 5 start frames ready (free images), NO clips yet. Frames are in the built-in browser IndexedDB \"lama_frames\" (same origin for every /u/N/): L_end = hook (lobby, emblem on plinth; empty-plinth start dropped: plinth changed size), L_f2 = design studio + emblem on screen, L_f3 = factory CNC carving raw foam emblem, L_f4 = waist-up beside sculpture in lobby, L_f5 = chest-up in lobby. L_emblem = the abstract emblem ref (no letters). Also in Flow: u/1 project 4061dd1e (f3,f4,f5), u/0 project d76dd95e (f2). Plan: shady.y.ksa u/2 after 13:03 -> s2,s3,s4 (45 cr); arch 03:50 -> hook 4s + s5 4s + retakes. Free image limit hit on u/2 and u/0 on 15 Dec (~10 images/day/account). | 15 Dec 15:10: clips made on u/2 (45 cr): s2 (PASS words 1.0, lips ok by motion+frames, in ~0.75), s3 (words 0.98, checking final -ه of نقصّه), s4 generated not downloaded. ON HOLD: Shady does not like the abstract emblem; proposed PRODA logo sculpture / backlit wall logo / Najdi geometric / Arabic calligraphy. If the design changes, these clips are discarded and all 5 shots are redone."
+   "note": "15 Dec 16:00: Shady rejected the abstract ribbon emblem; chose the stacked balanced stones (2.4 m) and the new script. Start frames in browser IndexedDB lama_frames: T_hook (=stones in lobby, also S_stones), T_f2, T_f3, T_f4, T_f5; also in Flow u/1 project 4061dd1e. No clips yet (old emblem clips discarded). Plan: arch 50 at 03:50 -> hook 4s + s2 + s3; shady.y.ksa 50 after 13:03 -> s4 + s5 + retakes. Faceted-bronze pair concept (S_faceted) kept for a later sculpture reel."
   },
   {
    "n": 7,
