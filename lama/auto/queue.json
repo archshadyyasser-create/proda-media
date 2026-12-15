@@ -67,13 +67,13 @@
    "pillar": "مجسمات",
    "title_ar": "شعار شركتك… مجسم في الاستقبال",
    "title_en": "Your logo as a sculpture in your lobby",
-   "status": "todo",
+   "status": "prepped",
    "shots": [
     {
      "sec": 4,
      "mode": "sfx",
      "scene": "corporate lobby with an empty plinth",
-     "action": "an abstract geometric emblem rises from the plinth and turns into a glossy giant 3D sculpture, light sweep",
+     "action": "the glossy gold and white ribbon sculpture slowly turns on its plinth while a soft light sweep glides across its surface; slow push-in",
      "line_ar": null,
      "sub_en": null
     },
@@ -110,7 +110,8 @@
      "sub_en": "For HQs, exhibitions and openings"
     }
    ],
-   "slot": "2026-12-19"
+   "slot": "2026-12-19",
+   "note": "15 Dec 05:20: all 5 start frames ready (free images), NO clips yet. Frames are in the built-in browser IndexedDB \"lama_frames\" (same origin for every /u/N/): L_end = hook (lobby, emblem on plinth; empty-plinth start dropped: plinth changed size), L_f2 = design studio + emblem on screen, L_f3 = factory CNC carving raw foam emblem, L_f4 = waist-up beside sculpture in lobby, L_f5 = chest-up in lobby. L_emblem = the abstract emblem ref (no letters). Also in Flow: u/1 project 4061dd1e (f3,f4,f5), u/0 project d76dd95e (f2). Plan: shady.y.ksa u/2 after 13:03 -> s2,s3,s4 (45 cr); arch 03:50 -> hook 4s + s5 4s + retakes. Free image limit hit on u/2 and u/0 on 15 Dec (~10 images/day/account)."
   },
   {
    "n": 7,

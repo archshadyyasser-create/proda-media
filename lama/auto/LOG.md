@@ -19,3 +19,5 @@
 - Reel 22.9 s, -13.6 LUFS, TP -0.7. Metricool 468738704 (IG/TT/YT 18 Dec 20:30), story 468738721 (20:35). Saved to PC 02_Output\PRODA Lama Daily\booth-3-mistakes.
 - Mistake: an image Download in Flow (1K) does NOT go through the blob interceptor ("Your image has been downloaded" - likely saved one jpg to Shady's Downloads). Never use image Download; fetch frames with the tile src (=s0?authuser=N).
 - Credits left: arch 5, sh.yasser 2, info 8, shady.y.ksa 2 (refresh 13:03) -> none >= 12, so no shots for the next idea this run.
+- 15 Dec ~05:20 (Shady asked in chat to use all credits): no account had >= 12 credits, so only free frames were made for logo-sculpture (all 5, see its queue note).
+  Free image cap: u/2 and u/0 returned "You've reached your usage limit" after ~10 images each (not charged). Follow-up set for 13:10 to spend shady.y.ksa's 50.
