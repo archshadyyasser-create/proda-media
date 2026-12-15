@@ -1,0 +1,101 @@
+{
+ "shots": [
+  {
+   "file": "shots/s1.mp4",
+   "in": 0.0,
+   "len": 3.8,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/s2.mp4",
+   "in": 0.4,
+   "len": 4.2,
+   "mode": "sync",
+   "ar": "أول غلطة:",
+   "en": "Mistake one:",
+   "a": 0.05,
+   "b": 1.7,
+   "zoom": null
+  },
+  {
+   "file": "shots/s3.mp4",
+   "in": 0.0,
+   "len": 3.6,
+   "mode": "sync",
+   "ar": "الثانية:",
+   "en": "Two:",
+   "a": 0.05,
+   "b": 1.1,
+   "zoom": null
+  },
+  {
+   "file": "shots/s4.mp4",
+   "in": 1.05,
+   "len": 3.5,
+   "mode": "sync",
+   "ar": "والثالثة:",
+   "en": "Three:",
+   "a": 0.05,
+   "b": 1.25,
+   "zoom": null
+  },
+  {
+   "file": "shots/s5.mp4",
+   "in": 0.85,
+   "len": 3.55,
+   "mode": "sync",
+   "ar": "خلّ بوثك علينا…",
+   "en": "Leave your booth to us,",
+   "a": 0.05,
+   "b": 1.25,
+   "zoom": null
+  }
+ ],
+ "extra": [
+  [
+   0,
+   "٣ أخطاء تخرب بوثك في المعرض",
+   "3 mistakes that ruin your exhibition booth",
+   0.3,
+   3.7
+  ],
+  [
+   1,
+   "بوث ما يوضح وش تسوي من بعيد",
+   "nobody can tell what you do from afar",
+   1.7,
+   4.15
+  ],
+  [
+   2,
+   "ما فيه مكان يوقف فيه الزائر",
+   "no space for a visitor to stop",
+   1.1,
+   3.55
+  ],
+  [
+   3,
+   "إضاءة ضعيفة تخلي كل شي باهت",
+   "weak lighting that makes everything dull",
+   1.25,
+   3.45
+  ],
+  [
+   4,
+   "من الفكرة للافتتاح",
+   "from idea to opening",
+   1.25,
+   3.5
+  ]
+ ],
+ "dialog": "dialog_native.wav",
+ "music": "/home/claude/proda-media/tools/lama/music/warm_corporate_01.mp3",
+ "endcard": "endcard.mp4",
+ "endcard_len": 4.4,
+ "loud_shot": 0
+}

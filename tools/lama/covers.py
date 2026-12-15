@@ -24,6 +24,8 @@ def check(boxes, w, h, margin=40):
             assert not (a[0] < b[2] + 0 and b[0] < a[2] and a[1] < b[3] + 12 and b[1] < a[3] + 12), ('collision', a, b)
 
 def wrap_ar(d, text, fnt, maxw):
+    if '\n' in text:   # explicit break from the caller (keeps short words like في off the line end)
+        return [l.strip() for l in text.split('\n') if l.strip()]
     words = text.split(); lines = []; cur = ''
     for w_ in words:
         t = (cur + ' ' + w_).strip()

@@ -10,7 +10,8 @@ PASS needs all of:
   - every scripted word heard (fuzzy >= 0.85 after normalising spelling), whole line >= 0.88;
   - lip sync: best correlation between mouth opening and voice loudness >= 0.30 at a lag
     within +-120 ms, mouth closed in most silent frames (< 40% open), face found in > 65% of frames.
-  Then LOOK at the clip yourself (frames at each word) — the numbers are a gate, not the judge.
+  OR every ب/م word shows a full lip closure at zero offset (bilabial anchors; the corr is fooled by a
+  parted-lip smile). Then LOOK at the clip yourself (frames at each word) — the numbers are a gate, not the judge.
 Setup (once per session): pip install --break-system-packages faster-whisper mediapipe opencv-python-headless
 and download https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task
 to /tmp/face_landmarker.task
@@ -52,6 +53,23 @@ def word_match(script, heard):
         if best < 0.85: weak.append((w, round(best, 2)))
     return total >= 0.88 and not weak, weak, round(total, 2)
 
+GAP = {}
+
+def bilabial_anchors(words):
+    """[(word, min gap at 0 offset, min gap at +0.417 s, closed?)] for words starting with ب/م."""
+    g, fps = GAP.get('g'), GAP.get('fps')
+    if g is None: return []
+    t = np.arange(len(g)) / fps; med = np.nanmedian(g); out = []
+    for w in words:
+        s = re.sub(r'[^ء-ي]', '', w.word); core = re.sub('^(و|ال|لل)', '', s)
+        if core[:1] not in ('ب', 'م'): continue
+        mins = []
+        for sh in (0.0, 0.417):
+            win = (t >= w.start + sh - 0.15) & (t <= w.start + sh + 0.20)
+            mins.append(float(np.nanmin(g[win])) if win.any() else 9.0)
+        out.append((s, mins[0], mins[1], mins[0] < 0.3 * med))
+    return out
+
 def lipsync(video, audio=None):
     import cv2, mediapipe as mp
     from mediapipe.tasks.python import vision, BaseOptions
@@ -65,7 +83,7 @@ def lipsync(video, audio=None):
         r = lm.detect_for_video(mp.Image(image_format=mp.ImageFormat.SRGB, data=cv2.cvtColor(fr, cv2.COLOR_BGR2RGB)), int(i * 1000 / fps)); i += 1
         if not r.face_landmarks: vals.append(np.nan); continue
         p = r.face_landmarks[0]; vals.append(abs(p[13].y - p[14].y) / (abs(p[10].y - p[152].y) + 1e-9))
-    lm.close(); m = np.array(vals)
+    lm.close(); m = np.array(vals); GAP['g'] = m; GAP['fps'] = fps
     raw = subprocess.check_output(['ffmpeg', '-v', 'error', '-i', audio or video, '-ac', '1', '-ar', '16000', '-f', 's16le', '-'])
     a = np.frombuffer(raw, np.int16).astype(np.float32) / 32768; hop = 16000 / fps
     e = np.array([np.sqrt(np.mean(a[int(k*hop):int((k+1)*hop)]**2) + 1e-9) for k in range(len(m))])
@@ -91,6 +109,16 @@ if __name__ == '__main__':
     corr, lag, open_sil, nofaces, total_frames = lipsync(clip, audio)
     ok_l = corr >= 0.30 and abs(lag) <= 120 and open_sil < 0.40 and nofaces < 0.35 * total_frames
     print(f'lipsync corr={corr:+.2f} lag={lag:+.0f}ms mouth-open-in-silence={open_sil:.0%} frames-without-face={nofaces}')
+    # Bilabial anchors (added 15 Dec 2026): the corr above is fooled when Lama talks through a parted-lip smile
+    # (it read in-sync clips as +417 ms off). Every word starting with ب or م (after و/ال/لل) forces a full lip
+    # closure: it must show (gap < 0.3 x median gap) within -0.15..+0.20 s of Whisper's word start, at zero offset.
+    anchors = bilabial_anchors(words)
+    if anchors:
+        print('anchors:', ' ; '.join(f"{w} gap@0={g0:.3f} gap@+0.42s={g4:.3f} {'closed' if c else 'OPEN'}" for w, g0, g4, c in anchors))
+    ok_a = bool(anchors) and all(a[3] for a in anchors) and nofaces < 0.35 * total_frames
+    if not ok_l and ok_a:
+        print('lips ok by bilabial anchors (corr is unreliable on this clip) - still LOOK at the frames')
+    ok_l = ok_l or ok_a
     ok = ok_w and ok_l
     print('PASS' if ok else 'FAIL', '(words ok)' if ok_w else '(WORDS WRONG)', '(lips ok)' if ok_l else '(LIPSYNC WRONG)')
     sys.exit(0 if ok else 1)
