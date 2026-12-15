@@ -53,6 +53,9 @@ Reply to him in Egyptian Arabic. No emojis in posts.
   (~250 KB base64 each, ~18 per 5 s clip; each result is saved to a file) and rebuild with
   `python3 tools/lama/flow_pull.py shots/sN.mp4 <chunk files in order>`. Check the byte count. Verified byte-exact 15 Dec.
   Re-run FLOW_JS_INSTALL after every page navigation. Never use the Download menu without it installed.
+  IMAGES: never use an image's Download (it bypasses the interceptor and saves a file on Shady's PC). Get a full-size frame with
+  fetch(tile.src with '=s512-rw?authuser=N' replaced by '=s0?authuser=N'), keep it in IndexedDB (same origin for all /u/N/), drop it on the target project.
+  sh.yasser (u/3) downloads work with this method too (15 Dec).
   All four accounts can be used for video (u/0 info@, u/1 arch, u/2 shady.y.ksa, u/3 sh.yasser@proda-sa.com).
   Do not use Claude in Chrome. Credits refresh at different times per account (arch 03:50, shady.y.ksa 13:03; check
   the others in the avatar menu): spend each account's credits before ITS refresh time.
@@ -77,6 +80,9 @@ Run on every dialogue shot BEFORE using it, and again on the final reel:
 - `python3 tools/lama/check_speech.py shots/sN.mp4 "<line_ar>"` (setup lines are in its header).
   It whispers the clip, matches every scripted word (dialect spelling tolerated), and scores lip sync.
 - FAIL on words = regenerate the shot (change nothing in the line; add "says every word clearly" and slow the pace).
+- The openness correlation is unreliable when Lama talks through a parted-lip smile (15 Dec: it reported +417 ms on in-sync clips).
+  check_speech.py now also tests bilabial anchors (every ب/م word must show closed lips at zero offset). Never slip audio vs video
+  on the strength of the corr alone; trust the anchors + your own look.
 - FAIL on lip sync = make a mouth contact sheet at the word times (ffmpeg fps=6 crop on her face, tile) and LOOK.
   If the mouth visibly does not match the words, or she talks while turned away, regenerate. Only a measurement
   artifact (face too small/turned with closed mouth) may pass, and you must say why in LOG.md.

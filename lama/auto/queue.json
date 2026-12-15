@@ -7,7 +7,7 @@
    "pillar": "معارض",
    "title_ar": "٣ أخطاء تخرب بوثك في المعرض",
    "title_en": "3 mistakes that ruin your exhibition booth",
-   "status": "prepped",
+   "status": "scheduled",
    "shots": [
     {
      "sec": 4,
@@ -50,59 +50,16 @@
      "sub_en": "Leave your booth to us, from idea to opening"
     }
    ],
-   "note": "15 Dec prep. Frames: Flow u/2 (shady.y.ksa) project c8ff9803-f630-4a2f-b7f8-01141f22dcb4 (close-medium frames: grey-booth wall, cramped white booth, empty-booth hook). Done: s1_hook.mp4 (4 s, booth lights dim — subtle, redo only if credits are left over). s3_candidate.mp4 (line 3 words PASS, lip sync doubtful: mouth seems to trail voice ~0.4 s; look closely, regenerate if it shows). TODO: shot 2 (first take failed lip sync, regenerate), shots 4 and 5.",
-   "slot": "2026-12-17"
-  },
-  {
-   "n": 4,
-   "slug": "booth-timeline",
-   "pillar": "معارض",
-   "title_ar": "كم ياخذ تنفيذ الجناح؟",
-   "title_en": "How long does a booth take?",
-   "status": "todo",
-   "shots": [
-    {
-     "sec": 4,
-     "mode": "sfx",
-     "scene": "an empty exhibition hall floor with a taped outline",
-     "action": "fast time-lapse: a booth assembles itself on the outline, crew moving quickly",
-     "line_ar": null,
-     "sub_en": null
-    },
-    {
-     "sec": 5,
-     "mode": "sync",
-     "scene": "design studio, Lama at a screen showing a 3D booth render",
-     "action": "Lama turns from the screen and speaks",
-     "line_ar": "نبدأ بالتصميم… وتعتمده قبل أي تنفيذ",
-     "sub_en": "We start with the design, you approve it first"
-    },
-    {
-     "sec": 5,
-     "mode": "sync",
-     "scene": "PRODA factory floor, CNC and carpentry behind Lama",
-     "action": "Lama walks one step forward and speaks",
-     "line_ar": "بعدها التصنيع في مصنعنا بالرياض",
-     "sub_en": "Then fabrication in our Riyadh factory"
-    },
-    {
-     "sec": 5,
-     "mode": "sync",
-     "scene": "exhibition hall, crew installing booth panels behind Lama",
-     "action": "Lama gestures to the crew and speaks",
-     "line_ar": "والتركيب في موقعك على نفس المقاسات",
-     "sub_en": "And installation on site, to the same measurements"
-    },
-    {
-     "sec": 6,
-     "mode": "sync",
-     "scene": "Lama in front of a finished small activation booth",
-     "action": "Lama speaks with a proud smile",
-     "line_ar": "أسرع جناح سويناه: ٢٤ ساعة تصنيع و٩ ساعات تركيب",
-     "sub_en": "Our fastest: 24 hours to build, 9 hours to install"
-    }
-   ],
-   "slot": "2026-12-18"
+   "note": "Moved 17->18 Dec by SAME-TOPIC RULE (booth reel on 16 Dec 20:30). Shots: s1 hook (u/2, 15 Dec), s2 (sh.yasser u/3, in 0.40), s3 (u/2 15 Dec candidate, in 0.0), s4 (arch, in 1.05), s5 (arch, in 0.85). Frames f2/f4/f5 in Flow u/2 project c8ff9803.",
+   "slot": "2026-12-18",
+   "scheduled": {
+    "reel": "2026-12-18 20:30 IG+TT+YT",
+    "story": "2026-12-18 20:35",
+    "metricool": [
+     468738704,
+     468738721
+    ]
+   }
   },
   {
    "n": 6,
@@ -359,6 +316,58 @@
     }
    ],
    "slot": "2026-12-23"
+  },
+  {
+   "n": 4,
+   "slug": "booth-timeline",
+   "pillar": "معارض",
+   "title_ar": "كم ياخذ تنفيذ الجناح؟",
+   "title_en": "How long does a booth take?",
+   "status": "todo",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "an empty exhibition hall floor with a taped outline",
+     "action": "fast time-lapse: a booth assembles itself on the outline, crew moving quickly",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "design studio, Lama at a screen showing a 3D booth render",
+     "action": "Lama turns from the screen and speaks",
+     "line_ar": "نبدأ بالتصميم… وتعتمده قبل أي تنفيذ",
+     "sub_en": "We start with the design, you approve it first"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "PRODA factory floor, CNC and carpentry behind Lama",
+     "action": "Lama walks one step forward and speaks",
+     "line_ar": "بعدها التصنيع في مصنعنا بالرياض",
+     "sub_en": "Then fabrication in our Riyadh factory"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "exhibition hall, crew installing booth panels behind Lama",
+     "action": "Lama gestures to the crew and speaks",
+     "line_ar": "والتركيب في موقعك على نفس المقاسات",
+     "sub_en": "And installation on site, to the same measurements"
+    },
+    {
+     "sec": 6,
+     "mode": "sync",
+     "scene": "Lama in front of a finished small activation booth",
+     "action": "Lama speaks with a proud smile",
+     "line_ar": "أسرع جناح سويناه: ٢٤ ساعة تصنيع و٩ ساعات تركيب",
+     "sub_en": "Our fastest: 24 hours to build, 9 hours to install"
+    }
+   ],
+   "slot": "2026-12-24",
+   "note": "Moved 18->24 Dec on 15 Dec: booth-3-mistakes took 18 Dec; 24 Dec has no booth post on D-1/D/D+1."
   },
   {
    "n": 14,

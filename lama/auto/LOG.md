@@ -7,3 +7,15 @@
 - Voice: flow-native PASS (one voice description in every prompt; pitch medians 254/239/232 Hz, within 10%). Trial 1 of 3.
 - Reel 20.2 s, -13.3 LUFS. Metricool 468590295 (IG/TT/YT 17 Dec 20:30), story 468590357 (20:35).
 - 15 Dec ~02:15: leftover credits used on idea 2 (booth-3-mistakes): hook + shot 3 candidate saved; shot 2 take failed lip sync (corr 0.14). Credits left: arch 5, shady.y.ksa 2, info ~8; sh.yasser ~32 unused (not downloadable).
+
+## 15 Dec 2026 04:08 (scheduled run) — idea 2 booth-3-mistakes -> scheduled 18 Dec
+- SAME-TOPIC RULE: a booth reel is already on 16 Dec 20:30 ("جناحك يبدأ بفكرة"), so 17 Dec was not allowed. Moved to 18 Dec; booth-timeline moved 18 -> 24 Dec.
+- New frames (Nano Banana 3, u/2, free): f4 dim flat-lit booth, f5 bright busy booth. Video on Omni 1.2 Flash 720p 5 s: arch s2/s4/s5 (45 cr), sh.yasser s2 x2 (30 cr).
+- Lip sync: check_speech's openness corr misread every clip (s2 takes negative at 0, s3/s5 "best" at +417 ms). Bilabial anchors (ب/م words) showed lips fully
+  closed at 0 offset in all clips (gap <= 0.007 vs median 0.035-0.066) and mostly open at +417 ms -> clips are natively in sync; a +417 ms slip would have broken them.
+  Added the anchor test to check_speech.py. Final trimmed shots: s2 (take B) PASS 4/4 anchors, s3 PASS 2/2, s4 PASS corr 0.34 + 1/1, s5 PASS 2/2; words 1.0 on all.
+  Mouth frames looked at for every shot. Full reel whisper: all 29 words in order, match 1.0.
+- Voice: flow-native PASS (pitch medians 267/263/281/276 Hz, spread 6.6%). Trial 2 of 3 passed.
+- Reel 22.9 s, -13.6 LUFS, TP -0.7. Metricool 468738704 (IG/TT/YT 18 Dec 20:30), story 468738721 (20:35). Saved to PC 02_Output\PRODA Lama Daily\booth-3-mistakes.
+- Mistake: an image Download in Flow (1K) does NOT go through the blob interceptor ("Your image has been downloaded" - likely saved one jpg to Shady's Downloads). Never use image Download; fetch frames with the tile src (=s0?authuser=N).
+- Credits left: arch 5, sh.yasser 2, info 8, shady.y.ksa 2 (refresh 13:03) -> none >= 12, so no shots for the next idea this run.
