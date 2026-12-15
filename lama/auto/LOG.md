@@ -23,3 +23,6 @@
   Free image cap: u/2 and u/0 returned "You've reached your usage limit" after ~10 images each (not charged). Follow-up set for 13:10 to spend shady.y.ksa's 50.
 - 15 Dec 13:10 follow-up: blocked, the PC bridge (built-in browser) was not connected to the session. No clips made. shady.y.ksa's 50 credits (cycle 13:03 -> 13:03) stay
   for the 16 Dec 03:50 run, which must spend them on logo-sculpture before 13:03 together with arch's 50 (prepped idea first).
+- 15 Dec ~15:00 (PC back): logo-sculpture s2/s3/s4 generated on shady.y.ksa (45 cr). One Flow Download click went out before the interceptor was
+  re-installed (page had been reloaded) -> one clip may be in Shady's Downloads; ALWAYS re-run FLOW_JS_INSTALL after any navigation, even "back".
+  Narrow pane layout: the tile menu's Download downloads directly (no 720p submenu). Shady then said he doesn't like the emblem -> idea on hold, 4 alternatives proposed.
