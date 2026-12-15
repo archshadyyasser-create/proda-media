@@ -21,3 +21,5 @@
 - Credits left: arch 5, sh.yasser 2, info 8, shady.y.ksa 2 (refresh 13:03) -> none >= 12, so no shots for the next idea this run.
 - 15 Dec ~05:20 (Shady asked in chat to use all credits): no account had >= 12 credits, so only free frames were made for logo-sculpture (all 5, see its queue note).
   Free image cap: u/2 and u/0 returned "You've reached your usage limit" after ~10 images each (not charged). Follow-up set for 13:10 to spend shady.y.ksa's 50.
+- 15 Dec 13:10 follow-up: blocked, the PC bridge (built-in browser) was not connected to the session. No clips made. shady.y.ksa's 50 credits (cycle 13:03 -> 13:03) stay
+  for the 16 Dec 03:50 run, which must spend them on logo-sculpture before 13:03 together with arch's 50 (prepped idea first).
