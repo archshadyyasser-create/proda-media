@@ -1,0 +1,94 @@
+{
+ "shots": [
+  {
+   "file": "shots/s1.mp4",
+   "in": 0.0,
+   "len": 3.8,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/s2.mp4",
+   "in": 0.4166,
+   "len": 3.5,
+   "mode": "sync",
+   "ar": "نصمّم مجسمك ثلاثي الأبعاد",
+   "en": "We design your sculpture in 3D",
+   "a": 0.04,
+   "b": 2.02,
+   "zoom": null
+  },
+  {
+   "file": "shots/s3.mp4",
+   "in": 0.0,
+   "len": 3.8333333333333335,
+   "mode": "sync",
+   "ar": "نقصّه بالمقاس",
+   "en": "Cut to size",
+   "a": 0.04,
+   "b": 1.58,
+   "zoom": null
+  },
+  {
+   "file": "shots/s4b.mp4",
+   "in": 0.5416,
+   "len": 3.0,
+   "mode": "sync",
+   "ar": "ويصير أول شي يشوفه ضيفك",
+   "en": "The first thing your guests see",
+   "a": 0.04,
+   "b": 2.0,
+   "zoom": null
+  },
+  {
+   "file": "shots/s5b.mp4",
+   "in": 0.7083,
+   "len": 3.2666666666666666,
+   "mode": "sync",
+   "ar": "للمقرات، الفنادق، والمولات",
+   "en": "For HQs, hotels and malls",
+   "a": 0.04,
+   "b": 3.2,
+   "zoom": null
+  }
+ ],
+ "extra": [
+  [
+   0,
+   "مجسم يغيّر الاستقبال كله",
+   "One sculpture that changes the whole reception",
+   0.3,
+   3.7
+  ],
+  [
+   1,
+   "على مقاس مكانك",
+   "to fit your space",
+   2.02,
+   3.45
+  ],
+  [
+   2,
+   "ونكسيه فايبر ودهان",
+   "coated in fiberglass and paint",
+   1.58,
+   3.8
+  ],
+  [
+   3,
+   "في الاستقبال",
+   "at reception",
+   2.0,
+   2.95
+  ]
+ ],
+ "dialog": "dialog_native.wav",
+ "music": "/tmp/mus.wav",
+ "endcard": "endcard.mp4",
+ "endcard_len": 4.4,
+ "loud_shot": 0
+}

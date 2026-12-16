@@ -31,13 +31,17 @@ MUSIC = spec['music']; DIALOG = spec.get('dialog')
 inputs, fc, labels, starts = [], [], [], []
 t = 0.0
 for i, s in enumerate(SEG):
-    inputs += ['-ss', str(s['in']), '-t', str(s['len']), '-i', s['file']]
+    # every shot is cut to a whole number of 30 fps frames: ffmpeg rounds a 24 fps clip UP to the next frame, and the
+    # picture then slides 30-100 ms behind the voice by the last shot (found 16 Dec). make.py must use the same lengths.
+    NF = int(round(s['len'] * 30))
+    assert abs(NF / 30 - s['len']) < 1e-3, f"shot {i}: len {s['len']} is not a multiple of 1/30 s (use {NF/30:.4f})"
+    inputs += ['-ss', str(s['in']), '-t', f"{s['len'] + 0.25:.3f}", '-i', s['file']]
     pre = ''
     if s.get('zoom'):
         z0, z1, cx, cy = s['zoom']; N = int(round(s['len'] * 30))
         pre = (f"fps=30,scale=2160:3840:flags=lanczos,zoompan=z='{z0}+({z1}-{z0})*on/{N}':"
                f"x='max(0,min(iw-iw/zoom,iw*{cx}-iw/zoom/2))':y='max(0,min(ih-ih/zoom,ih*{cy}-ih/zoom/2))':d=1:s=1080x1920:fps=30,")
-    fc.append(f"[{i}:v]{pre}scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},setsar=1,fps=30,"
+    fc.append(f"[{i}:v]{pre}scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},setsar=1,fps=30:start_time=0,tpad=stop_mode=clone:stop=8,trim=end_frame={NF},"
               f"eq=contrast=1.04:saturation=0.97,unsharp=5:5:0.45,format=yuv420p,settb=1/30[v{i}]")
     labels.append(f"[v{i}]"); starts.append(t); t += s['len']
 body = t; n = len(SEG)

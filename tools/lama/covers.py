@@ -12,6 +12,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 HERE = os.path.dirname(os.path.abspath(__file__))
 F = os.path.join(HERE, 'fonts')
 W, H = 1080, 1920
+ONE_LINE = '--one-line' in sys.argv   # shrink a short title to one line (keeps faces/objects clear)
 GOLD = (214, 182, 118); WHITE = (244, 241, 236)
 
 def font_ar(s): return ImageFont.truetype(os.path.join(F, 'IBMPlexSansArabic-Medium.ttf'), s)
@@ -45,8 +46,8 @@ def cover(frame, ar, en, out):
     band = Image.new('L', (1, H))
     for y in range(H):
         v = 0
-        if y < 760: v = int(205 * (1 - y / 760) ** 1.3)
-        if y > H - 380: v = max(v, int(150 * ((y - (H - 380)) / 380) ** 1.5))
+        if y < 820: v = int(190 if y < 420 else 190 * (1 - (y - 420) / 400) ** 1.2)
+        if y > 1300: v = max(v, min(190, int(185 * ((y - 1300) / 330) ** 1.2)))   # dark enough for the logo at y<1650
         band.putpixel((0, y), v)
     band = band.resize((W, H))
     im = Image.composite(Image.new('RGB', (W, H), (8, 8, 8)), im, band)
@@ -54,10 +55,10 @@ def cover(frame, ar, en, out):
     size = 104
     while True:
         fa = font_ar(size); lines = wrap_ar(d, ar, fa, W - 160)
-        if len(lines) <= 2 or size <= 76: break
+        if len(lines) <= (1 if ONE_LINE else 2) or size <= 76: break
         size -= 4
     assert len(lines) <= 2, 'title too long for 2 lines'
-    y = 170
+    y = 275   # Instagram's grid shows y 240-1680 only: all text and the logo stay inside 270-1650 (16 Dec 2026)
     for ln in lines:
         bb = d.textbbox((0, 0), ln, font=fa, direction='rtl', language='ar')
         x = (W - (bb[2] - bb[0])) // 2 - bb[0]
@@ -71,9 +72,10 @@ def cover(frame, ar, en, out):
     d.text((x, y), en, font=fe, fill=WHITE); boxes.append((x + bb[0], y + bb[1], x + bb[2], y + bb[3]))
     lg = Image.open(os.path.join(HERE, 'logo.png')).convert('RGBA'); lw = 300
     lg = lg.resize((lw, int(lg.height * lw / lg.width)), Image.LANCZOS)
-    lx, ly = (W - lw) // 2, H - 150 - lg.height
+    lx, ly = (W - lw) // 2, 1645 - lg.height
     im.paste(lg, (lx, ly), lg); boxes.append((lx, ly, lx + lw, ly + lg.height))
     check(boxes, W, H)
+    assert all(b[1] >= 270 and b[3] <= 1650 for b in boxes), ('outside the Instagram grid crop', boxes)
     im.save(out, quality=93); return im
 
 def story(cov, out):
