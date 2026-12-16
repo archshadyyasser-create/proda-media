@@ -27,6 +27,8 @@ Reply to him in Egyptian Arabic. No emojis in posts.
 - Make one 9:16 start frame per shot in Flow (Nano Banana image, uses the refs as ingredients) on account u/1 or u/2.
   Check the credit counter before and after the first image; if images cost credits, make the frames in Gemini or ChatGPT instead.
 - Photoreal, real light, slightly imperfect; no text, no logos, no signs. The hook shot (shot 1) has no Lama.
+- LOOKS (16 Dec): Lama rotates outfits and hair from `lama/ref/looks/` (see its README). Face and body never change. Always a long abaya,
+  never a jacket or coat. One look per reel, the same look in every shot. Ramadan ads: look G only (loose tarha, not pinned or tied).
 - Look at every frame (Read the image) before using it; redo any with a wrong face/outfit, extra fingers, text, or a Christmas look.
 
 ## 2. Video in Flow
