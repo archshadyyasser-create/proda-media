@@ -90,3 +90,10 @@ This file wins over older times written in any scheduled task, runbook or skill.
 - **2027-02-20 Sat**: empty
 - **2027-02-21 Sun**: empty
 - **2027-02-22 Mon**: 21:30 in+ti+yo REEL yt:short "انفتح الباب، وحيّاكم الله. ثلاثة قرون من يوم "; 21:30 li "ثلاثة قرون على يوم بدينا. في يوم التأسيس نستح"; 22:00 in STORY
+
+## Reel covers: Instagram profile grid crop (Shady, 16 Dec: text cut on covers = fatal mistake)
+- The Instagram profile grid shows every reel cover cropped to 3:4 from the centre: on a 1080x1920 cover only y 240-1680 is visible.
+- Every title, subtitle, logo and price tag on a reel cover must sit inside y 270-1650 (30 px margin). Anything outside must be pure background.
+- Before scheduling any reel (Lama, Dal, campaigns, films), make a preview with the crop lines drawn and look at it:
+  `python3 tools/cover_gridcheck.py cover.jpg` writes cover_gridcheck.jpg. Fix the cover if any text touches the dark area.
+- Covers of already published reels can only be changed in the Instagram phone app (reel > ... > Edit > Edit cover > Add from camera roll).

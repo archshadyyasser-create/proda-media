@@ -163,3 +163,10 @@ Shady does not want money wasted. ElevenLabs Creator renews ~6 Jan 2027 (about 2
 - SendUserMessage to Shady (Egyptian Arabic, 3–4 lines): the reel name, when it goes up, and attach the mp4 with SendUserFile.
 - If something blocked the run (credits, sign-in, offline PC), say so in one line and schedule a retry with send_later
   in 3 hours (max 2 retries per day), keeping the idea `in_progress`.
+
+## Reel covers: Instagram profile grid crop (Shady, 16 Dec: text cut on covers = fatal mistake)
+- The Instagram profile grid shows every reel cover cropped to 3:4 from the centre: on a 1080x1920 cover only y 240-1680 is visible.
+- Every title, subtitle, logo and price tag on a reel cover must sit inside y 270-1650 (30 px margin). Anything outside must be pure background.
+- Before scheduling any reel (Lama, Dal, campaigns, films), make a preview with the crop lines drawn and look at it:
+  `python3 tools/cover_gridcheck.py cover.jpg` writes cover_gridcheck.jpg. Fix the cover if any text touches the dark area.
+- Covers of already published reels can only be changed in the Instagram phone app (reel > ... > Edit > Edit cover > Add from camera roll).
