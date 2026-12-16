@@ -11,6 +11,7 @@ This file wins over older times written in any scheduled task, runbook or skill.
 | Daytime piece: YouTube | 14:00 (16:00 when there is no evening reel that day) |
 | LinkedIn page | 11:00, one post a day at most |
 | Stand-alone story | 13:00 |
+| X (@prodaksa) | 19:30, one post a day, posted by hand from the built-in browser (see X section below) |
 
 ## Rules
 - One evening reel a day. Dal episodes hold 26, 29 Dec and 2, 5, 9, 13, 16 Jan. Lama reels take the slots in `lama/auto/queue.json`.
@@ -99,3 +100,13 @@ This file wins over older times written in any scheduled task, runbook or skill.
 - Covers of already published reels can only be changed in the Instagram phone app (reel > ... > Edit > Edit cover > Add from camera roll).
 
 - 16 Dec (audit): LinkedIn posts of 20 and 21 Dec swapped so no day has two different posts on one subject (20 Dec: reception sculpture with its reel; 21 Dec: Ramadan restaurants).
+
+## X (@prodaksa), added 16 Dec 2026
+Shady created the account on 16 Dec and approved posting by hand from Claude's built-in browser for about a month (to ~16 Jan 2027). After that he will subscribe to the Metricool X add-on ($10/month) and X moves into Metricool like the other platforms.
+- Account: برودا PRODA, @prodaksa, Professional account (Business, category Event Planner). Bio, Riyadh, proda-sa.com, avatar and banner from `x_profile/`. Birth date is hidden ("Only you").
+- First post: https://x.com/prodaksa/status/2133273501163565374 (intro, 16 Dec).
+- One post a day at 19:30 Riyadh, about the same subject as that day's evening reel (no second subject that day). No evening reel: use the day's 14:00/16:00 YouTube piece. Neither: skip the day.
+- Text: Saudi dialect, short (under 230 characters before the link), adapted from the reel caption, 1 or 2 hashtags, no emojis, no "|", no client names, no invented numbers, factory not workshop.
+- Media: the built-in browser cannot upload files to x.com (CSP blocks outside hosts and new tabs are blocked), so each post links the day's YouTube Short (channel UC4YIKHUc1d1Ulp82rHOyKBw); X shows it as a video card. Remove any card that shows a client logo.
+- AI disclosure: when the linked video is AI-made (Lama, Dal), open "Content Disclosures" in the composer and mark it as AI-generated if that option exists.
+- After clicking Post, wait at least 5 seconds before leaving the page (leaving at once cancels the post). Confirm the post on the profile and log the link in `calendar/X_LOG.md`.
