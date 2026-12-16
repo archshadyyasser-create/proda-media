@@ -52,3 +52,6 @@
 - Same-topic: nothing about furniture on 19-21 Dec; 20 Dec 20:30 had only a draft story. Metricool 470904733 (IG/TT/YT), 470904871 (story 20:35), read back: hashtags + AI flags OK.
 - Raw main URLs gave 404 for a few minutes after the push (CDN); used the commit-SHA raw URLs for Metricool instead.
 - Credits left on u/2: 8. Container had been reset: whisper large models, transformers and resemblyzer were reinstalled.
+
+## 16 Dec, calendar rebuild (chat session)
+- Shady asked for the whole schedule to be re-planned. All posts moved to the slots in calendar/CALENDAR.md; queue slots changed; reel time is now 18:00, story 18:30, LinkedIn 11:00. uuids are unchanged, Metricool ids changed.

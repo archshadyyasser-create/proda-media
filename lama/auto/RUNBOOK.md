@@ -140,7 +140,7 @@ Shady does not want money wasted. ElevenLabs Creator renews ~6 Jan 2027 (about 2
   If the folder is not connected, device_request_folder_access is approved automatically. Files over 25 MB: SendUserFile first, then commit by its fileUuid.
 
 ## 7. Schedule (Metricool, blogId 8132934, Asia/Riyadh)
-- Publish date: the idea's `slot` in queue.json, 20:30 (story 20:35). Work on ideas in slot order (queue.json is sorted
+- Publish date: the idea's `slot` in queue.json, 18:00 (story 18:30). The whole PRODA calendar was rebuilt on 16 Dec: read `calendar/CALENDAR.md` first; its times win. Work on ideas in slot order (queue.json is sorted
   by slot): first a `prepped` / `in_progress` one, else the earliest `todo` whose slot is at least 1 day ahead.
   Slots were set on 15 Dec so that no Lama reel shares a day with another post about the same subject.
 - SAME-TOPIC RULE (Shady, 15 Dec: no repeating the same subject on the same day): before creating the posts, read
@@ -148,13 +148,13 @@ Shady does not want money wasted. ElevenLabs Creator renews ~6 Jan 2027 (about 2
   about the same subject (e.g. lantern, crescent, tent/ghabga, restaurant facade, souq, majlis, horse/Founding Day
   symbols, stage, deadline, booth), move this reel to the nearest day without that subject, and change the slot in
   queue.json. The same post on several platforms the same day is fine; two different posts on one subject are not.
-- TIME CLASH: other sessions also publish at 20:30 (the «وين دال؟» episodes). If 20:30 that day already holds a reel on the same accounts, keep the day and use 12:30 (story 12:35).
+- TIME CLASH: one evening reel a day. The «وين دال؟» episodes hold 18:00 on 26 and 29 Dec and 2, 5, 9, 13, 16 Jan; no idea has a slot on those days, so keep it that way. If 18:00 is taken anyway, move the reel to the nearest free evening, not to another hour.
 - Post A: providers instagram + tiktok + youtube. instagramData {type REEL, isAiGenerated true}, tiktokData {title, isAigc true,
   privacyOption PUBLIC_TO_EVERYONE}, youtubeData {type short, title "<title_ar> | برودا #shorts", madeForKids false,
   isAiGeneratedContent true, category HOWTO_STYLE}, videoThumbnailUrl = cover. Caption: Saudi dialect 2–3 lines +
   one short English line + "واتساب 0594440909" + 5–8 hashtags (Arabic + English, always include #برودا #PRODA).
-- Post B: instagram STORY at 20:35, media = story.jpg, no text, isAiGenerated true.
-- Post C (Mon/Wed/Sat only): linkedin, same time, فصحى + English, hashtags, and NEVER the character "|" (it cuts the
+- Post B: instagram STORY at 18:30, media = story.jpg, no text, isAiGenerated true.
+- Post C (only when that day has no other LinkedIn post; one LinkedIn post a day at most): linkedin at 11:00, فصحى + English, hashtags, and NEVER the character "|" (it cuts the
   post on LinkedIn); linkedinData {type post, previewIncluded true}.
 - Read back the created posts (getScheduledPosts) and confirm hashtags + AI flags are there.
 
