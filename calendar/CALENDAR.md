@@ -25,8 +25,8 @@ This file wins over older times written in any scheduled task, runbook or skill.
 - **2026-12-17 Thu**: 11:00 li "من الرسم، إلى النحت، إلى التذهيب، إلى التركيب"; 13:00 in TRIAL_REEL "وش أول شي يشوفه ضيفك؟ قطعة وحدة في المدخل، وي"; 18:00 in+ti+yo REEL yt:short "حرف من شعارنا صحى.. وصار له شخصية! هذا دال، ط"
 - **2026-12-18 Fri**: 11:00 li "استيقظ أحد حروف شعارنا، وصارت له شخصية. نقدّم"; 18:00 in+ti+yo REEL yt:short "جناحك يبدأ بفكرة… ويخلص يوم الافتتاح. نسمع اح"
 - **2026-12-19 Sat**: 10:00 in REEL "من رمز.. لمجسم بطول ٣ أمتار. الخيل العربية وا"; 11:00 li "كيف يبدو الأثاث حين يستلهم شكله من بيئتنا؟ كث"; 12:00 ti "من رمز.. لمجسم بطول ٣ أمتار. الخيل العربية وا"; 14:00 yo yt:short "الخيل العربية والصقر والدلة والفناجيل، رموز ي"; 18:00 in+ti+yo REEL yt:short "واحد من حروفنا زهق.. وهرب! صار اسمنا PRO_A وم"
-- **2026-12-20 Sun**: 10:00 in POST "باقي ٥٠ يوم على رمضان.. ومكانك جاهز؟ مول أو م"; 11:00 li "ما الذي يجعل الزبون يتوقف عند مطعمك في رمضان؟"; 12:00 ti "باقي ٥٠ يوم على رمضان.. ومكانك جاهز؟ مول أو م"; 18:00 in+ti+yo REEL yt:short "قطعة وحدة في المدخل، ويتغيّر الاستقبال كله. ن"
-- **2026-12-21 Mon**: 10:00 in REEL "شنطة تمشي لحالها، وشوز مقاس ٢٠٠. ٥ أفكار مجسم"; 11:00 li "ما أول ما يراه ضيوفكم عند دخول مقركم؟ قطعة وا"; 12:00 ti "شنطة تمشي لحالها، وشوز مقاس ٢٠٠. ٥ أفكار مجسم"; 14:00 yo yt:short "٥ أفكار مجسمات لمحلات الملابس: شنطة تمشي لحال"; 18:00 in+ti+yo REEL yt:short "أكثر من ٤٠٠٠ قطعة أثاث جاهزة لفعاليتك: مجالس،"
+- **2026-12-20 Sun**: 10:00 in POST "باقي ٥٠ يوم على رمضان.. ومكانك جاهز؟ مول أو م"; 11:00 li "ما أول ما يراه ضيوفكم عند دخول مقركم؟ قطعة وا"; 12:00 ti "باقي ٥٠ يوم على رمضان.. ومكانك جاهز؟ مول أو م"; 18:00 in+ti+yo REEL yt:short "قطعة وحدة في المدخل، ويتغيّر الاستقبال كله. ن"
+- **2026-12-21 Mon**: 10:00 in REEL "شنطة تمشي لحالها، وشوز مقاس ٢٠٠. ٥ أفكار مجسم"; 11:00 li "ما الذي يجعل الزبون يتوقف عند مطعمك في رمضان؟"; 12:00 ti "شنطة تمشي لحالها، وشوز مقاس ٢٠٠. ٥ أفكار مجسم"; 14:00 yo yt:short "٥ أفكار مجسمات لمحلات الملابس: شنطة تمشي لحال"; 18:00 in+ti+yo REEL yt:short "أكثر من ٤٠٠٠ قطعة أثاث جاهزة لفعاليتك: مجالس،"
 - **2026-12-22 Tue**: 10:00 in POST "غبقة شركتك علينا. خيمة ومجلس وإضاءة وضيافة نج"; 11:00 li "ماذا لو كان مدخل متجرك هو ما يتحدث عنه الزوار"; 12:00 ti "غبقة شركتك علينا. خيمة ومجلس وإضاءة وضيافة نج"; 18:00 in+ti+yo REEL yt:short "شعارنا ناقصه حرف.. وفتحنا باب التقديم! جرّبنا"
 - **2026-12-23 Wed**: 10:00 in POST "واجهة نجدية لمطعمك وكافيهك ومحلك في يوم التأس"; 11:00 li "غادر أحد حروفنا الشعار. في الحلقة الأولى من «"; 12:00 ti "واجهة نجدية لمطعمك وكافيهك ومحلك في يوم التأس"; 18:00 in+ti+yo REEL yt:short "فانوسك يبدأ ألواح معدن في مصنعنا بالرياض… وين"
 - **2026-12-24 Thu**: 10:00 in REEL "كثيب رمل تجلس عليه، وفنجال صار طاولة. ٥ قطع أ"; 11:00 li "ثلاث تجارب ليوم التأسيس، لثلاثة أنواع من المن"; 12:00 ti "كثيب رمل تجلس عليه، وفنجال صار طاولة. ٥ قطع أ"; 14:00 yo yt:short "٥ قطع أثاث وديكور للبيت السعودي: كرسي كثيب رم"; 18:00 LAMA (to produce): وش نحتاج منك عشان نبدأ؟
@@ -92,8 +92,10 @@ This file wins over older times written in any scheduled task, runbook or skill.
 - **2027-02-22 Mon**: 21:30 in+ti+yo REEL yt:short "انفتح الباب، وحيّاكم الله. ثلاثة قرون من يوم "; 21:30 li "ثلاثة قرون على يوم بدينا. في يوم التأسيس نستح"; 22:00 in STORY
 
 ## Reel covers: Instagram profile grid crop (Shady, 16 Dec: text cut on covers = fatal mistake)
-- The Instagram profile grid shows every reel cover cropped to 3:4 from the centre: on a 1080x1920 cover only y 240-1680 is visible.
+- The Instagram AND TikTok profile grids show every reel cover cropped to 3:4 from the centre: on a 1080x1920 cover only y 240-1680 is visible.
 - Every title, subtitle, logo and price tag on a reel cover must sit inside y 270-1650 (30 px margin). Anything outside must be pure background.
 - Before scheduling any reel (Lama, Dal, campaigns, films), make a preview with the crop lines drawn and look at it:
   `python3 tools/cover_gridcheck.py cover.jpg` writes cover_gridcheck.jpg. Fix the cover if any text touches the dark area.
 - Covers of already published reels can only be changed in the Instagram phone app (reel > ... > Edit > Edit cover > Add from camera roll).
+
+- 16 Dec (audit): LinkedIn posts of 20 and 21 Dec swapped so no day has two different posts on one subject (20 Dec: reception sculpture with its reel; 21 Dec: Ramadan restaurants).

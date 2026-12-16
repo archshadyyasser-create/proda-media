@@ -55,3 +55,14 @@
 
 ## 16 Dec, calendar rebuild (chat session)
 - Shady asked for the whole schedule to be re-planned. All posts moved to the slots in calendar/CALENDAR.md; queue slots changed; reel time is now 18:00, story 18:30, LinkedIn 11:00. uuids are unchanged, Metricool ids changed.
+
+## 16 Dec 2026 ~21:00 — cover crop incident + full audit of everything scheduled (Shady: "no more mistakes")
+- Instagram and TikTok profile grids crop 9:16 covers to 3:4 (only y 240-1680 shows). Titles were cut on 4 published reels:
+  booth-3-mistakes, floor plan («وين مخططك؟»), sculptures («مجسمك… من الفكرة للواقع»), brand film (bottom Arabic line). Fixed covers
+  in covers_gridsafe/ and on Shady's PC (02_Output\Covers Grid Fix); published covers can only be swapped in the Instagram phone app.
+- Scheduled: covers of 18 Dec (idea to opening) and 23 Dec (lantern) were cut too; replaced in Metricool (new ids 471570367, 471570395), read back byte-identical.
+  All other 30 scheduled reel covers and all 11 Instagram feed posts checked with the crop drawn: OK.
+- Audit of 188 scheduled items (17 Dec - 22 Feb): hashtags on all, no "|" on LinkedIn, no emojis, no "ورشة", phone numbers correct, AI flags consistent,
+  every Instagram post/reel has its story at +30 min, winter/reindeer items are drafts only (will not publish).
+- Same-topic: 20 Dec had two Ramadan posts and 21 Dec two sculpture posts. Swapped the LinkedIn posts of 20 and 21 Dec (new ids 471588777, 471588791).
+- New rule + tools/cover_gridcheck.py in RUNBOOK and calendar/CALENDAR.md.
