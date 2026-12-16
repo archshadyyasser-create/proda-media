@@ -67,7 +67,7 @@
    "pillar": "مجسمات",
    "title_ar": "مجسم يغيّر الاستقبال كله",
    "title_en": "One sculpture that changes the whole reception",
-   "status": "prepped",
+   "status": "scheduled",
    "shots": [
     {
      "sec": 4,
@@ -111,7 +111,7 @@
     }
    ],
    "slot": "2026-12-19",
-   "note": "15 Dec 16:00: Shady rejected the abstract ribbon emblem; chose the stacked balanced stones (2.4 m) and the new script. Start frames in browser IndexedDB lama_frames: T_hook (=stones in lobby, also S_stones), T_f2, T_f3, T_f4, T_f5; also in Flow u/1 project 4061dd1e. No clips yet (old emblem clips discarded). Plan: arch 50 at 03:50 -> hook 4s + s2 + s3; shady.y.ksa 50 after 13:03 -> s4 + s5 + retakes. Faceted-bronze pair concept (S_faceted) kept for a later sculpture reel."
+   "note": "Scheduled 16 Dec. Metricool 470462844 (IG/TT/YT 19 Dec 12:30), story 470462858 (12:35), LinkedIn 470462875 (12:30). 12:30 instead of 20:30 because Dal episode 1 already holds 19 Dec 20:30 on the same accounts. Shots: s1 hook (info@), s2 s3 (arch), s4b (sh.yasser), s5b (info@). Faceted-bronze pair concept (S_faceted) kept for a later sculpture reel."
   },
   {
    "n": 7,
