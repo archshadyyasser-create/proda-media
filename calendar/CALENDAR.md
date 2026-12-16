@@ -14,12 +14,14 @@ This file wins over older times written in any scheduled task, runbook or skill.
 | X (@prodaksa) | 19:30, one post a day, posted by hand from the built-in browser (see X section below) |
 
 ## Rules
-- One evening reel a day. Dal episodes hold 26, 29 Dec and 2, 5, 9, 13, 16 Jan. Lama reels take the slots in `lama/auto/queue.json`.
+- One evening reel a day. Dal episodes hold 26, 29 Dec and 2, 5, 9, 13, 16 Jan; Dal season 2 holds 19, 22, 25, 28, 30 Jan, 2, 5 Feb at 18:00 and 11, 16 Feb at 21:30. Lama reels take the slots in `lama/auto/queue.json`.
 - Never two different posts about one subject on the same day. The same post on several platforms is fine.
 - Date-bound captions stay on their day: 50 days to Ramadan = 20 Dec, 55 days to Founding Day = 29 Dec, 15 days left = 5 Jan.
 - Ramadan booking posts run before 20 Jan, Founding Day booking posts before 31 Jan.
 - The 13:00 idea stories (19 Jan to 7 Feb) are fillers. Keep them when a bigger piece is added, unless it is about the same subject.
-- Nothing is planned yet for 9 to 21 Feb. Batch 3 must cover it too.
+- 9 to 21 Feb has only the two Dal Ramadan nights (11 and 16 Feb, 21:30). Batch 3 must cover the other days.
+- The last-day booking reminders are already taken by Dal: Ramadan on 19 Jan, Founding Day on 30 Jan (reel, story, LinkedIn). Batch 3 must not make a second one on those days.
+- Free evenings left for Lama or campaign reels: 17, 18, 20, 21, 23, 24, 26, 27, 29, 31 Jan and 1, 3, 4, 6, 7 Feb.
 - Posts saved as drafts (winter/reindeer/snowman) stay drafts.
 
 ## Days
@@ -56,35 +58,35 @@ This file wins over older times written in any scheduled task, runbook or skill.
 - **2027-01-16 Sat**: 18:00 in+ti+yo REEL yt:short "رمضان ويوم التأسيس على الأبواب.. ودال محتار و"
 - **2027-01-17 Sun**: 11:00 li "شخصية واحدة وثلاث خامات، وكل خامة تحكي موسمًا"; 13:00 in STORY
 - **2027-01-18 Mon**: 10:00 in REEL "وحش يحب العيال، وزرافة تقيس طولهم. ٥ أفكار مج"; 11:00 li "الأطفال يختارون المكان، والأهل يعودون إليه. خ"; 12:00 ti "وحش يحب العيال، وزرافة تقيس طولهم. ٥ أفكار مج"; 14:00 yo yt:short "٥ أفكار مجسمات للملاهي والحضانات وعيادات الأط"
-- **2027-01-19 Tue**: 13:00 in STORY
+- **2027-01-19 Tue**: 11:00 li DAL S2 "حجز رمضان آخر يوم"; 13:00 in STORY; 18:00 in+ti+yo REEL yt:short DAL S2 "حجز رمضان آخر يوم"; 18:30 in STORY
 - **2027-01-20 Wed**: 13:00 in STORY
 - **2027-01-21 Thu**: 10:00 in REEL "يوم التأسيس في ١٥ رمضان.. وش جهزت لمكانك؟ للم"; 12:00 ti "يوم التأسيس في ١٥ رمضان.. وش جهزت لمكانك؟ للم"; 14:00 yo yt:short "باقات يوم التأسيس من برودا للمولات والمطاعم و"
-- **2027-01-22 Fri**: 13:00 in STORY
+- **2027-01-22 Fri**: 13:00 in STORY; 18:00 in+ti+yo REEL yt:short DAL S2 "كم فنجال تقدر تشرب؟"; 18:30 in STORY
 - **2027-01-23 Sat**: 13:00 in STORY
 - **2027-01-24 Sun**: 10:00 in REEL "نعامة مخبّية راسها في الأباجورة، وقط يتمدد وظ"; 11:00 li "ماذا يحدث حين تحمل قطعة الأثاث فكرة قبل أن تؤ"; 12:00 ti "نعامة مخبّية راسها في الأباجورة، وقط يتمدد وظ"; 14:00 yo yt:short "٥ قطع ديكور مودرن لبيتك: أباجورة نعامة مخبّية"
-- **2027-01-25 Mon**: 13:00 in STORY
+- **2027-01-25 Mon**: 11:00 li DAL S2 "كم فنجال تقدر تشرب؟"; 13:00 in STORY; 18:00 in+ti+yo REEL yt:short DAL S2 "وش داخل المجسم؟"; 18:30 in STORY
 - **2027-01-26 Tue**: 10:00 in REEL "جدار يمدّ لك يده، وكاشير من شوكولاتة. ٥ قطع أ"; 11:00 li "أثاث المتجر يمكن أن يعرض المنتج ويروي قصة الع"; 12:00 ti "جدار يمدّ لك يده، وكاشير من شوكولاتة. ٥ قطع أ"; 14:00 yo yt:short "٥ قطع أثاث وديكور للمحلات والكافيهات: جدار يم"
 - **2027-01-27 Wed**: 10:00 in POST "منصة احتفال تليق بيوم التأسيس. خلفية تراثية و"; 12:00 ti "منصة احتفال تليق بيوم التأسيس. خلفية تراثية و"
-- **2027-01-28 Thu**: 13:00 in STORY
+- **2027-01-28 Thu**: 11:00 li DAL S2 "وش داخل المجسم؟"; 13:00 in STORY; 18:00 in+ti+yo REEL yt:short DAL S2 "مساحتك صغيرة؟"; 18:30 in STORY
 - **2027-01-29 Fri**: 13:00 in STORY; 16:00 yo yt:short "كرسي بطول ٧ أمتار لافتتاح مول أثاث، من تصميم "
-- **2027-01-30 Sat**: 13:00 in STORY
+- **2027-01-30 Sat**: 11:00 li DAL S2 "حجز يوم التأسيس آخر يوم"; 13:00 in STORY; 18:00 in+ti+yo REEL yt:short DAL S2 "حجز يوم التأسيس آخر يوم"; 18:30 in STORY
 - **2027-01-31 Sun**: 13:00 in STORY
-- **2027-02-01 Mon**: 13:00 in STORY
-- **2027-02-02 Tue**: 13:00 in STORY
-- **2027-02-03 Wed**: 13:00 in STORY
+- **2027-02-01 Mon**: 11:00 li DAL S2 "مساحتك صغيرة؟"; 13:00 in STORY
+- **2027-02-02 Tue**: 13:00 in STORY; 18:00 in+ti+yo REEL yt:short DAL S2 "بوابة بنص السعر؟"; 18:30 in STORY
+- **2027-02-03 Wed**: 11:00 li DAL S2 "بوابة بنص السعر؟"; 13:00 in STORY
 - **2027-02-04 Thu**: 13:00 in STORY
-- **2027-02-05 Fri**: 13:00 in STORY
+- **2027-02-05 Fri**: 13:00 in STORY; 18:00 in+ti+yo REEL yt:short DAL S2 "أي مقاس تبي؟"; 18:30 in STORY
 - **2027-02-06 Sat**: 13:00 in STORY
-- **2027-02-07 Sun**: 13:00 in STORY
+- **2027-02-07 Sun**: 11:00 li DAL S2 "أي مقاس تبي؟"; 13:00 in STORY
 - **2027-02-08 Mon**: 21:30 in+ti+yo REEL yt:short "رمضان مبارك عليكم وعلى من تحبون. دال لبس فانو"; 21:30 li "تهنئكم برودا بحلول شهر رمضان المبارك. نسأل ال"; 22:00 in STORY
 - **2027-02-09 Tue**: empty
 - **2027-02-10 Wed**: empty
-- **2027-02-11 Thu**: empty
+- **2027-02-11 Thu**: 21:30 in+ti+yo REEL yt:short DAL S2 "مدفع الإفطار"; 21:30 li DAL S2 "مدفع الإفطار"; 22:00 in STORY
 - **2027-02-12 Fri**: empty
 - **2027-02-13 Sat**: empty
 - **2027-02-14 Sun**: empty
 - **2027-02-15 Mon**: empty
-- **2027-02-16 Tue**: empty
+- **2027-02-16 Tue**: 21:30 in+ti+yo REEL yt:short DAL S2 "دال المسحراتي"; 21:30 li DAL S2 "دال المسحراتي"; 22:00 in STORY
 - **2027-02-17 Wed**: empty
 - **2027-02-18 Thu**: empty
 - **2027-02-19 Fri**: empty
