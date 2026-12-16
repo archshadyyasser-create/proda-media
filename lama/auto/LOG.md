@@ -28,3 +28,16 @@
   Narrow pane layout: the tile menu's Download downloads directly (no 720p submenu). Shady then said he doesn't like the emblem -> idea on hold, 4 alternatives proposed.
 - 15 Dec ~16:00: Shady shared sculpture references (abstract, large). Made 4 original concepts on sh.yasser; he liked faceted pair + balanced stones,
   chose balanced stones for the 19 Dec reel with a new script (title «مجسم يغيّر الاستقبال كله»). New frames on arch (free). Emblem clips (45 cr) discarded.
+
+## 16 Dec 2026 04:11 (scheduled run) — idea 6 logo-sculpture -> scheduled 19 Dec 12:30
+- Credits at start: arch 50, info@ 50, sh.yasser 50, shady.y.ksa 5 (refresh 13:03). At end: none >= 12 (about 5 / 2 / 5 / 5).
+- Clips: s2 s3 s4 (arch), s1 hook + s5 + s5b (info@; first hook timed out and was refunded), s4b (sh.yasser). Dropped: s4 (voice timbre off, 0.70 similarity) and s5 (first syllable of «للمقرات» clipped).
+- Words: every line confirmed by whisper medium, large-v3-turbo and large-v3; the final reel too (match 0.99).
+- Lip sync: s2 s3 s5b PASS check_speech. s4b failed only on lag (+125 ms against a 120 limit; the line has no word starting with ب/م) and was passed on phone_sync.py
+  (b of «الاستقبال» closed, offset -60 ms) and on the lip/voice plot. Final reel: audio +5 ms and picture +4..8 ms against the source clips.
+  phone_sync on the last shot inside the finished mix read -100 ms (limit 90): the same shot alone reads -40, the music moves the letter timing.
+- Voice: flow-native PASS, with a wider spread than before: pitch medians (Praat) 222 / 243 / 228 / 214 Hz, 13.5% lowest to highest, 6-10% between neighbouring shots. Trial 3 of 3 passed.
+- BUG FOUND in build_reel.py: each shot was rounded up to the next 30 fps frame, so the picture fell behind the voice. Measured: booth-3-mistakes 25/83/92/142 ms late per shot, lantern about 33 ms. Fixed.
+  booth-3-mistakes rebuilt as *_synced.mp4; the scheduled post (tonight 20:30, 470210737) was NOT changed.
+- Reel 21.6 s, -13.3 LUFS. Metricool 470462844 (IG/TT/YT), 470462858 (story 12:35), 470462875 (LinkedIn). 12:30 because Dal episode 1 holds 19 Dec 20:30.
+- Leftover credits: furniture-warehouse (20 Dec) frames for all 5 shots + clips s1 s2 s3, all pass. s4 and s5 still to make.

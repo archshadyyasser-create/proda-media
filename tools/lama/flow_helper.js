@@ -1,0 +1,14 @@
+// Paste once per page load in the built-in browser (Flow project page). Added 16 Dec 2026; replaces the 3 snippets in flow_pull.py.
+// 1) keeps Flow's download blob and cancels the click, so nothing is saved on Shady's PC
+window._caught=[];window._blobs={};
+HTMLAnchorElement.prototype.click=function(){window._caught.push(['a.click',this.href,this.download]);};
+const _ocu=URL.createObjectURL;URL.createObjectURL=function(b){const u=_ocu.call(URL,b);window._blobs[u]=b;window._caught.push(['blob',u,b.size,b.type]);return u;};
+window.open=function(u){window._caught.push(['open',u]);return null;};
+// 2) after right-click on the clip + hover "Download" (hover twice until the 720p submenu shows): await window._dl() -> {bytes, chunks, sha}
+window._c=i=>'CHUNK '+window._b64.slice(i*250000,(i+1)*250000);
+window._prep=async function(){const e=window._caught.filter(x=>x[0]==='a.click').slice(-1)[0];if(!e)return JSON.stringify(window._caught);const b=window._blobs[e[1]];const raw=await b.arrayBuffer();const h=[...new Uint8Array(await crypto.subtle.digest('SHA-256',raw))].map(x=>x.toString(16).padStart(2,'0')).join('');const gz=new Uint8Array(await new Response(new Blob([raw]).stream().pipeThrough(new CompressionStream('gzip'))).arrayBuffer());let s='';for(let i=0;i<gz.length;i+=32768){s+=String.fromCharCode.apply(null,gz.subarray(i,i+32768));}window._b64=btoa(s);return JSON.stringify({name:e[2],bytes:raw.byteLength,chunks:Math.ceil(window._b64.length/250000),sha:h})};
+window._dl=async function(){const it=[...document.querySelectorAll('[role=menuitem]')].find(e=>/720p/.test(e.innerText)); if(!it)return 'no submenu'; it.click(); await new Promise(r=>setTimeout(r,7000)); return await window._prep()};
+// 3) pull window._c(0..n-1) with browser_batch, 3 chunks per batch (more gets truncated), then flow_rebuild.py out.mp4 <sha>
+// 4) drop frames saved in IndexedDB 'lama_frames' (same origin for /u/0..3) on the project: await window._drop(['W_f4','W_f5'])
+window._drop=async function(keys,x=620,y=430){const db=await new Promise((r,j)=>{const q=indexedDB.open('lama_frames');q.onsuccess=()=>r(q.result);q.onerror=()=>j(q.error)});const get=k=>new Promise(r=>{const q=db.transaction('f').objectStore('f').get(k);q.onsuccess=()=>r(q.result)});const dt=new DataTransfer();for(const k of keys){dt.items.add(new File([await get(k)],k+'.jpg',{type:'image/jpeg'}));}db.close();let el=document.elementFromPoint(x,y);el.dispatchEvent(new DragEvent('dragenter',{bubbles:true,cancelable:true,dataTransfer:dt,clientX:x,clientY:y}));await new Promise(r=>setTimeout(r,600));el=document.elementFromPoint(x,y);for(const t of ['dragenter','dragover','drop']){el.dispatchEvent(new DragEvent(t,{bubbles:true,cancelable:true,dataTransfer:dt,clientX:x,clientY:y}));await new Promise(r=>setTimeout(r,250));}return el.tagName};
+'ok'

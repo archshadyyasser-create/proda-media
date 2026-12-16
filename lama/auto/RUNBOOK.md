@@ -59,6 +59,10 @@ Reply to him in Egyptian Arabic. No emojis in posts.
   All four accounts can be used for video (u/0 info@, u/1 arch, u/2 shady.y.ksa, u/3 sh.yasser@proda-sa.com).
   Do not use Claude in Chrome. Credits refresh at different times per account (arch 03:50, shady.y.ksa 13:03; check
   the others in the avatar menu): spend each account's credits before ITS refresh time.
+- FASTER, 16 Dec: paste tools/lama/flow_helper.js after every page load. It holds the interceptor, `_dl()` (720p -> gzip + SHA-256, about half the
+  chunks), `_c(i)` and `_drop([...keys])` for frames in IndexedDB `lama_frames`. Pull 3 chunks per browser_batch (more is truncated), rebuild with
+  `python3 tools/lama/flow_rebuild.py shots/sN.mp4 <sha>`. The download submenu opens only after two or three hovers on "Download".
+  Open one tab per account (tabs_create + navigate; preview_start reuses the same tab). Credits: avatar menu inside a project.
 - Moving a frame image to another account: in the built-in browser, fetch the tile's /asb/...=s0 URL on the source
   account page, keep it as a dataURL in localStorage, open the target account's project and drop it on the
   composer's parent DIV with a synthetic DragEvent.
@@ -76,6 +80,10 @@ Reply to him in Egyptian Arabic. No emojis in posts.
   shot's `in` to just before the first syllable; re-run check_speech.py on the trimmed clip (ffmpeg -ss in).
 - Najdi speech: the masculine suffix -ه is spoken -ah (ونركّبه = wanrakkbah); Whisper writes it ونركبها. That is correct
   dialect, not a wrong word; keep the standard spelling in the subtitle.
+- LETTER-LEVEL CHECK (16 Dec): `python3 tools/lama/phone_sync.py clip.mp4 "<line romanized as spoken>"`. It times every letter in the voice and
+  demands closed lips on every b/m plus a best lip offset within 90 ms. It failed test clips that were broken on purpose by 250-300 ms, so it is the
+  deciding test when check_speech.py fails only on corr/lag (e.g. a line with no word starting with ب/م). Lips lead the voice by 40-80 ms in good clips.
+- Confirm words with whisper large-v3 AND large-v3-turbo too: medium dropped the first syllable of «للمقرات» and the ending of «نقصّه».
 Run on every dialogue shot BEFORE using it, and again on the final reel:
 - `python3 tools/lama/check_speech.py shots/sN.mp4 "<line_ar>"` (setup lines are in its header).
   It whispers the clip, matches every scripted word (dialect spelling tolerated), and scores lip sync.
@@ -114,15 +122,19 @@ Shady does not want money wasted. ElevenLabs Creator renews ~6 Jan 2027 (about 2
   hyperframes skill (`plugin-cli.mjs render`), 1080x1920, 4.4 s.
 - Write `spec.json` (see header of `tools/lama/build_reel.py`): shot in-points trimmed to the speech, subtitles a/b from
   whisper, Arabic = line_ar, English = sub_en; hook shot mode `sfx`, `loud_shot` = 0.
+- Shot lengths must be multiples of 1/30 s (write 115/30, not 3.85) and in-points should sit on a 24 fps frame (n/24). Until 16 Dec the builder rounded
+  each shot up a frame, so the picture slid up to 140 ms behind the voice by the last shot; build_reel.py now cuts exact frames and refuses other lengths.
+- Music: prefer PRODA's own oud tracks in tools/lama/music (PRODA_Andalus_03_Calm_VO_Full, +4.8 dB) over the generic warm_corporate.
 - `python3 tools/lama/build_reel.py spec.json PRODA_Lama_<slug>.mp4`
 - Check: frames at every cue (no text collisions; subimg.py asserts), loudness ≈ -14 LUFS, whisper the final file,
   no black first frame.
 - Cover + story: `python3 tools/lama/covers.py <clean frame of a Lama shot, without subtitles> "<title_ar>" "<title_en>" cover.jpg story.jpg`.
-  Look at both.
+  Look at both. Text and logo now stay inside Instagram's grid crop (y 270-1650); add --one-line when a short title would cover the face or object.
 
 ## 6. Save and host
 - Push `lama/auto/out/<slug>/` (mp4, cover, story) to the repo; check each raw URL returns 200.
 - Save mp4 + cover to Shady's PC: `C:\Users\shady\Videos\PRODA Studio\02_Output\PRODA Lama Daily\<slug>\` (device_commit_files).
+  If the folder is not connected, device_request_folder_access is approved automatically. Files over 25 MB: SendUserFile first, then commit by its fileUuid.
 
 ## 7. Schedule (Metricool, blogId 8132934, Asia/Riyadh)
 - Publish date: the idea's `slot` in queue.json, 20:30 (story 20:35). Work on ideas in slot order (queue.json is sorted
@@ -133,6 +145,7 @@ Shady does not want money wasted. ElevenLabs Creator renews ~6 Jan 2027 (about 2
   about the same subject (e.g. lantern, crescent, tent/ghabga, restaurant facade, souq, majlis, horse/Founding Day
   symbols, stage, deadline, booth), move this reel to the nearest day without that subject, and change the slot in
   queue.json. The same post on several platforms the same day is fine; two different posts on one subject are not.
+- TIME CLASH: other sessions also publish at 20:30 (the «وين دال؟» episodes). If 20:30 that day already holds a reel on the same accounts, keep the day and use 12:30 (story 12:35).
 - Post A: providers instagram + tiktok + youtube. instagramData {type REEL, isAiGenerated true}, tiktokData {title, isAigc true,
   privacyOption PUBLIC_TO_EVERYONE}, youtubeData {type short, title "<title_ar> | برودا #shorts", madeForKids false,
   isAiGeneratedContent true, category HOWTO_STYLE}, videoThumbnailUrl = cover. Caption: Saudi dialect 2–3 lines +

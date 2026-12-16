@@ -5,7 +5,7 @@ shots = [
  dict(file='shots/s2.mp4', **{'in': 0.40}, len=4.2, mode='sync', ar='أول غلطة:', en='Mistake one:', a=0.05, b=1.70, zoom=None),
  dict(file='shots/s3.mp4', **{'in': 0.0}, len=3.6, mode='sync', ar='الثانية:', en='Two:', a=0.05, b=1.10, zoom=None),
  dict(file='shots/s4.mp4', **{'in': 1.05}, len=3.5, mode='sync', ar='والثالثة:', en='Three:', a=0.05, b=1.25, zoom=None),
- dict(file='shots/s5.mp4', **{'in': 0.85}, len=3.55, mode='sync', ar='خلّ بوثك علينا…', en='Leave your booth to us,', a=0.05, b=1.25, zoom=None),
+ dict(file='shots/s5.mp4', **{'in': 0.85}, len=106/30, mode='sync', ar='خلّ بوثك علينا…', en='Leave your booth to us,', a=0.05, b=1.25, zoom=None),
 ]
 extra = [
  [0, '٣ أخطاء تخرب بوثك في المعرض', '3 mistakes that ruin your exhibition booth', 0.30, 3.70],
@@ -22,7 +22,7 @@ for s in shots:
                                        '-ac', '1', '-ar', str(sr), '-af', 'afade=t=in:d=0.03', '-f', 'f32le', '-'])
         a = np.frombuffer(raw, np.float32).copy(); n = min(len(a), int(s['len'] * sr))
         fo = int(0.06 * sr); a[n - fo:n] *= np.linspace(1, 0, fo)
-        i0 = int(t * sr); track[i0:i0 + n] += a[:n]
+        i0 = int(round(t * sr)); track[i0:i0 + n] += a[:n]
     t += s['len']
 with wave.open('dialog_native.wav', 'wb') as w:
     w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
