@@ -1,4 +1,4 @@
-# Lama looks (16 Dec 2026; Shady approved A B D E F, C and G remade on his notes)
+# Lama looks (APPROVED by Shady, 16 Dec 2026)
 
 Seven outfit and hair looks. Shady, 16 Dec: always long abayas, never a jacket; Ramadan ads use look G (loose tarha). Face, beauty mark (her left cheek), skin tone, hair colour, body and height stay as in
 `lama/ref/lama_face.png` / `lama_full.png`; only the clothes and hairstyle change. Small gold hoop earrings in every look.
@@ -19,3 +19,6 @@ Accepted reel frames score 0.64-0.71, so all six are at least as close. Beauty m
 
 How to use: one look per reel, the same look in every shot of that reel. Make start frames with the look's sheet
 as an extra ingredient next to lama_face.png, and keep the look's hair/outfit sentence word for word in the prompt.
+
+Rotation: pick the look that fits the reel's subject (the "Best for" column). If none fits, rotate A, B, D, E week by week.
+G only for Ramadan ads; F for Founding Day. Look sheets are also in the browser's IndexedDB `lama_frames` as LOOK_A ... LOOK_G.

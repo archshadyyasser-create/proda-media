@@ -29,6 +29,7 @@ Reply to him in Egyptian Arabic. No emojis in posts.
 - Photoreal, real light, slightly imperfect; no text, no logos, no signs. The hook shot (shot 1) has no Lama.
 - LOOKS (16 Dec): Lama rotates outfits and hair from `lama/ref/looks/` (see its README). Face and body never change. Always a long abaya,
   never a jacket or coat. One look per reel, the same look in every shot. Ramadan ads: look G only (loose tarha, not pinned or tied).
+  Approved by Shady 16 Dec. Pick by subject (README "Best for"), else rotate A B D E weekly. Add LOOK_<x> from IndexedDB as an ingredient.
 - Look at every frame (Read the image) before using it; redo any with a wrong face/outfit, extra fingers, text, or a Christmas look.
 
 ## 2. Video in Flow
