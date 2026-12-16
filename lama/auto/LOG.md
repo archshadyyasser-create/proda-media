@@ -41,3 +41,14 @@
   booth-3-mistakes rebuilt as *_synced.mp4; the scheduled post (tonight 20:30, 470210737) was NOT changed.
 - Reel 21.6 s, -13.3 LUFS. Metricool 470462844 (IG/TT/YT), 470462858 (story 12:35), 470462875 (LinkedIn). 12:30 because Dal episode 1 holds 19 Dec 20:30.
 - Leftover credits: furniture-warehouse (20 Dec) frames for all 5 shots + clips s1 s2 s3, all pass. s4 and s5 still to make.
+
+## 16 Dec 2026 13:15 (follow-up, shady.y.ksa credits) — idea 7 furniture-warehouse -> scheduled 20 Dec 20:30
+- The dawn run had already scheduled logo-sculpture (19 Dec 12:30), so shady.y.ksa's 50 credits went to furniture-warehouse s4/s5 (frames W_f4/W_f5 from IndexedDB, new u/2 project 4824ca77).
+- s4 take 1: words 1.0 (medium, large-v3, turbo) but phone_sync FAIL: the second m of «مؤتمرك» had open lips (closure came ~100 ms early, during the t). Speech also started late (1.25 s). Dropped.
+- s4 take 2 (added "starts speaking immediately", "presses her lips together on every m and b"): words 1.0 on all three models, check_speech PASS (anchor), phone_sync PASS (all 4 b/m closed, offset -40 ms).
+- s5: words 1.0 on all three models, check_speech PASS (corr 0.66 + anchor), phone_sync PASS (3/3 m closed, offset -80 ms). Voice starts at 0.05 s; «كلمنا» heard in full by large-v3 and turbo.
+- Voice: flow-native. Pitch medians (Praat) s2 228 / s3 203 / s4 238 / s5 216 Hz (17% lowest to highest; neighbours 11 / 17 / 9%). Speaker similarity (resemblyzer): s3-s4 0.85, s4-s5 0.81, s2 is the outlier at 0.72-0.77 with the rest (s2 is from the dawn run). Wider than the 10% target; accepted, flag for the next reels.
+- Reel 21.8 s, -13.2 LUFS. Final whisper (large-v3 + turbo): all 24 words in order. Frames looked at every cue; no text collisions (s4 English split into two cues to fit).
+- Same-topic: nothing about furniture on 19-21 Dec; 20 Dec 20:30 had only a draft story. Metricool 470904733 (IG/TT/YT), 470904871 (story 20:35), read back: hashtags + AI flags OK.
+- Raw main URLs gave 404 for a few minutes after the push (CDN); used the commit-SHA raw URLs for Metricool instead.
+- Credits left on u/2: 8. Container had been reset: whisper large models, transformers and resemblyzer were reinstalled.
