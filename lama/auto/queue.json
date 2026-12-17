@@ -114,56 +114,56 @@
       "note": "Scheduled 16 Dec. Metricool 470462844 (IG/TT/YT 19 Dec 12:30), story 470462858 (12:35), LinkedIn 470462875 (12:30). 12:30 instead of 20:30 because Dal episode 1 already holds 19 Dec 20:30 on the same accounts. Shots: s1 hook (info@), s2 s3 (arch), s4b (sh.yasser), s5b (info@). Faceted-bronze pair concept (S_faceted) kept for a later sculpture reel. | Calendar rebuilt 16 Dec (Shady): slot 2026-12-19 -> 2026-12-20, 18:00."
     },
     {
-      "n": 7,
-      "slug": "furniture-warehouse",
+      "n": 21,
+      "slug": "match-nights",
       "pillar": "تأجير أثاث",
-      "title_ar": "أكثر من ٤٠٠٠ قطعة أثاث جاهزة لفعاليتك",
-      "title_en": "4,000+ furniture pieces ready for your event",
-      "status": "scheduled",
+      "title_ar": "فان زون جاهز في مكانك",
+      "title_en": "A ready fan zone at your place",
+      "status": "todo",
       "shots": [
         {
           "sec": 4,
           "mode": "sfx",
-          "scene": "a huge warehouse with long rows of event furniture",
-          "action": "smooth gliding camera move down the aisle, lights switching on row by row",
+          "scene": "an empty modern cafe terrace in Riyadh at night, a large blank dark screen on a black steel frame, string lights off, bare wooden deck",
+          "action": "the string lights switch on bulb by bulb, then the big screen lights up with a plain green football pitch seen from above, warm light spreads over the terrace",
           "line_ar": null,
           "sub_en": null
         },
         {
           "sec": 5,
           "mode": "sync",
-          "scene": "Lama walking down the warehouse aisle",
-          "action": "Lama walks and speaks",
-          "line_ar": "هنا عندنا أكثر من ٤٠٠٠ قطعة أثاث جاهزة",
-          "sub_en": "We have over 4,000 furniture pieces ready"
+          "scene": "Lama (look E) on the same terrace at night, waist up, the lit screen with the plain green pitch softly blurred behind her",
+          "action": "Lama faces camera and speaks",
+          "line_ar": "ليالي المباريات قرّبت… ومكانك جاهز؟",
+          "sub_en": "Match nights are close. Is your place ready?"
         },
         {
           "sec": 5,
           "mode": "sync",
-          "scene": "Lama sitting on a majlis seating set in the warehouse",
-          "action": "Lama gestures around and speaks",
-          "line_ar": "مجالس، كنب، طاولات، وجلسات خارجية",
-          "sub_en": "Majlis sets, sofas, tables and outdoor seating"
+          "scene": "Lama beside rows of beige sofas, low tables and outdoor seating arranged in an arc facing the big screen",
+          "action": "Lama gestures once toward the seating, hand below chin height, and speaks",
+          "line_ar": "نجهز لك الجلسات والشاشة والإضاءة",
+          "sub_en": "We set up the seating, the screen and the lighting"
         },
         {
           "sec": 5,
           "mode": "sync",
-          "scene": "a finished conference hall setup with lounges, Lama standing in it",
-          "action": "Lama speaks to camera",
-          "line_ar": "لمعرضك أو مؤتمرك… نوصّل ونركّب",
-          "sub_en": "For your exhibition or conference, delivered and set up"
+          "scene": "Lama inside a modern company majlis: floor seating in deep red sadu pattern along two walls, big screen with the plain green pitch, Arabic coffee on a low table",
+          "action": "Lama faces camera and speaks",
+          "line_ar": "للكافيه، ولمقر شركتك، وللمجمع السكني",
+          "sub_en": "For your cafe, your office or your compound"
         },
         {
           "sec": 4,
           "mode": "sync",
-          "scene": "medium close shot of Lama in the event hall",
+          "scene": "chest-up close shot of Lama on the terrace, string lights blurred behind",
           "action": "Lama smiles and speaks",
-          "line_ar": "كلمنا ونجهز لك المكان كامل",
-          "sub_en": "Call us and we set up the whole space"
+          "line_ar": "كلمنا قبل أول مباراة",
+          "sub_en": "Call us before the first match"
         }
       ],
       "slot": "2026-12-21",
-      "note": "Scheduled 16 Dec. Metricool 470904733 (IG/TT/YT 20 Dec 20:30), story 470904871 (20:35). No LinkedIn (Sunday). Shots: s1 s2 s3 (16 Dec dawn run), s4 (take 2) + s5 on shady.y.ksa 16 Dec 13:16. In-points: s1 0, s2 0.7083, s3 1.0416, s4 0.25, s5 0. | Calendar rebuilt 16 Dec (Shady): slot 2026-12-20 -> 2026-12-21, 18:00."
+      "note": "Asked for by Shady on 17 Dec. PRIORITY: produce this one first on the next run. Never show or say the tournament name, its logo, trophy, mascot, team shirts, crests or flags: the screen shows only a plain green pitch with white lines. Caption: add \"ترخيص عرض المباريات للجمهور على صاحب المكان\". Look E (navy). Same subject already posted 17 Dec (carousel, Dal film) and 18 Dec."
     },
     {
       "n": 1,
@@ -1048,6 +1048,58 @@
       ],
       "slot": "2027-01-14",
       "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-11 -> 2027-01-14, 18:00."
+    },
+    {
+      "n": 7,
+      "slug": "furniture-warehouse",
+      "pillar": "تأجير أثاث",
+      "title_ar": "أكثر من ٤٠٠٠ قطعة أثاث جاهزة لفعاليتك",
+      "title_en": "4,000+ furniture pieces ready for your event",
+      "status": "scheduled",
+      "shots": [
+        {
+          "sec": 4,
+          "mode": "sfx",
+          "scene": "a huge warehouse with long rows of event furniture",
+          "action": "smooth gliding camera move down the aisle, lights switching on row by row",
+          "line_ar": null,
+          "sub_en": null
+        },
+        {
+          "sec": 5,
+          "mode": "sync",
+          "scene": "Lama walking down the warehouse aisle",
+          "action": "Lama walks and speaks",
+          "line_ar": "هنا عندنا أكثر من ٤٠٠٠ قطعة أثاث جاهزة",
+          "sub_en": "We have over 4,000 furniture pieces ready"
+        },
+        {
+          "sec": 5,
+          "mode": "sync",
+          "scene": "Lama sitting on a majlis seating set in the warehouse",
+          "action": "Lama gestures around and speaks",
+          "line_ar": "مجالس، كنب، طاولات، وجلسات خارجية",
+          "sub_en": "Majlis sets, sofas, tables and outdoor seating"
+        },
+        {
+          "sec": 5,
+          "mode": "sync",
+          "scene": "a finished conference hall setup with lounges, Lama standing in it",
+          "action": "Lama speaks to camera",
+          "line_ar": "لمعرضك أو مؤتمرك… نوصّل ونركّب",
+          "sub_en": "For your exhibition or conference, delivered and set up"
+        },
+        {
+          "sec": 4,
+          "mode": "sync",
+          "scene": "medium close shot of Lama in the event hall",
+          "action": "Lama smiles and speaks",
+          "line_ar": "كلمنا ونجهز لك المكان كامل",
+          "sub_en": "Call us and we set up the whole space"
+        }
+      ],
+      "slot": "2027-01-17",
+      "note": "Scheduled 16 Dec. Metricool 470904733 (IG/TT/YT 20 Dec 20:30), story 470904871 (20:35). No LinkedIn (Sunday). Shots: s1 s2 s3 (16 Dec dawn run), s4 (take 2) + s5 on shady.y.ksa 16 Dec 13:16. In-points: s1 0, s2 0.7083, s3 1.0416, s4 0.25, s5 0. | Calendar rebuilt 16 Dec (Shady): slot 2026-12-20 -> 2026-12-21, 18:00. | 17 Dec: slot 21 Dec -> 17 Jan 2027 18:00, making room for match-nights (24 Dec already has a furniture post at 10:00)."
     }
   ]
 }
