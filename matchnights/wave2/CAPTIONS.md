@@ -1,4 +1,4 @@
-# Fan zone, second wave (approved and scheduled 17 Dec 2026)
+# SUPERSEDED: do not use. Old dates. Use `matchnights/europe/CAPTIONS.md`. (Fan zone, second wave, 17 Dec 2026)
 
 Rules: no tournament name, logo, teams or flags; AI images carry «تصوّر توضيحي» and the platform AI flag; licence line in every caption.
 

@@ -1,4 +1,4 @@
-# Europe nights (prepared 17 Dec 2026, waiting for Shady's yes; nothing scheduled)
+# Europe nights (approved by Shady and scheduled 17 Dec 2026)
 
 Rules: no competition names, club names, logos, crests or flags; AI images carry «تصوّر توضيحي» and the platform AI flag; licence line in every caption. Dates: `ideas/2026-12-17_europe-nights.md`; check them again 3 days before each post.
 
