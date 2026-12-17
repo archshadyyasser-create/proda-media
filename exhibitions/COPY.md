@@ -1,4 +1,4 @@
-# After-Eid exhibitions: captions (DRAFT, designs final 17 Dec, waiting for Shady to approve the dates, nothing scheduled)
+# After-Eid exhibitions: captions (SCHEDULED in Metricool on 17 Dec 2026)
 
 Show names are used as plain text only. No show logo without the organiser's approval. Dates checked on the organisers' own pages on 17 Dec 2026
 (see `ideas/exhibitions-2027.md`); check them again the week before each post. "8 weeks / 6 weeks" is PRODA's recommended planning time, not an organiser rule.
@@ -11,9 +11,9 @@ Show names are used as plain text only. No show logo without the organiser's app
 | Cityscape West KSA | Wed 20 Jan | brief date 1 Feb |
 | LEAP | Wed 27 Jan | brief date 15 Feb |
 | CPHI Middle East | Tue 2 Feb | brief date 1 Mar |
-| Big 5 Construct Saudi, SEA Expo, Beautyworld Riyadh | mid March, after Eid | brief dates 29 Mar, 6 Apr, 26 Apr |
+| Big 5 Construct Saudi, SEA Expo, Beautyworld Riyadh | Mon 15, Wed 17, Sun 21 Mar | brief dates 29 Mar, 6 Apr, 26 Apr |
 
-Instagram story 30 minutes after each Instagram post; TikTok 12:00.
+Instagram story 30 minutes after each Instagram post; TikTok 12:00. LEAP only: Instagram and TikTok at 18:00, because 10:00 was taken that day. The texts in Metricool win over the drafts below.
 
 ## Instagram and TikTok (Saudi dialect)
 

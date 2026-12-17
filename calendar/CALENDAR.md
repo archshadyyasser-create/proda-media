@@ -44,7 +44,7 @@ This file wins over older times written in any scheduled task, runbook or skill.
 - **2027-01-01 Fri**: 10:00 in REEL "الهلال.. أول شي يشوفه زوّارك في رمضان. في الب"; 12:00 ti "الهلال.. أول شي يشوفه زوّارك في رمضان. نصنعه "; 14:00 yo yt:short "هلال رمضان المضيء، نصنعه في مصنعنا بالرياض بأ"; 18:00 LAMA (to produce): من التمديدات… لآخر لمسة
 - **2027-01-02 Sat**: 11:00 li "الهلال هو أول ما يراه زوارك في رمضان. في البه"; 18:00 in+ti+yo REEL yt:short "بلوك فوم أبيض.. وش تتوقعون يطلع منه؟ دال دخل "
 - **2027-01-03 Sun**: 10:00 in POST "رحلة الفانوس.. من الرسم للتركيب. ٤ مراحل داخل"; 11:00 li "رحلة الفانوس من الرسم إلى التركيب، في أربع مر"; 12:00 ti "رحلة الفانوس.. من الرسم للتركيب. ٤ مراحل داخل"; 18:00 LAMA (to produce): افتتاحك يحتاج شي يوقف الناس
-- **2027-01-04 Mon**: 13:00 in STORY; 18:00 LAMA (to produce): واجهة مطعمك في رمضان
+- **2027-01-04 Mon**: 10:00 in POST + 10:30 STORY + 11:00 li + 12:00 ti EXHIBITIONS "NRF Big Show Middle East"; 13:00 in STORY; 18:00 LAMA (to produce): واجهة مطعمك في رمضان
 - **2027-01-05 Tue**: 10:00 in POST "باقي ١٥ يوم على آخر موعد لحجز ديكور رمضان. بع"; 11:00 li "بقي ١٥ يوماً على آخر موعد لحجز ديكورات رمضان."; 12:00 ti "باقي ١٥ يوم على آخر موعد لحجز ديكور رمضان. بع"; 18:00 in+ti+yo REEL yt:short "الناس تمشي قدام محلك وما توقف؟ دال صار عطر، و"
 - **2027-01-06 Wed**: 11:00 li "كل مجسم يبدأ كتلة بيضاء لا توحي بشيء. في الحل"; 13:00 in STORY; 18:00 LAMA (to produce): غبقة شركتك علينا
 - **2027-01-07 Thu**: 10:00 in REEL "رمضان قرّب.. ومكانك لازم يكون جاهز. سواء عندك"; 11:00 li "لماذا يتوقف المارّة أمام متجر دون آخر؟ في الح"; 12:00 ti "رمضان قرّب.. ومكانك لازم يكون جاهز. سواء عندك"; 14:00 yo yt:short "فوانيس عملاقة، أهلّة مضيئة، خيام رمضانية وواج"; 18:00 LAMA (to produce): منصة احتفال تليق بجهتك
@@ -52,28 +52,28 @@ This file wins over older times written in any scheduled task, runbook or skill.
 - **2027-01-09 Sat**: 18:00 in+ti+yo REEL yt:short "الضيف وصل.. وما فيه كرسي! دال تصرّف وصار هو ا"
 - **2027-01-10 Sun**: 10:00 in POST "ديكور رمضان.. لكل مكان. مول، مطعم، كافيه، محل"; 11:00 li "لكل منشأة زوارها، ولكل زوار تجربة تناسبهم. في"; 12:00 ti "ديكور رمضان.. لكل مكان. مول، مطعم، كافيه، محل"; 18:00 LAMA (to produce): سوق شعبي داخل مقر شركتك
 - **2027-01-11 Mon**: 11:00 li "الحل المؤقت يخدم دقائق، والأثاث المناسب يخدم "; 13:00 in STORY; 18:00 LAMA (to produce): الخيل العربية… مجسم بطول ٣ أمتار
-- **2027-01-12 Tue**: 13:00 in STORY; 18:00 LAMA (to produce): آخر موعد لحجز ديكور رمضان: ٢٠ يناير
-- **2027-01-13 Wed**: 18:00 in+ti+yo REEL yt:short "باقي ٨ ثواني على الافتتاح.. والقوس ما اكتمل! "
+- **2027-01-12 Tue**: 10:00 in POST + 10:30 STORY + 11:00 li + 12:00 ti EXHIBITIONS "Jeddah Construct"; 13:00 in STORY; 18:00 LAMA (to produce): آخر موعد لحجز ديكور رمضان: ٢٠ يناير
+- **2027-01-13 Wed**: 10:00 in POST + 10:30 STORY + 11:00 li + 12:00 ti EXHIBITIONS "agencies and organisers"; 18:00 in+ti+yo REEL yt:short "باقي ٨ ثواني على الافتتاح.. والقوس ما اكتمل! "
 - **2027-01-14 Thu**: 10:00 in POST "من فانوس الطاولة.. لمجسم أطول من الباب. مجسما"; 11:00 li "في الفعاليات يُقاس العمل بلحظة واحدة: لحظة ال"; 12:00 ti "من فانوس الطاولة.. لمجسم أطول من الباب. مجسما"; 18:00 LAMA (to produce): مجلس نجدي داخل مقرك
 - **2027-01-15 Fri**: 13:00 in STORY; 16:00 yo yt:video "من فكرة لتجربة. برودا: تصميم وتصنيع وتنفيذ ال"
 - **2027-01-16 Sat**: 18:00 in+ti+yo REEL yt:short "رمضان ويوم التأسيس على الأبواب.. ودال محتار و"
 - **2027-01-17 Sun**: 11:00 li "شخصية واحدة وثلاث خامات، وكل خامة تحكي موسمًا"; 13:00 in STORY; 18:00 in+ti+yo REEL yt:short "أكثر من ٤٠٠٠ قطعة أثاث جاهزة لفعاليتك: مجالس،"; 18:30 in STORY
 - **2027-01-18 Mon**: 10:00 in REEL "وحش يحب العيال، وزرافة تقيس طولهم. ٥ أفكار مج"; 11:00 li "الأطفال يختارون المكان، والأهل يعودون إليه. خ"; 12:00 ti "وحش يحب العيال، وزرافة تقيس طولهم. ٥ أفكار مج"; 14:00 yo yt:short "٥ أفكار مجسمات للملاهي والحضانات وعيادات الأط"
 - **2027-01-19 Tue**: 11:00 li DAL S2 "حجز رمضان آخر يوم"; 13:00 in STORY; 18:00 in+ti+yo REEL yt:short DAL S2 "حجز رمضان آخر يوم"; 18:30 in STORY
-- **2027-01-20 Wed**: 13:00 in STORY
+- **2027-01-20 Wed**: 10:00 in POST + 10:30 STORY + 11:00 li + 12:00 ti EXHIBITIONS "Cityscape West KSA"; 13:00 in STORY
 - **2027-01-21 Thu**: 10:00 in REEL "يوم التأسيس في ١٥ رمضان.. وش جهزت لمكانك؟ للم"; 12:00 ti "يوم التأسيس في ١٥ رمضان.. وش جهزت لمكانك؟ للم"; 14:00 yo yt:short "باقات يوم التأسيس من برودا للمولات والمطاعم و"
 - **2027-01-22 Fri**: 13:00 in STORY; 18:00 in+ti+yo REEL yt:short DAL S2 "كم فنجال تقدر تشرب؟"; 18:30 in STORY
 - **2027-01-23 Sat**: 13:00 in STORY
 - **2027-01-24 Sun**: 10:00 in REEL "نعامة مخبّية راسها في الأباجورة، وقط يتمدد وظ"; 11:00 li "ماذا يحدث حين تحمل قطعة الأثاث فكرة قبل أن تؤ"; 12:00 ti "نعامة مخبّية راسها في الأباجورة، وقط يتمدد وظ"; 14:00 yo yt:short "٥ قطع ديكور مودرن لبيتك: أباجورة نعامة مخبّية"
 - **2027-01-25 Mon**: 11:00 li DAL S2 "كم فنجال تقدر تشرب؟"; 13:00 in STORY; 18:00 in+ti+yo REEL yt:short DAL S2 "وش داخل المجسم؟"; 18:30 in STORY
 - **2027-01-26 Tue**: 10:00 in REEL "جدار يمدّ لك يده، وكاشير من شوكولاتة. ٥ قطع أ"; 11:00 li "أثاث المتجر يمكن أن يعرض المنتج ويروي قصة الع"; 12:00 ti "جدار يمدّ لك يده، وكاشير من شوكولاتة. ٥ قطع أ"; 14:00 yo yt:short "٥ قطع أثاث وديكور للمحلات والكافيهات: جدار يم"
-- **2027-01-27 Wed**: 10:00 in POST "منصة احتفال تليق بيوم التأسيس. خلفية تراثية و"; 12:00 ti "منصة احتفال تليق بيوم التأسيس. خلفية تراثية و"
+- **2027-01-27 Wed**: 10:00 in POST "منصة احتفال تليق بيوم التأسيس. خلفية تراثية و"; 12:00 ti "منصة احتفال تليق بيوم التأسيس. خلفية تراثية و"; 11:00 li + 18:00 in POST and ti + 18:30 STORY EXHIBITIONS "LEAP" (10:00 was taken)
 - **2027-01-28 Thu**: 11:00 li DAL S2 "وش داخل المجسم؟"; 13:00 in STORY; 18:00 in+ti+yo REEL yt:short DAL S2 "مساحتك صغيرة؟"; 18:30 in STORY
 - **2027-01-29 Fri**: 13:00 in STORY; 16:00 yo yt:short "كرسي بطول ٧ أمتار لافتتاح مول أثاث، من تصميم "
 - **2027-01-30 Sat**: 11:00 li DAL S2 "حجز يوم التأسيس آخر يوم"; 13:00 in STORY; 18:00 in+ti+yo REEL yt:short DAL S2 "حجز يوم التأسيس آخر يوم"; 18:30 in STORY
 - **2027-01-31 Sun**: 13:00 in STORY
 - **2027-02-01 Mon**: 11:00 li DAL S2 "مساحتك صغيرة؟"; 13:00 in STORY
-- **2027-02-02 Tue**: 13:00 in STORY; 18:00 in+ti+yo REEL yt:short DAL S2 "بوابة بنص السعر؟"; 18:30 in STORY
+- **2027-02-02 Tue**: 10:00 in POST + 10:30 STORY + 11:00 li + 12:00 ti EXHIBITIONS "CPHI Middle East"; 13:00 in STORY; 18:00 in+ti+yo REEL yt:short DAL S2 "بوابة بنص السعر؟"; 18:30 in STORY
 - **2027-02-03 Wed**: 11:00 li DAL S2 "بوابة بنص السعر؟"; 13:00 in STORY
 - **2027-02-04 Thu**: 13:00 in STORY
 - **2027-02-05 Fri**: 13:00 in STORY; 18:00 in+ti+yo REEL yt:short DAL S2 "أي مقاس تبي؟"; 18:30 in STORY
@@ -94,11 +94,19 @@ This file wins over older times written in any scheduled task, runbook or skill.
 - **2027-02-20 Sat**: empty
 - **2027-02-21 Sun**: empty
 - **2027-02-22 Mon**: 21:30 in+ti+yo REEL yt:short "انفتح الباب، وحيّاكم الله. ثلاثة قرون من يوم "; 21:30 li "ثلاثة قرون على يوم بدينا. في يوم التأسيس نستح"; 22:00 in STORY
+- **2027-03-15 Mon**: 10:00 in POST + 10:30 STORY + 11:00 li + 12:00 ti EXHIBITIONS "Big 5 Construct Saudi"
+- **2027-03-17 Wed**: 10:00 in POST + 10:30 STORY + 11:00 li + 12:00 ti EXHIBITIONS "SEA Expo"
+- **2027-03-21 Sun**: 10:00 in POST + 10:30 STORY + 11:00 li + 12:00 ti EXHIBITIONS "Beautyworld Riyadh"
 
 ## Match nights campaign (Shady approved 17 Dec 2026)
 - Fan zone offer (seating + screen + lighting) for cafes, company HQs and compounds. First match Thu 7 Jan 2027, last one 5 Feb. Files in `matchnights/`.
 - Never use the tournament name, logo, trophy, mascot, crests, shirts or flags. Every caption says the public-screening licence is on the venue.
 - Dal was rebuilt in the cloud from the published frames (`matchnights/src/lib.py`), not from the original .blend on Shady's PC.
+
+## Exhibitions campaign (scheduled 17 Dec 2026, Shady's yes)
+- 8 shows for exhibitors plus one post for organisers and agencies. Files and captions: `exhibitions/`.
+- CHECK BEFORE EACH POST: three days before every exhibitions post, read the show's own site (links in `ideas/exhibitions-2027.md`). If the dates moved, fix the images and captions or pull the post. Automechanika Riyadh already moved once.
+- Show names in plain text only, never a show logo, unless the organiser approved it in writing. Keep the line that PRODA is not the organiser.
 
 ## Reel covers: Instagram profile grid crop (Shady, 16 Dec: text cut on covers = fatal mistake)
 - The Instagram AND TikTok profile grids show every reel cover cropped to 3:4 from the centre: on a 1080x1920 cover only y 240-1680 is visible.
