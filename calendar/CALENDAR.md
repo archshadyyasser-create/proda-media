@@ -23,6 +23,7 @@ This file wins over older times written in any scheduled task, runbook or skill.
 - The last-day booking reminders are already taken by Dal: Ramadan on 19 Jan, Founding Day on 30 Jan (reel, story, LinkedIn). Batch 3 must not make a second one on those days.
 - Free evenings left for Lama or campaign reels: 17, 18, 20, 21, 23, 24, 26, 27, 29, 31 Jan and 1, 3, 4, 6, 7 Feb.
 - Posts saved as drafts (winter/reindeer/snowman) stay drafts.
+- LinkedIn format for NEW posts (17 Dec 2026, from the page's own data): a document or a multi-image post first, video only when movement is the point. Clicks 22 Nov to 16 Dec: documents 73 and 19, multi-image 65, 14 videos median 2. Small sample (and page swipes may count as clicks), so check again after the six-page documents of 19, 21, 22 and 25 Dec. Posts already scheduled stay as they are.
 
 ## Days
 - **2026-12-17 Thu**: 11:00 li "من الرسم، إلى النحت، إلى التذهيب، إلى التركيب"; 13:00 in TRIAL_REEL "وش أول شي يشوفه ضيفك؟ قطعة وحدة في المدخل، وي"; 18:00 in+ti+yo REEL yt:short "حرف من شعارنا صحى.. وصار له شخصية! هذا دال، ط"
