@@ -16,3 +16,4 @@ Status: `proposed` (waiting for Shady), `approved`, `rejected`, `done`.
 ## Checked on 2026-12-17 and not proposed
 - Automechanika Riyadh moved from 11-13 Jan to 21-23 Jun 2027 (Messe Frankfurt list). Old calendars still show January.
 - bauma Saudi Arabia: 8-11 May in third-party calendars, 19-21 Oct on a partner page, April in the organiser's 2025 release. Do not use any date until bauma-saudiarabia.com is read.
+| 2026-12-17 | Europe match nights: relaunch the fan zone offer around European football (19 Jan to 6 Feb, then Ramadan nights, then 9 May and 5 Jun). `ideas/2026-12-17_europe-nights.md` | Dates from uefa.com, rfef.es, laliga.com, Premier League; beIN sells venue packages | proposed |
