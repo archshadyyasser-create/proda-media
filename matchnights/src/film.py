@@ -71,7 +71,7 @@ for i in range(80):
         if f>190: c.location=(x+.08*math.sin(f*.12+ph),y,z); c.rotation_euler=(f*.2+ph,f*.13,ph) if z>.05 else (1.57,0,ph); c.keyframe_insert('location',frame=f); c.keyframe_insert('rotation_euler',frame=f)
 # Dal
 d=Dal(root); Y=-.62
-J=[(50,62,.5),(96,108,.55),(140,152,.5),(194,205,.34),(206,217,.34),(218,229,.34),(246,262,2.6)]
+J=[(50,62,.5),(96,108,.55),(140,152,.5),(194,205,.34),(206,217,.34),(218,229,.34),(246,262,1.38)]
 for f in range(1,END+1):
     z=0;sq=1;air=0
     for a,b,h in J:
@@ -85,7 +85,7 @@ for f in range(1,END+1):
     hl=hl.lerp(U,up); hr=hr.lerp(Vector((-U.x,U.y,U.z)),up)
     la=195+(360+la_-195)*up; ra=165+(0-la_-165)*up
     face='wow' if f<46 else('normal' if f<60 else 'happy')
-    d.pose(f,x=0,y=Y,z=z+G*(f>62),rz=look*.22,tilt=look*5,sq=sq,face=face,L=hl,R=hr,la=la,ra=ra,feet=0)
+    lp=ez((f-247)/9); d.pose(f,x=.95*lp,y=Y,z=z+G*(f>62),rz=look*.22,tilt=look*5+38*lp,sq=sq,face=face,L=hl,R=hr,la=la,ra=ra,feet=0)
 # camera
 cm=cam((0,-7.4,1.6),(0,0,.8),78)
 for f in range(1,END+1):
