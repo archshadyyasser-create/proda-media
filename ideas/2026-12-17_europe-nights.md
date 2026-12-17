@@ -1,4 +1,4 @@
-# Match nights, version 2: European football (proposed 17 Dec 2026, waiting for Shady)
+# Match nights, version 2: European football (approved by Shady 17 Dec 2026; posts and emails scheduled)
 
 Why: the AFC tournament moved to 23 Dec 2027 - 21 Jan 2028. European matches are played abroad, so Saudi postponements do not touch them.
 All times Riyadh. Checked 17 Dec 2026 on the official pages. Check again 3 days before any post or email.
