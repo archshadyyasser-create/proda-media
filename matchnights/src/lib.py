@@ -104,7 +104,7 @@ class Dal:
         def smile(cx,cz,w,h,n=16): return [(cx-w/2+w*i/n,cz+h*.42) for i in range(n+1)]+[(cx+w/2*math.cos(math.radians(-180*i/n)),cz+h*.42+h*math.sin(math.radians(-180*i/n))) for i in range(1,n)]
         F={'normal':[rr(-.215,.335,.115,.125,.03),rr(.215,.335,.115,.125,.03),smile(0,.285,.11,.045)],
            'happy':[arcband(-.2,.31,.088,.044,8,172),arcband(.2,.31,.088,.044,8,172),smile(0,.30,.125,.075)],
-           'wow':[rr(-.205,.335,.12,.15,.06),rr(.205,.335,.12,.15,.06),rr(0,.275,.06,.07,.03)]}
+           'wow':[rr(-.205,.335,.12,.15,.06),rr(.205,.335,.12,.15,.06),rr(0,.296,.058,.062,.029)]}
         for k,L in F.items():
             e=empty('f_'+k,b); 
             for l in L: extr([l],.012,.003,'face',e,'f',y=-.078,res=2)

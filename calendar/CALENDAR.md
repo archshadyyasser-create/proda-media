@@ -21,23 +21,23 @@ This file wins over older times written in any scheduled task, runbook or skill.
 - The 13:00 idea stories (19 Jan to 7 Feb) are fillers. Keep them when a bigger piece is added, unless it is about the same subject.
 - 9 to 21 Feb has only the two Dal Ramadan nights (11 and 16 Feb, 21:30). Batch 3 must cover the other days.
 - The last-day booking reminders are already taken by Dal: Ramadan on 19 Jan, Founding Day on 30 Jan (reel, story, LinkedIn). Batch 3 must not make a second one on those days.
-- Free evenings left for Lama or campaign reels: 17, 18, 20, 21, 23, 24, 26, 27, 29, 31 Jan and 1, 3, 4, 6, 7 Feb.
+- Free evenings left for Lama or campaign reels: 18, 20, 21, 23, 24, 26, 27, 29, 31 Jan and 1, 3, 4, 6, 7 Feb.
 - Posts saved as drafts (winter/reindeer/snowman) stay drafts.
 - LinkedIn format for NEW posts (17 Dec 2026, from the page's own data): a document or a multi-image post first, video only when movement is the point. Clicks 22 Nov to 16 Dec: documents 73 and 19, multi-image 65, 14 videos median 2. Small sample (and page swipes may count as clicks), so check again after the six-page documents of 19, 21, 22 and 25 Dec. Posts already scheduled stay as they are.
 
 ## Days
-- **2026-12-17 Thu**: 11:00 li "من الرسم، إلى النحت، إلى التذهيب، إلى التركيب"; 13:00 in TRIAL_REEL "وش أول شي يشوفه ضيفك؟ قطعة وحدة في المدخل، وي"; 18:00 in+ti+yo REEL yt:short "حرف من شعارنا صحى.. وصار له شخصية! هذا دال، ط"
+- **2026-12-17 Thu**: 11:00 li "من الرسم، إلى النحت، إلى التذهيب، إلى التركيب"; 13:00 in TRIAL_REEL "وش أول شي يشوفه ضيفك؟ قطعة وحدة في المدخل، وي"; 16:00 in POST + ti MATCH NIGHTS carousel "ليالي المباريات قرّبت"; 16:30 in STORY; 18:00 in+ti+yo REEL yt:short "حرف من شعارنا صحى.. وصار له شخصية! هذا دال، ط"
 - **2026-12-18 Fri**: 11:00 li "استيقظ أحد حروف شعارنا، وصارت له شخصية. نقدّم"; 18:00 in+ti+yo REEL yt:short "جناحك يبدأ بفكرة… ويخلص يوم الافتتاح. نسمع اح"
 - **2026-12-19 Sat**: 10:00 in REEL "من رمز.. لمجسم بطول ٣ أمتار. الخيل العربية وا"; 11:00 li "كيف يبدو الأثاث حين يستلهم شكله من بيئتنا؟ كث"; 12:00 ti "من رمز.. لمجسم بطول ٣ أمتار. الخيل العربية وا"; 14:00 yo yt:short "الخيل العربية والصقر والدلة والفناجيل، رموز ي"; 18:00 in+ti+yo REEL yt:short "واحد من حروفنا زهق.. وهرب! صار اسمنا PRO_A وم"
-- **2026-12-20 Sun**: 10:00 in POST "باقي ٥٠ يوم على رمضان.. ومكانك جاهز؟ مول أو م"; 11:00 li "ما أول ما يراه ضيوفكم عند دخول مقركم؟ قطعة وا"; 12:00 ti "باقي ٥٠ يوم على رمضان.. ومكانك جاهز؟ مول أو م"; 18:00 in+ti+yo REEL yt:short "قطعة وحدة في المدخل، ويتغيّر الاستقبال كله. ن"
-- **2026-12-21 Mon**: 10:00 in REEL "شنطة تمشي لحالها، وشوز مقاس ٢٠٠. ٥ أفكار مجسم"; 11:00 li "ما الذي يجعل الزبون يتوقف عند مطعمك في رمضان؟"; 12:00 ti "شنطة تمشي لحالها، وشوز مقاس ٢٠٠. ٥ أفكار مجسم"; 14:00 yo yt:short "٥ أفكار مجسمات لمحلات الملابس: شنطة تمشي لحال"; 18:00 in+ti+yo REEL yt:short "أكثر من ٤٠٠٠ قطعة أثاث جاهزة لفعاليتك: مجالس،"
+- **2026-12-20 Sun**: 10:00 in POST "باقي ٥٠ يوم على رمضان.. ومكانك جاهز؟ مول أو م"; 11:00 li MATCH NIGHTS document "أين سيجلس ضيوفكم في ليالي المباريات؟"; 12:00 ti "باقي ٥٠ يوم على رمضان.. ومكانك جاهز؟ مول أو م"; 18:00 in+ti+yo REEL yt:short "قطعة وحدة في المدخل، ويتغيّر الاستقبال كله. ن"
+- **2026-12-21 Mon**: 10:00 in REEL "شنطة تمشي لحالها، وشوز مقاس ٢٠٠. ٥ أفكار مجسم"; 11:00 li "ما الذي يجعل الزبون يتوقف عند مطعمك في رمضان؟"; 12:00 ti "شنطة تمشي لحالها، وشوز مقاس ٢٠٠. ٥ أفكار مجسم"; 14:00 yo yt:short "٥ أفكار مجسمات لمحلات الملابس: شنطة تمشي لحال"; 18:00 LAMA (to produce): فان زون جاهز في مكانك (match-nights)
 - **2026-12-22 Tue**: 10:00 in POST "غبقة شركتك علينا. خيمة ومجلس وإضاءة وضيافة نج"; 11:00 li "ماذا لو كان مدخل متجرك هو ما يتحدث عنه الزوار"; 12:00 ti "غبقة شركتك علينا. خيمة ومجلس وإضاءة وضيافة نج"; 18:00 in+ti+yo REEL yt:short "شعارنا ناقصه حرف.. وفتحنا باب التقديم! جرّبنا"
 - **2026-12-23 Wed**: 10:00 in POST "واجهة نجدية لمطعمك وكافيهك ومحلك في يوم التأس"; 11:00 li "غادر أحد حروفنا الشعار. في الحلقة الأولى من «"; 12:00 ti "واجهة نجدية لمطعمك وكافيهك ومحلك في يوم التأس"; 18:00 in+ti+yo REEL yt:short "فانوسك يبدأ ألواح معدن في مصنعنا بالرياض… وين"
 - **2026-12-24 Thu**: 10:00 in REEL "كثيب رمل تجلس عليه، وفنجال صار طاولة. ٥ قطع أ"; 11:00 li "ثلاث تجارب ليوم التأسيس، لثلاثة أنواع من المن"; 12:00 ti "كثيب رمل تجلس عليه، وفنجال صار طاولة. ٥ قطع أ"; 14:00 yo yt:short "٥ قطع أثاث وديكور للبيت السعودي: كرسي كثيب رم"; 18:00 LAMA (to produce): وش نحتاج منك عشان نبدأ؟
 - **2026-12-25 Fri**: 10:00 in POST "مطعمك في رمضان.. وش يوقّف الزبون عندك؟ ٤ أفكا"; 11:00 li "العطر يُشم ولا يُرى، فكيف يلفت متجره الأنظار؟"; 12:00 ti "مطعمك في رمضان.. وش يوقّف الزبون عندك؟ ٤ أفكا"; 18:00 LAMA (to produce): من الرسمة… للواقع
 - **2026-12-26 Sat**: 11:00 li "هل يمكن استبدال حرف في الشعار بشيء آخر؟ في ال"; 18:00 in+ti+yo REEL yt:short "عندك أرض فاضية في المعرض؟ دال يتكفّل. نطة: ال"
 - **2026-12-27 Sun**: 10:00 in REEL "بخور ما يطير، وقطرة عود وحدة تكفي. ٥ أفكار مج"; 11:00 li "من مساحة فارغة إلى جناح يستقبل زواره. في الحل"; 12:00 ti "بخور ما يطير، وصقر على قارورتك. ٥ أفكار مجسما"; 14:00 yo yt:short "٥ أفكار مجسمات لمحلات العطور والعود: بخور ما "; 18:00 LAMA (to produce): ركن تصوير = إعلان مجاني
-- **2026-12-28 Mon**: 10:00 in REEL "من الرسم.. للنحت.. للتذهيب.. للتركيب. فانوس ب"; 12:00 ti "من الرسم.. للنحت.. للتذهيب.. للتركيب. فانوس ب"; 14:00 yo yt:short "فانوس بطول ٦ أمتار يطلع من مصنعنا بالرياض لمك"; 18:00 LAMA (to produce): كم ياخذ تنفيذ الجناح؟
+- **2026-12-28 Mon**: 10:00 in REEL "من الرسم.. للنحت.. للتذهيب.. للتركيب. فانوس ب"; 11:00 li "ما أول ما يراه ضيوفكم عند دخول مقركم؟ قطعة وا"; 12:00 ti "من الرسم.. للنحت.. للتذهيب.. للتركيب. فانوس ب"; 14:00 yo yt:short "فانوس بطول ٦ أمتار يطلع من مصنعنا بالرياض لمك"; 18:00 LAMA (to produce): كم ياخذ تنفيذ الجناح؟
 - **2026-12-29 Tue**: 10:00 in POST "باقي ٥٥ يوم على يوم التأسيس، ٢٢ فبراير المواف"; 11:00 li "بقي ٥٥ يوماً على يوم التأسيس، الذي يوافق هذا "; 12:00 ti "باقي ٥٥ يوم على يوم التأسيس، ٢٢ فبراير المواف"; 18:00 in+ti+yo REEL yt:short "رقصة دال! خطوة خطوة، تصفيقتين، تلويحة، ولفة. "
 - **2026-12-30 Wed**: 10:00 in REEL "خيمة رمضان داخل مقر شركتك أو جهتك. للإفطار وا"; 11:00 li "خيمة رمضان داخل مقر شركتك أو جهتك. للإفطار وا"; 12:00 ti "خيمة رمضان داخل مقر شركتك أو جهتك. للإفطار وا"; 14:00 yo yt:short "خيمة رمضان للإفطار والسحور والغبقة، نجهزها كا"; 18:00 LAMA (to produce): فوم ولا فايبر؟
 - **2026-12-31 Thu**: 10:00 in POST "سوق شعبي داخل مقرّك.. ويوم التأسيس يصير تجربة"; 11:00 li "للهوية صوت وحركة أيضًا. أعددنا لشخصية «دال» ل"; 12:00 ti "سوق شعبي داخل مقرّك.. ويوم التأسيس يصير تجربة"; 18:00 LAMA (to produce): ليلة التركيب
@@ -57,7 +57,7 @@ This file wins over older times written in any scheduled task, runbook or skill.
 - **2027-01-14 Thu**: 10:00 in POST "من فانوس الطاولة.. لمجسم أطول من الباب. مجسما"; 11:00 li "في الفعاليات يُقاس العمل بلحظة واحدة: لحظة ال"; 12:00 ti "من فانوس الطاولة.. لمجسم أطول من الباب. مجسما"; 18:00 LAMA (to produce): مجلس نجدي داخل مقرك
 - **2027-01-15 Fri**: 13:00 in STORY; 16:00 yo yt:video "من فكرة لتجربة. برودا: تصميم وتصنيع وتنفيذ ال"
 - **2027-01-16 Sat**: 18:00 in+ti+yo REEL yt:short "رمضان ويوم التأسيس على الأبواب.. ودال محتار و"
-- **2027-01-17 Sun**: 11:00 li "شخصية واحدة وثلاث خامات، وكل خامة تحكي موسمًا"; 13:00 in STORY
+- **2027-01-17 Sun**: 11:00 li "شخصية واحدة وثلاث خامات، وكل خامة تحكي موسمًا"; 13:00 in STORY; 18:00 in+ti+yo REEL yt:short "أكثر من ٤٠٠٠ قطعة أثاث جاهزة لفعاليتك: مجالس،"; 18:30 in STORY
 - **2027-01-18 Mon**: 10:00 in REEL "وحش يحب العيال، وزرافة تقيس طولهم. ٥ أفكار مج"; 11:00 li "الأطفال يختارون المكان، والأهل يعودون إليه. خ"; 12:00 ti "وحش يحب العيال، وزرافة تقيس طولهم. ٥ أفكار مج"; 14:00 yo yt:short "٥ أفكار مجسمات للملاهي والحضانات وعيادات الأط"
 - **2027-01-19 Tue**: 11:00 li DAL S2 "حجز رمضان آخر يوم"; 13:00 in STORY; 18:00 in+ti+yo REEL yt:short DAL S2 "حجز رمضان آخر يوم"; 18:30 in STORY
 - **2027-01-20 Wed**: 13:00 in STORY
@@ -94,6 +94,11 @@ This file wins over older times written in any scheduled task, runbook or skill.
 - **2027-02-20 Sat**: empty
 - **2027-02-21 Sun**: empty
 - **2027-02-22 Mon**: 21:30 in+ti+yo REEL yt:short "انفتح الباب، وحيّاكم الله. ثلاثة قرون من يوم "; 21:30 li "ثلاثة قرون على يوم بدينا. في يوم التأسيس نستح"; 22:00 in STORY
+
+## Match nights campaign (Shady approved 17 Dec 2026)
+- Fan zone offer (seating + screen + lighting) for cafes, company HQs and compounds. First match Thu 7 Jan 2027, last one 5 Feb. Files in `matchnights/`.
+- Never use the tournament name, logo, trophy, mascot, crests, shirts or flags. Every caption says the public-screening licence is on the venue.
+- Dal was rebuilt in the cloud from the published frames (`matchnights/src/lib.py`), not from the original .blend on Shady's PC.
 
 ## Reel covers: Instagram profile grid crop (Shady, 16 Dec: text cut on covers = fatal mistake)
 - The Instagram AND TikTok profile grids show every reel cover cropped to 3:4 from the centre: on a 1080x1920 cover only y 240-1680 is visible.
