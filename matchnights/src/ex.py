@@ -19,7 +19,10 @@ def panel(c,bx,n,col='#33281B',a=.88):
     c.reg(bx,n); m=Image.new('L',c.im.size,0); ImageDraw.Draw(m).rounded_rectangle(bx,28,fill=int(255*a)); c.im.paste(Image.new('RGB',c.im.size,col),(0,0),m)
 def show(i,d):
     k,en,ar,h,he,dt,br,ap,pts=d; p=f'{SRC}/{k}.png'
-    c=Card(p); c.shade(top=(440,.82),bot=(420,.72)); c.pill(en,86,34,font=EN,pad=(30,18)); c.text(h,190,76); c.text(he,292,24,EN,fill=GOLD,track=4)
+    c=Card(p)
+    if k=='city':
+        t=c.im.crop((0,0,1080,400)).filter(ImageFilter.MedianFilter(9)).filter(ImageFilter.GaussianBlur(30)); m=Image.new('L',(1080,400),255); [m.paste(int(255*(1-(y-310)/60)) if y<370 else 0,(0,y,1080,y+1)) for y in range(310,400)]; c.im.paste(t,(0,0),m)
+    c.shade(top=(470,.7),bot=(420,.72)); c.pill(en,86,34,font=EN,pad=(30,18)); c.text(h,190,76); c.text(he,292,24,EN,fill=GOLD,track=4)
     c.text(ar,1062,34,ARB); c.text(dt,1126,34,ARR,fill=GOLD); foot(c); c.save(O+f'{i:02d}_{k}_1.jpg')
     c=Card(blur(p)); c.pill(en,96,30,font=EN,pad=(28,16)); c.text('وش يحتاج جناحك هناك؟',200,68); c.text('WHAT YOUR STAND NEEDS',296,24,EN,fill=GOLD,track=4)
     for j,(a,e) in enumerate(pts):
@@ -32,7 +35,7 @@ def show(i,d):
 for i,d in enumerate(S,1): show(i,d)
 # agencies
 p=f'{SRC}/build.png'
-c=Card(p); c.shade(top=(440,.82),bot=(420,.72)); c.pill('لشركات تنظيم المعارض والفعاليات',86,32); c.text('المشروع عندك، والمصنع عندنا',190,76); c.text('YOU HOLD THE PROJECT. WE HOLD THE FACTORY.',292,23,EN,fill=GOLD,track=3); c.text('تصنيع وتركيب وفك لمشاريعك في المعارض الجاية',1084,36,ARB); foot(c,False); c.save(O+'A_agency_1.jpg')
+c=Card(p); c.shade(top=(440,.7),bot=(420,.72)); c.pill('لشركات تنظيم المعارض والفعاليات',86,32); c.text('المشروع عندك، والمصنع عندنا',190,76); c.text('YOU HOLD THE PROJECT. WE HOLD THE FACTORY.',292,23,EN,fill=GOLD,track=3); c.text('تصنيع وتركيب وفك لمشاريعك في المعارض الجاية',1084,36,ARB); foot(c,False); c.save(O+'A_agency_1.jpg')
 c=Card(blur(p)); c.text('وش نشيل عنك؟',150,78); c.text('WHAT WE TAKE OFF YOUR PLATE',250,24,EN,fill=GOLD,track=4)
 for j,(a,e) in enumerate((('نصنّع على مخططاتك بالضبط','Built exactly to your drawings'),('نركّب ونفكّ في مواعيد القاعة','Installed and dismantled on hall hours'),('أثاث جاهز من أكثر من ٤٠٠٠ قطعة','Furniture from 4,000+ ready pieces'),('مجسمات فوم وفايبر جلاس بأي مقاس','Foam and fiberglass sculptures, any size'))):
     y=390+j*190; panel(c,(80,y-78,1000,y+78),'p%d'%j); b=c.b; c.b=[]; c.pill('١٢٣٤'[j],y,42,pad=(25,13),x=920); c.text(a,y-18,42,ARB,x=846,anchor='rm',shadow=False,maxw=730); c.text(e,y+42,24,ENM,fill=GOLD,x=846,anchor='rm',shadow=False,maxw=730); c.b=b

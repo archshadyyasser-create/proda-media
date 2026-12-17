@@ -1,4 +1,4 @@
-# After-Eid exhibitions: captions (DRAFT, waiting for Shady's yes, nothing scheduled)
+# After-Eid exhibitions: captions (DRAFT, designs final 17 Dec, waiting for Shady to approve the dates, nothing scheduled)
 
 Show names are used as plain text only. No show logo without the organiser's approval. Dates checked on the organisers' own pages on 17 Dec 2026
 (see `ideas/exhibitions-2027.md`); check them again the week before each post. "8 weeks / 6 weeks" is PRODA's recommended planning time, not an organiser rule.
