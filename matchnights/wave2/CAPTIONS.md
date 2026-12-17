@@ -1,4 +1,4 @@
-# Fan zone, second wave (prepared 17 Dec 2026, WAITING for Shady's yes; nothing scheduled)
+# Fan zone, second wave (approved and scheduled 17 Dec 2026)
 
 Rules: no tournament name, logo, teams or flags; AI images carry «تصوّر توضيحي» and the platform AI flag; licence line in every caption.
 
