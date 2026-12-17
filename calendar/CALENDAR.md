@@ -11,7 +11,7 @@ This file wins over older times written in any scheduled task, runbook or skill.
 | Daytime piece: YouTube | 14:00 (16:00 when there is no evening reel that day) |
 | LinkedIn page | 11:00, one post a day at most |
 | Stand-alone story | 13:00 |
-| X (@prodaksa) | 19:30, one post a day, posted by hand from the built-in browser (see X section below) |
+| X (@prodaksa) | 19:30, one post every day without exception, posted by hand from the built-in browser (see X section below) |
 
 ## Rules
 - One evening reel a day. Dal episodes hold 26, 29 Dec and 2, 5, 9, 13, 16 Jan; Dal season 2 holds 19, 22, 25, 28, 30 Jan, 2, 5 Feb at 18:00 and 11, 16 Feb at 21:30. Lama reels take the slots in `lama/auto/queue.json`.
@@ -103,6 +103,8 @@ This file wins over older times written in any scheduled task, runbook or skill.
 - Never use the tournament name, logo, trophy, mascot, crests, shirts or flags. Every caption says the public-screening licence is on the venue.
 - Dal was rebuilt in the cloud from the published frames (`matchnights/src/lib.py`), not from the original .blend on Shady's PC.
 
+- Second wave (26 Dec, 1, 2 and 6 Jan): art and captions ready in `matchnights/wave2/`, waiting for Shady's yes; not scheduled yet.
+
 ## Exhibitions campaign (scheduled 17 Dec 2026, Shady's yes)
 - 8 shows for exhibitors plus one post for organisers and agencies. Files and captions: `exhibitions/`.
 - CHECK BEFORE EACH POST: three days before every exhibitions post, read the show's own site (links in `ideas/exhibitions-2027.md`). If the dates moved, fix the images and captions or pull the post. Automechanika Riyadh already moved once.
@@ -121,7 +123,8 @@ This file wins over older times written in any scheduled task, runbook or skill.
 Shady created the account on 16 Dec and approved posting by hand from Claude's built-in browser for about a month (to ~16 Jan 2027). After that he will subscribe to the Metricool X add-on ($10/month) and X moves into Metricool like the other platforms.
 - Account: برودا PRODA, @prodaksa, Professional account (Business, category Event Planner). Bio, Riyadh, proda-sa.com, avatar and banner from `x_profile/`. Birth date is hidden ("Only you").
 - First post: https://x.com/prodaksa/status/2133273501163565374 (intro, 16 Dec).
-- One post a day at 19:30 Riyadh, about the same subject as that day's evening reel (no second subject that day). No evening reel: use the day's 14:00/16:00 YouTube piece. Neither: skip the day.
+- One post EVERY day at 19:30 Riyadh, never skip a day (Shady, 17 Dec 2026: X is part of the continuous daily publishing). Subject, first match wins: an assigned subject from the list below; the evening reel; the 14:00/16:00 YouTube piece; the day's Instagram or TikTok post or story with the matching proda-sa.com page; a short tip from PRODA's work with a proda-sa.com page.
+- X assigned subjects (fan zone push before and during the matches, 7 Jan to 5 Feb): 26 Dec cafes, restaurants and hotels; 1 Jan malls (link proda-sa.com/ar/malls); 2 Jan companies and compounds; 6 Jan the matches start tomorrow; 12 Jan and 22 Jan match nights are on, still time for your place. Link for the non-mall ones: the Dal fan zone Short of 18 Dec. Never the tournament's name, logo or teams; say the screening licence is on the venue.
 - Text: Saudi dialect, short (under 230 characters before the link), adapted from the reel caption, 1 or 2 hashtags, no emojis, no "|", no client names, no invented numbers, factory not workshop.
 - Media: the built-in browser cannot upload files to x.com (CSP blocks outside hosts and new tabs are blocked), so each post links the day's YouTube Short (channel UC4YIKHUc1d1Ulp82rHOyKBw); X shows it as a video card. Remove any card that shows a client logo.
 - AI disclosure: when the linked video is AI-made (Lama, Dal), open "Content Disclosures" in the composer and mark it as AI-generated if that option exists.
