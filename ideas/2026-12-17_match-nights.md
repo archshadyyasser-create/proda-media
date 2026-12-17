@@ -1,3 +1,5 @@
+> ON HOLD: the AFC moved the tournament to 23 Dec 2027 - 21 Jan 2028 (announced 3 Nov 2026). The dates below are wrong.
+
 # «ليالي المباريات» - draft kit (NOT approved, do not produce or schedule before Shady says yes)
 
 Window: 7 Jan to 5 Feb 2027. Saudi group matches: Thu 7 Jan 20:00 Riyadh, Tue 12 Jan 19:30 Riyadh, Sun 17 Jan 20:00 Jeddah.
