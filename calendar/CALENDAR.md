@@ -129,3 +129,6 @@ Shady created the account on 16 Dec and approved posting by hand from Claude's b
 - Media: the built-in browser cannot upload files to x.com (CSP blocks outside hosts and new tabs are blocked), so each post links the day's YouTube Short (channel UC4YIKHUc1d1Ulp82rHOyKBw); X shows it as a video card. Remove any card that shows a client logo.
 - AI disclosure: when the linked video is AI-made (Lama, Dal), open "Content Disclosures" in the composer and mark it as AI-generated if that option exists.
 - After clicking Post, wait at least 5 seconds before leaving the page (leaving at once cancels the post). Confirm the post on the profile and log the link in `calendar/X_LOG.md`.
+
+## PDFs: no Type 3 fonts (Shady, 17 Dec 2026)
+- Chromium turns variable Google Fonts (Alexandria and others) into Type 3 fonts, and Acrobat shows them as dots while Chrome and phones look fine. After making any PDF run `pdffonts file.pdf`; if it lists "Type 3", run `python3 tools/pdf_outline.py in.pdf out.pdf` and check again before sending or publishing.
