@@ -144,3 +144,7 @@ Shady created the account on 16 Dec and approved posting by hand from Claude's b
 
 ## PDFs: no Type 3 fonts (Shady, 17 Dec 2026)
 - Chromium turns variable Google Fonts (Alexandria and others) into Type 3 fonts, and Acrobat shows them as dots while Chrome and phones look fine. After making any PDF run `pdffonts file.pdf`; if it lists "Type 3", run `python3 tools/pdf_outline.py in.pdf out.pdf` and check again before sending or publishing.
+
+## Website v9: exhibitions pages (built 18 Dec 2026, not published yet)
+- `web/proda-site-v9-patch.zip` = only the new and changed files; unzip it over the v8 site (`web/proda-site-v8.zip.*`). Adds /exhibitions/ and /ar/exhibitions/ (hub + 8 shows), sitemap entries, llms.txt line and a link under the mall catalogues on both home pages. Generator: `web/build_show_pages.py <site folder>`.
+- Same rules as the exhibitions campaign: show names in plain text, no show logos, the "not the organiser" line on every page. Recheck every show's dates on its own site before publishing and again each month; if one moves, edit SHOWS in the generator and rebuild.
