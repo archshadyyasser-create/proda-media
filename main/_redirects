@@ -1,0 +1,10 @@
+/en / 301
+/en/* /:splat 301
+/architects https://architects.proda-sa.com/ 301
+/architects/* https://architects.proda-sa.com/ 301
+/weddings https://weddings.proda-sa.com/ 301
+/weddings/* https://weddings.proda-sa.com/ 301
+/ar/architects https://architects.proda-sa.com/ 301
+/ar/architects/* https://architects.proda-sa.com/ 301
+/ar/weddings https://weddings.proda-sa.com/ 301
+/ar/weddings/* https://weddings.proda-sa.com/ 301
