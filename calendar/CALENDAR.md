@@ -25,6 +25,13 @@ This file wins over older times written in any scheduled task, runbook or skill.
 - Posts saved as drafts (winter/reindeer/snowman) stay drafts.
 - LinkedIn format for NEW posts (17 Dec 2026, from the page's own data): a document or a multi-image post first, video only when movement is the point. Clicks 22 Nov to 16 Dec: documents 73 and 19, multi-image 65, 14 videos median 2. Small sample (and page swipes may count as clicks), so check again after the six-page documents of 19, 21, 22 and 25 Dec. Posts already scheduled stay as they are.
 
+## Search line (18 Dec 2026, from the TikTok traffic-source data; applies to every NEW Instagram, TikTok and YouTube caption)
+- Why: on TikTok, real-project posts of 21 Nov to 3 Dec got 10 to 29% of their views from search, highest where the caption named a place and city (21 Nov snowman in a Jeddah mall 28.7% of 2,244 views; 22 Nov snowman, Riyadh and Jeddah named, 24.3%; then 1 Dec compound decor 17%, 2 Dec mask 13.6%, 3 Dec Wonder Garden 10.6%). The 12 posts of 8 to 17 Dec, mostly concept and AI pieces with generic captions, got 0 to 3.5%, except the Founding Day coin post (a searched news topic) at 7.6%. Correlation only (content type changed too), so measure it.
+- Rule: the caption's first line (and the first on-screen line where it fits) carries the plain phrase a buyer types: service + place type + city. Examples: «مجسمات فايبر للمولات في الرياض», «ديكور رمضان للمطاعم بالرياض», «تصميم وتنفيذ بوث معرض في الرياض», «تأجير أثاث فعاليات الرياض». Add 1 or 2 hashtags with the same words.
+- Name a venue only when that project is already approved for publishing. Never a client name without Shady's permission.
+- Check on 4 Jan 2027: TikTok "search" share (Metricool TKPO21) of new posts against the 0 to 3.5% baseline. Keep the rule if it rises, drop it if not.
+- Posts already scheduled stay as they are.
+
 ## Days
 - **2026-12-17 Thu**: 11:00 li "من الرسم، إلى النحت، إلى التذهيب، إلى التركيب"; 13:00 in TRIAL_REEL "وش أول شي يشوفه ضيفك؟ قطعة وحدة في المدخل، وي"; 16:00 in POST + ti MATCH NIGHTS carousel "ليالي المباريات قرّبت"; 16:30 in STORY; 18:00 in+ti+yo REEL yt:short "حرف من شعارنا صحى.. وصار له شخصية! هذا دال، ط"
 - **2026-12-18 Fri**: 11:00 li "استيقظ أحد حروف شعارنا، وصارت له شخصية. نقدّم"; 18:00 in+ti+yo REEL yt:short "جناحك يبدأ بفكرة… ويخلص يوم الافتتاح. نسمع اح"

@@ -153,6 +153,8 @@ Shady does not want money wasted. ElevenLabs Creator renews ~6 Jan 2027 (about 2
   privacyOption PUBLIC_TO_EVERYONE}, youtubeData {type short, title "<title_ar> | برودا #shorts", madeForKids false,
   isAiGeneratedContent true, category HOWTO_STYLE}, videoThumbnailUrl = cover. Caption: Saudi dialect 2–3 lines +
   one short English line + "واتساب 0594440909" + 5–8 hashtags (Arabic + English, always include #برودا #PRODA).
+  SEARCH LINE (18 Dec 2026, see calendar/CALENDAR.md "Search line"): the caption's first line holds the plain phrase a buyer
+  would type: service + place type + city (e.g. «مجسمات فايبر للمولات في الرياض»), and 1–2 hashtags repeat it.
 - Post B: instagram STORY at 18:30, media = story.jpg, no text, isAiGenerated true.
 - Post C (only when that day has no other LinkedIn post; one LinkedIn post a day at most): linkedin at 11:00, فصحى + English, hashtags, and NEVER the character "|" (it cuts the
   post on LinkedIn); linkedinData {type post, previewIncluded true}.
