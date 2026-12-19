@@ -66,3 +66,22 @@
   every Instagram post/reel has its story at +30 min, winter/reindeer items are drafts only (will not publish).
 - Same-topic: 20 Dec had two Ramadan posts and 21 Dec two sculpture posts. Swapped the LinkedIn posts of 20 and 21 Dec (new ids 471588777, 471588791).
 - New rule + tools/cover_gridcheck.py in RUNBOOK and calendar/CALENDAR.md.
+
+## 19 Dec 2026 04:11 (scheduled run) — idea 10 brief-checklist -> scheduled 24 Dec 18:00
+- No LOG entries for 17/18 Dec Lama runs (calendar was rebuilt by chat sessions). Took the earliest todo by slot: brief-checklist (24 Dec). Look A.
+- Same-topic: 23-25 Dec have Najdi facade, Dal episode, lantern reel, home furniture ideas, Founding Day LinkedIn, Ramadan restaurant, perfume store, and sketch-to-3d (booth) on 25 Dec.
+  Kept the 24 Dec caption on event decor (search line «تصميم وتنفيذ ديكور الفعاليات في الرياض»), no booth words, so it does not repeat the 25 Dec booth subject. 24 Dec already has a LinkedIn post -> no LinkedIn.
+- Frames (Nano Banana 3, u/1, free): hook desk, s2 tape measure, s3 colour-swatch booklet, s4 blank wall planner (first take too wide, face 14% -> redone tighter), s5 chest-up.
+- Clips: s2 s3 s4 on arch (45 cr), hook x3 + s5 on info@ (48 cr). Hook take 1: the falling desk calendar had printed dates and a garbled month name -> dropped. Take 2: white card with a red dot looked like a flag -> dropped.
+  Take 3: calendar lands face down, plain grey back, no text; three thuds at 0.75/1.85/2.75 s match the landings; no speech (whisper).
+- Words: every line heard in full by whisper medium, large-v3-turbo and large-v3 (only شي -> شيء spelling). Final reel: all 19 words in order on turbo and large-v3.
+- Lip sync: check_speech PASS on s4 (corr) and s5 (anchor). s2/s3 failed only on corr lag (+-167 ms, long silent tails make the median-gap anchor say OPEN at gap 0.002-0.008).
+  phone_sync PASS on all four: offsets s2 -60, s3 -80, s4 -40, s5 -60 ms; every b/m closed. Pre-speech mouth movement trimmed: in-points s2 9/24, s3 10/24, s4 30/24 (silent 0.6-1.2 s mouth movement), s5 9/24.
+  Final mix: audio +5 ms, picture about +8 ms against the source clips (all shots).
+- Voice: flow-native PASS. Pitch medians (Praat, speech only) s2 242 / s3 257 / s4 233 / s5 215 Hz (neighbours 6 / 10 / 8%, lowest-highest 18%); speaker similarity (resemblyzer) 0.78-0.87.
+- Reel 19.2 s, -13.3 LUFS, first frame not black, cues looked at, no text collisions. Cover --one-line (2-line title covered her forehead); grid check OK.
+- Metricool 475376612 (IG/TT/YT 24 Dec 18:00; caption edited once, id changed from 475376266), story 475376331 (18:30). Read back: hashtags + AI flags OK; Metricool media byte-identical to the repo files.
+- u/3 (sh.yasser): image generation FAILED with "We noticed some unusual activity ... browser extensions that modify the page" while flow_helper.js was installed. After a reload (no patches) it worked.
+  Rule: install the interceptor only right before downloading, after all generations of that tab are submitted.
+- Leftover credits -> sketch-to-3d (25 Dec) prepped: s2 + s5 on sh.yasser (24 cr), both pass (phone_sync -60 ms; pitch 229 / 230 Hz). Still to make: hook, s3, s4.
+- Credits left: arch 5, info 2, shady.y.ksa 2 (refresh 13:03), sh.yasser 2 -> none >= 12.
