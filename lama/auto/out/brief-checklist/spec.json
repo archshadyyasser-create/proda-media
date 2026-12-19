@@ -1,0 +1,73 @@
+{
+ "shots": [
+  {
+   "file": "shots/s1.mp4",
+   "in": 0.0,
+   "len": 3.8,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/s2.mp4",
+   "in": 0.375,
+   "len": 2.6,
+   "mode": "sync",
+   "ar": "أول شي: المساحة ومقاساتها",
+   "en": "First: the space and its measurements",
+   "a": 0.04,
+   "b": 2.3,
+   "zoom": null
+  },
+  {
+   "file": "shots/s3.mp4",
+   "in": 0.4166666666666667,
+   "len": 2.566666666666667,
+   "mode": "sync",
+   "ar": "ثاني شي: هويتك أو شعارك",
+   "en": "Second: your brand identity or logo",
+   "a": 0.04,
+   "b": 2.5,
+   "zoom": null
+  },
+  {
+   "file": "shots/s4.mp4",
+   "in": 1.25,
+   "len": 2.8333333333333335,
+   "mode": "sync",
+   "ar": "وثالث شي: تاريخ فعاليتك",
+   "en": "Third: the date of your event",
+   "a": 0.04,
+   "b": 2.75,
+   "zoom": null
+  },
+  {
+   "file": "shots/s5.mp4",
+   "in": 0.375,
+   "len": 3.2,
+   "mode": "sync",
+   "ar": "والباقي علينا… من التصميم للتركيب",
+   "en": "We handle the rest, from design to install",
+   "a": 0.04,
+   "b": 3.1,
+   "zoom": null
+  }
+ ],
+ "extra": [
+  [
+   0,
+   "وش نحتاج منك عشان نبدأ؟",
+   "What we need from you to start",
+   0.3,
+   3.7
+  ]
+ ],
+ "dialog": "dialog_native.wav",
+ "music": "/tmp/mus.wav",
+ "endcard": "endcard.mp4",
+ "endcard_len": 4.4,
+ "loud_shot": 0
+}
