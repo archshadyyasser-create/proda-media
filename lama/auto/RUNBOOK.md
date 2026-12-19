@@ -66,6 +66,8 @@ Reply to him in Egyptian Arabic. No emojis in posts.
   chunks), `_c(i)` and `_drop([...keys])` for frames in IndexedDB `lama_frames`. Pull 3 chunks per browser_batch (more is truncated), rebuild with
   `python3 tools/lama/flow_rebuild.py shots/sN.mp4 <sha>`. The download submenu opens only after two or three hovers on "Download".
   Open one tab per account (tabs_create + navigate; preview_start reuses the same tab). Credits: avatar menu inside a project.
+  19 Dec: on u/3 an image generation FAILED ("unusual activity ... browser extensions that modify the page") while the interceptor was
+  installed. Generate with a clean page (reload first) and paste flow_helper.js only right before downloading, after all jobs of that tab are submitted.
 - Moving a frame image to another account: in the built-in browser, fetch the tile's /asb/...=s0 URL on the source
   account page, keep it as a dataURL in localStorage, open the target account's project and drop it on the
   composer's parent DIV with a synthetic DragEvent.
