@@ -160,7 +160,7 @@ Shady created the account on 16 Dec and approved posting by hand from Claude's b
 - Files: family/stories/PRODA_Family_Story_01..10 (Lama, Alaa, Shady, Ahmed, Mostafa, Yasser, Noushad, Qadeer, Siraj, Family+logo). isAiGenerated true.
 - 19 Dec 19:00-19:09: all ten, one a minute.
 - One a day every two days at 19:00, in order: 26, 28, 30 Dec; 1, 3, 5, 7, 9, 11, 13 Jan.
-- 23 Jan 19:00-19:09: all ten again (one month on).
+- 23 Jan 19:00-19:27: all ten again, 3 minutes apart (one month on). 19 Dec at 1-minute gaps published slightly out of order (Alaa before Lama, Noushad after Siraj): Metricool lag. Always 3 minutes apart for a full set.
 - After that: repeat the full set about once a month at 19:00 on a day with no 18:30/19:00 story, if Shady has not said otherwise.
 
 ## Character offer (19 Dec 2026, Shady's yes)
