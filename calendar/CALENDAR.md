@@ -155,3 +155,10 @@ Shady created the account on 16 Dec and approved posting by hand from Claude's b
 ## Website v9: exhibitions pages (built 18 Dec 2026, not published yet)
 - `web/proda-site-v9-patch.zip` = only the new and changed files; unzip it over the v8 site (`web/proda-site-v8.zip.*`). Adds /exhibitions/ and /ar/exhibitions/ (hub + 8 shows), sitemap entries, llms.txt line and a link under the mall catalogues on both home pages. Generator: `web/build_show_pages.py <site folder>`.
 - Same rules as the exhibitions campaign: show names in plain text, no show logos, the "not the organiser" line on every page. Recheck every show's dates on its own site before publishing and again each month; if one moves, edit SHOWS in the generator and rebuild.
+
+## PRODA family stories (approved by Shady 19 Dec 2026: Instagram STORY only, never a reel)
+- Files: family/stories/PRODA_Family_Story_01..10 (Lama, Alaa, Shady, Ahmed, Mostafa, Yasser, Noushad, Qadeer, Siraj, Family+logo). isAiGenerated true.
+- 19 Dec 19:00-19:09: all ten, one a minute.
+- One a day every two days at 19:00, in order: 26, 28, 30 Dec; 1, 3, 5, 7, 9, 11, 13 Jan.
+- 23 Jan 19:00-19:09: all ten again (one month on).
+- After that: repeat the full set about once a month at 19:00 on a day with no 18:30/19:00 story, if Shady has not said otherwise.
