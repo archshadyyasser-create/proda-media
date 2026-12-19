@@ -1,1105 +1,1105 @@
 {
-  "version": 1,
-  "ideas": [
+ "version": 1,
+ "ideas": [
+  {
+   "n": 2,
+   "slug": "booth-3-mistakes",
+   "pillar": "معارض",
+   "title_ar": "٣ أخطاء تخرب بوثك في المعرض",
+   "title_en": "3 mistakes that ruin your exhibition booth",
+   "status": "scheduled",
+   "shots": [
     {
-      "n": 2,
-      "slug": "booth-3-mistakes",
-      "pillar": "معارض",
-      "title_ar": "٣ أخطاء تخرب بوثك في المعرض",
-      "title_en": "3 mistakes that ruin your exhibition booth",
-      "status": "scheduled",
-      "shots": [
-        {
-          "sec": 4,
-          "mode": "sfx",
-          "scene": "exhibition hall, a dull grey booth with no visitors while crowds walk past",
-          "action": "the booth spotlights switch off one by one with a dull clunk",
-          "line_ar": null,
-          "sub_en": null
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama standing in front of the dull booth, hall crowd behind",
-          "action": "Lama points at the booth and speaks",
-          "line_ar": "أول غلطة: بوث ما يوضح وش تسوي من بعيد",
-          "sub_en": "Mistake one: nobody can tell what you do from afar"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama inside a cramped booth with walls closing in",
-          "action": "Lama spreads her hands in the tight space and speaks",
-          "line_ar": "الثانية: ما فيه مكان يوقف فيه الزائر",
-          "sub_en": "Two: no space for a visitor to stop"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama beside dim, flat lighting in the booth",
-          "action": "Lama looks up at the weak lights and speaks",
-          "line_ar": "والثالثة: إضاءة ضعيفة تخلي كل شي باهت",
-          "sub_en": "Three: weak lighting that makes everything dull"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama inside a bright, busy, well-lit modern booth full of visitors",
-          "action": "Lama smiles at camera and speaks",
-          "line_ar": "خلّ بوثك علينا… من الفكرة للافتتاح",
-          "sub_en": "Leave your booth to us, from idea to opening"
-        }
-      ],
-      "note": "Moved by a chat session to 16 Dec 20:30 (Metricool 470210737). Shots: s1 hook (u/2, 15 Dec), s2 (sh.yasser u/3, in 0.40), s3 (u/2 15 Dec candidate, in 0.0), s4 (arch, in 1.05), s5 (arch, in 0.85). Frames f2/f4/f5 in Flow u/2 project c8ff9803. 16 Dec: frame-exact rebuild in PRODA_Lama_booth-3-mistakes_synced.mp4 (scheduled file has the picture 25-142 ms late); not swapped, waiting for Shady.",
-      "slot": "2026-12-16",
-      "scheduled": {
-        "reel": "2026-12-18 20:30 IG+TT+YT",
-        "story": "2026-12-18 20:35",
-        "metricool": [
-          468738704,
-          468738721
-        ]
-      }
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "exhibition hall, a dull grey booth with no visitors while crowds walk past",
+     "action": "the booth spotlights switch off one by one with a dull clunk",
+     "line_ar": null,
+     "sub_en": null
     },
     {
-      "n": 6,
-      "slug": "logo-sculpture",
-      "pillar": "مجسمات",
-      "title_ar": "مجسم يغيّر الاستقبال كله",
-      "title_en": "One sculpture that changes the whole reception",
-      "status": "scheduled",
-      "shots": [
-        {
-          "sec": 4,
-          "mode": "sfx",
-          "scene": "double-height corporate lobby, 2.4 m sculpture of three stacked balanced stones (charcoal black + polished gold top stone) on a round black base",
-          "action": "a soft light sweep glides across the gold top stone, slow push-in",
-          "line_ar": null,
-          "sub_en": null
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "design studio, monitor shows a 3D render of the stacked stones",
-          "action": "Lama faces camera and speaks",
-          "line_ar": "نصمّم مجسمك ثلاثي الأبعاد على مقاس مكانك",
-          "sub_en": "We design your sculpture in 3D, to fit your space"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "factory, CNC router carving a large white foam stone",
-          "action": "foam dust in the light, Lama speaks",
-          "line_ar": "نقصّه بالمقاس، ونكسيه فايبر ودهان",
-          "sub_en": "Cut to size, coated in fiberglass and paint"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama waist-up in the lobby, the stones sculpture behind her",
-          "action": "Lama speaks",
-          "line_ar": "ويصير أول شي يشوفه ضيفك في الاستقبال",
-          "sub_en": "The first thing your guests see at reception"
-        },
-        {
-          "sec": 4,
-          "mode": "sync",
-          "scene": "chest-up close shot of Lama in the lobby, stones blurred behind",
-          "action": "Lama smiles and speaks",
-          "line_ar": "للمقرات، الفنادق، والمولات",
-          "sub_en": "For HQs, hotels and malls"
-        }
-      ],
-      "slot": "2026-12-20",
-      "note": "Scheduled 16 Dec. Metricool 470462844 (IG/TT/YT 19 Dec 12:30), story 470462858 (12:35), LinkedIn 470462875 (12:30). 12:30 instead of 20:30 because Dal episode 1 already holds 19 Dec 20:30 on the same accounts. Shots: s1 hook (info@), s2 s3 (arch), s4b (sh.yasser), s5b (info@). Faceted-bronze pair concept (S_faceted) kept for a later sculpture reel. | Calendar rebuilt 16 Dec (Shady): slot 2026-12-19 -> 2026-12-20, 18:00."
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama standing in front of the dull booth, hall crowd behind",
+     "action": "Lama points at the booth and speaks",
+     "line_ar": "أول غلطة: بوث ما يوضح وش تسوي من بعيد",
+     "sub_en": "Mistake one: nobody can tell what you do from afar"
     },
     {
-      "n": 21,
-      "slug": "match-nights",
-      "pillar": "تأجير أثاث",
-      "title_ar": "فان زون جاهز في مكانك",
-      "title_en": "A ready fan zone at your place",
-      "status": "todo",
-      "shots": [
-        {
-          "sec": 4,
-          "mode": "sfx",
-          "scene": "an empty modern cafe terrace in Riyadh at night, a large blank dark screen on a black steel frame, string lights off, bare wooden deck",
-          "action": "the string lights switch on bulb by bulb, then the big screen lights up with a plain green football pitch seen from above, warm light spreads over the terrace",
-          "line_ar": null,
-          "sub_en": null
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama (look E) on the same terrace at night, waist up, the lit screen with the plain green pitch softly blurred behind her",
-          "action": "Lama faces camera and speaks",
-          "line_ar": "ليالي المباريات قرّبت… ومكانك جاهز؟",
-          "sub_en": "Match nights are close. Is your place ready?"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama beside rows of beige sofas, low tables and outdoor seating arranged in an arc facing the big screen",
-          "action": "Lama gestures once toward the seating, hand below chin height, and speaks",
-          "line_ar": "نجهز لك الجلسات والشاشة والإضاءة",
-          "sub_en": "We set up the seating, the screen and the lighting"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama inside a modern company majlis: floor seating in deep red sadu pattern along two walls, big screen with the plain green pitch, Arabic coffee on a low table",
-          "action": "Lama faces camera and speaks",
-          "line_ar": "للكافيه، ولمقر شركتك، وللمجمع السكني",
-          "sub_en": "For your cafe, your office or your compound"
-        },
-        {
-          "sec": 4,
-          "mode": "sync",
-          "scene": "chest-up close shot of Lama on the terrace, string lights blurred behind",
-          "action": "Lama smiles and speaks",
-          "line_ar": "كلمنا قبل أول مباراة",
-          "sub_en": "Call us before the first match"
-        }
-      ],
-      "slot": "2027-01-18",
-      "note": "Approved by Shady 17 Dec 2026 as part of the Europe nights campaign. Slot: Mon 18 Jan 2027, 18:00. SHOW SHADY THE REEL BEFORE IT IS SCHEDULED. European nights start Tue 19 Jan (Riyadh time); check the dates again 3 days before (ideas/2026-12-17_europe-nights.md). Never show or say a competition name, club, logo, trophy, shirts, crests or flags: the screen shows only a plain green pitch with white lines. Caption: add \"ترخيص عرض المباريات للجمهور على صاحب المكان\". Look E (navy)."
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama inside a cramped booth with walls closing in",
+     "action": "Lama spreads her hands in the tight space and speaks",
+     "line_ar": "الثانية: ما فيه مكان يوقف فيه الزائر",
+     "sub_en": "Two: no space for a visitor to stop"
     },
     {
-      "n": 1,
-      "slug": "ramadan-lantern-6m",
-      "pillar": "رمضان",
-      "title_ar": "فانوس بطول ٦ أمتار… من مصنعنا لمكانك",
-      "title_en": "A 6-meter lantern, from our factory to your venue",
-      "status": "scheduled",
-      "shots": [
-        {
-          "sec": 4,
-          "mode": "sfx",
-          "scene": "modern Riyadh mall atrium at night, a giant 6-meter traditional Ramadan lantern hangs from steel cables: octagonal gold-painted steel frame, laser-cut gold metal side panels with fine Islamic geometric patterns, onion dome with crescent finial, shoppers below (approved preview image)",
-          "action": "the lantern lights up from inside, patterned light spreads across the marble floor, shoppers look up",
-          "line_ar": null,
-          "sub_en": null
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "PRODA metal factory: Lama stands beside the lantern's upright octagonal steel frame, a CNC laser cutter cutting a gold metal sheet behind her, stacks of laser-cut gold panels on a rack",
-          "action": "Lama turns to camera and speaks while the laser cutter works behind her",
-          "line_ar": "هذا الفانوس بدأ ألواح معدن نقصّها بالليزر في مصنعنا",
-          "sub_en": "This lantern started as metal sheets we laser-cut in our factory"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "same factory: workers fit laser-cut gold panels onto the frame and weld a seam with bright sparks, the onion dome waits on a pallet, Lama in the foreground",
-          "action": "sparks fly behind her, Lama speaks",
-          "line_ar": "لحام، دهان ذهبي، وإضاءة… كل شي عندنا",
-          "sub_en": "Welding, gold finish and lighting, all in-house"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "mall atrium, Lama standing under the finished glowing lantern, shoppers passing",
-          "action": "Lama gestures up at the lantern and speaks",
-          "line_ar": "ونركّبه في مكانك قبل رمضان",
-          "sub_en": "And we install it at your venue before Ramadan"
-        },
-        {
-          "sec": 4,
-          "mode": "sync",
-          "scene": "close medium shot of Lama in the atrium, lantern bokeh behind",
-          "action": "Lama smiles and speaks",
-          "line_ar": "احجز قبل ٢٠ يناير",
-          "sub_en": "Book before 20 January"
-        }
-      ],
-      "note": "Produced manually 15 Dec. Reel: lama/auto/out/ramadan-lantern-6m/. Metricool 468612480 (IG/TT/YT 21 Dec 20:30) + story 468612499 (20:35); moved from 17 Dec so it does not share a day with the LinkedIn 6 m lantern post. Voice: flow-native. | Calendar rebuilt 16 Dec (Shady): slot 2026-12-21 -> 2026-12-23, 18:00.",
-      "slot": "2026-12-23"
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama beside dim, flat lighting in the booth",
+     "action": "Lama looks up at the weak lights and speaks",
+     "line_ar": "والثالثة: إضاءة ضعيفة تخلي كل شي باهت",
+     "sub_en": "Three: weak lighting that makes everything dull"
     },
     {
-      "n": 10,
-      "slug": "brief-checklist",
-      "pillar": "نصائح",
-      "title_ar": "وش نحتاج منك عشان نبدأ؟",
-      "title_en": "What we need from you to start",
-      "status": "todo",
-      "shots": [
-        {
-          "sec": 4,
-          "mode": "sfx",
-          "scene": "Lama at a bright office desk with a notepad",
-          "action": "three paper notes fly onto the desk one after another with soft paper sounds",
-          "line_ar": null,
-          "sub_en": null
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama at the desk holding a tape measure",
-          "action": "Lama speaks to camera",
-          "line_ar": "أول شي: المساحة ومقاساتها",
-          "sub_en": "First: the space and its measurements"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama holding a printed brand guideline booklet",
-          "action": "Lama speaks",
-          "line_ar": "ثاني شي: هويتك أو شعارك",
-          "sub_en": "Second: your brand identity or logo"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama next to a wall calendar without any text",
-          "action": "Lama taps the calendar and speaks",
-          "line_ar": "وثالث شي: تاريخ فعاليتك",
-          "sub_en": "Third: the date of your event"
-        },
-        {
-          "sec": 4,
-          "mode": "sync",
-          "scene": "medium close shot of Lama at the desk",
-          "action": "Lama smiles and speaks",
-          "line_ar": "والباقي علينا… من التصميم للتركيب",
-          "sub_en": "We handle the rest, from design to install"
-        }
-      ],
-      "slot": "2026-12-24",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-22 -> 2026-12-24, 18:00."
-    },
-    {
-      "n": 12,
-      "slug": "sketch-to-3d",
-      "pillar": "تصميم",
-      "title_ar": "من الرسمة… للواقع",
-      "title_en": "From sketch to reality",
-      "status": "todo",
-      "shots": [
-        {
-          "sec": 4,
-          "mode": "sfx",
-          "scene": "a pencil sketch of an exhibition booth on paper on a desk",
-          "action": "the sketch lifts off the paper and builds itself into a glowing 3D booth model",
-          "line_ar": null,
-          "sub_en": null
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama at a drafting table with sketches",
-          "action": "Lama speaks to camera",
-          "line_ar": "كل مشروع يبدأ برسمة",
-          "sub_en": "Every project starts with a sketch"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama at a large screen with a rotating 3D booth render",
-          "action": "Lama speaks",
-          "line_ar": "نحولها تصميم ثلاثي الأبعاد تشوفه قبل التنفيذ",
-          "sub_en": "We turn it into 3D you see before we build"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama inside the real finished booth matching the render",
-          "action": "Lama spreads her arms and speaks",
-          "line_ar": "واللي تشوفه في التصميم… تلقاه في الواقع",
-          "sub_en": "What you see in the design is what you get"
-        },
-        {
-          "sec": 4,
-          "mode": "sync",
-          "scene": "medium close shot of Lama in the booth",
-          "action": "Lama smiles and speaks",
-          "line_ar": "صمّم معنا… ونصنّعه لك",
-          "sub_en": "Design it with us, we build it for you"
-        }
-      ],
-      "slot": "2026-12-25",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-23 -> 2026-12-25, 18:00."
-    },
-    {
-      "n": 14,
-      "slug": "ramadan-photo-spot",
-      "pillar": "رمضان",
-      "title_ar": "ركن تصوير = إعلان مجاني",
-      "title_en": "A photo spot is free advertising",
-      "status": "todo",
-      "shots": [
-        {
-          "sec": 4,
-          "mode": "sfx",
-          "scene": "a Ramadan photo spot with a lantern arch in a mall",
-          "action": "phone camera flashes go off as visitors take selfies, soft shutter sounds",
-          "line_ar": null,
-          "sub_en": null
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama standing at the lantern-arch photo spot",
-          "action": "Lama speaks to camera",
-          "line_ar": "كل صورة هنا… إعلان مجاني لمكانك",
-          "sub_en": "Every photo here is free advertising for you"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama beside a crescent photo frame with visitors posing",
-          "action": "Lama gestures and speaks",
-          "line_ar": "ركن تصوير رمضاني بهوية مكانك",
-          "sub_en": "A Ramadan photo spot in your own identity"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama at a cafe entrance with a small lantern photo corner",
-          "action": "Lama speaks",
-          "line_ar": "للمول، المطعم، أو المحل",
-          "sub_en": "For malls, restaurants or shops"
-        },
-        {
-          "sec": 4,
-          "mode": "sync",
-          "scene": "medium close shot of Lama at the photo spot",
-          "action": "Lama smiles and speaks",
-          "line_ar": "نصممه ونركّبه قبل رمضان",
-          "sub_en": "Designed and installed before Ramadan"
-        }
-      ],
-      "slot": "2026-12-27",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-25 -> 2026-12-27, 18:00."
-    },
-    {
-      "n": 4,
-      "slug": "booth-timeline",
-      "pillar": "معارض",
-      "title_ar": "كم ياخذ تنفيذ الجناح؟",
-      "title_en": "How long does a booth take?",
-      "status": "todo",
-      "shots": [
-        {
-          "sec": 4,
-          "mode": "sfx",
-          "scene": "an empty exhibition hall floor with a taped outline",
-          "action": "fast time-lapse: a booth assembles itself on the outline, crew moving quickly",
-          "line_ar": null,
-          "sub_en": null
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "design studio, Lama at a screen showing a 3D booth render",
-          "action": "Lama turns from the screen and speaks",
-          "line_ar": "نبدأ بالتصميم… وتعتمده قبل أي تنفيذ",
-          "sub_en": "We start with the design, you approve it first"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "PRODA factory floor, CNC and carpentry behind Lama",
-          "action": "Lama walks one step forward and speaks",
-          "line_ar": "بعدها التصنيع في مصنعنا بالرياض",
-          "sub_en": "Then fabrication in our Riyadh factory"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "exhibition hall, crew installing booth panels behind Lama",
-          "action": "Lama gestures to the crew and speaks",
-          "line_ar": "والتركيب في موقعك على نفس المقاسات",
-          "sub_en": "And installation on site, to the same measurements"
-        },
-        {
-          "sec": 6,
-          "mode": "sync",
-          "scene": "Lama in front of a finished small activation booth",
-          "action": "Lama speaks with a proud smile",
-          "line_ar": "أسرع جناح سويناه: ٢٤ ساعة تصنيع و٩ ساعات تركيب",
-          "sub_en": "Our fastest: 24 hours to build, 9 hours to install"
-        }
-      ],
-      "slot": "2026-12-28",
-      "note": "Moved 18->24 Dec on 15 Dec: booth-3-mistakes took 18 Dec; 24 Dec has no booth post on D-1/D/D+1. | Calendar rebuilt 16 Dec (Shady): slot 2026-12-24 -> 2026-12-28, 18:00."
-    },
-    {
-      "n": 15,
-      "slug": "foam-vs-fiberglass",
-      "pillar": "مجسمات",
-      "title_ar": "فوم ولا فايبر؟",
-      "title_en": "Foam or fiberglass?",
-      "status": "todo",
-      "shots": [
-        {
-          "sec": 4,
-          "mode": "sfx",
-          "scene": "two sculptures side by side in the factory, one white foam, one glossy fiberglass",
-          "action": "a hand knocks on each: a soft dull tap, then a hard solid knock",
-          "line_ar": null,
-          "sub_en": null
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama holding a light white foam piece easily in one hand",
-          "action": "Lama lifts it and speaks",
-          "line_ar": "الفوم خفيف وسريع… للداخل والفعاليات القصيرة",
-          "sub_en": "Foam is light and fast, for indoor and short events"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama beside a glossy fiberglass sculpture outdoors in sunlight",
-          "action": "Lama speaks",
-          "line_ar": "الفايبر أقوى… ويعيش برّا تحت الشمس",
-          "sub_en": "Fiberglass is stronger and lives outdoors in the sun"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "factory, Lama beside a sculpture with a foam core being coated",
-          "action": "Lama speaks",
-          "line_ar": "وكثير نجمعهم: قلب فوم وطبقة فايبر",
-          "sub_en": "Often we combine them: foam core, fiberglass shell"
-        },
-        {
-          "sec": 4,
-          "mode": "sync",
-          "scene": "medium close shot of Lama in the factory",
-          "action": "Lama smiles and speaks",
-          "line_ar": "قول لنا وين ومتى… ونختار لك الأنسب",
-          "sub_en": "Tell us where and when, we pick the right one"
-        }
-      ],
-      "slot": "2026-12-30",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-26 -> 2026-12-30, 18:00."
-    },
-    {
-      "n": 16,
-      "slug": "install-night",
-      "pillar": "معارض",
-      "title_ar": "ليلة التركيب",
-      "title_en": "Install night",
-      "status": "todo",
-      "shots": [
-        {
-          "sec": 4,
-          "mode": "sfx",
-          "scene": "empty exhibition hall at night",
-          "action": "time-lapse: crew and lifts build a booth overnight, lights coming on",
-          "line_ar": null,
-          "sub_en": null
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama in the hall at night with crew working behind",
-          "action": "Lama speaks to camera",
-          "line_ar": "الليلة اللي قبل الافتتاح… هنا يبدأ شغلنا",
-          "sub_en": "The night before opening is when we get to work"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama by a truck at a loading dock unloading booth parts",
-          "action": "Lama speaks",
-          "line_ar": "القطع جاية جاهزة من المصنع",
-          "sub_en": "Every piece arrives ready from the factory"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama in the booth as lighting turns on",
-          "action": "Lama looks around and speaks",
-          "line_ar": "نركّب، نوصل الإضاءة، ونراجع كل تفصيلة",
-          "sub_en": "We install, wire the lights and check every detail"
-        },
-        {
-          "sec": 4,
-          "mode": "sync",
-          "scene": "morning, the finished booth with first visitors, Lama in front",
-          "action": "Lama smiles and speaks",
-          "line_ar": "والصبح… جناحك جاهز لزواره",
-          "sub_en": "By morning, your booth is ready for visitors"
-        }
-      ],
-      "slot": "2026-12-31",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-27 -> 2026-12-31, 18:00."
-    },
-    {
-      "n": 18,
-      "slug": "proda-architects",
-      "pillar": "تشطيبات",
-      "title_ar": "من التمديدات… لآخر لمسة",
-      "title_en": "From rough-in to the final touch",
-      "status": "todo",
-      "shots": [
-        {
-          "sec": 4,
-          "mode": "sfx",
-          "scene": "a bare concrete room with exposed pipes",
-          "action": "the room transforms into a finished modern office interior, light sweep",
-          "line_ar": null,
-          "sub_en": null
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama in a raw site with electrical rough-in",
-          "action": "Lama speaks to camera",
-          "line_ar": "من التمديدات… لآخر لمسة",
-          "sub_en": "From rough-in to the final touch"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama in the carpentry section of the PRODA factory beside custom furniture",
-          "action": "Lama speaks",
-          "line_ar": "تشطيبات، ديكور، وأثاث نصنعه بأنفسنا",
-          "sub_en": "Finishing, decor and furniture we make ourselves"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama in a finished showroom interior",
-          "action": "Lama gestures around and speaks",
-          "line_ar": "للمكاتب، المعارض الدائمة، والمحلات",
-          "sub_en": "For offices, showrooms and shops"
-        },
-        {
-          "sec": 4,
-          "mode": "sync",
-          "scene": "medium close shot of Lama in the showroom",
-          "action": "Lama smiles and speaks",
-          "line_ar": "برودا آركيتكتس… نفس الجودة",
-          "sub_en": "PRODA Architects, the same quality"
-        }
-      ],
-      "slot": "2027-01-01",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-28 -> 2027-01-01, 18:00."
-    },
-    {
-      "n": 20,
-      "slug": "opening-giant",
-      "pillar": "مجسمات",
-      "title_ar": "افتتاحك يحتاج شي يوقف الناس",
-      "title_en": "Your opening needs something that stops people",
-      "status": "todo",
-      "shots": [
-        {
-          "sec": 4,
-          "mode": "sfx",
-          "scene": "a shop front on opening day with a crowd",
-          "action": "a giant sculpture drops from the sky in front of the shop with a dust burst, the crowd turns",
-          "line_ar": null,
-          "sub_en": null
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama in front of the shop on opening day",
-          "action": "Lama speaks to camera",
-          "line_ar": "افتتاحك يحتاج شي يوقف الناس",
-          "sub_en": "Your opening needs something that stops people"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "factory, Lama beside a giant sculpture in brand colours",
-          "action": "Lama speaks",
-          "line_ar": "مجسم عملاق بهوية محلك",
-          "sub_en": "A giant sculpture in your brand"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama in a mall beside a very tall chair sculpture",
-          "action": "Lama looks up and speaks",
-          "line_ar": "سوّينا كرسي بطول ٧ أمتار لافتتاح مول",
-          "sub_en": "We made a 7-meter chair for a mall opening"
-        },
-        {
-          "sec": 4,
-          "mode": "sync",
-          "scene": "medium close shot of Lama with the crowd taking photos",
-          "action": "Lama smiles and speaks",
-          "line_ar": "خلّ افتتاحك يتصور… ويتشارك",
-          "sub_en": "Make your opening the one everyone shares"
-        }
-      ],
-      "slot": "2027-01-03",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-29 -> 2027-01-03, 18:00."
-    },
-    {
-      "n": 8,
-      "slug": "ramadan-restaurant-facade",
-      "pillar": "رمضان",
-      "title_ar": "واجهة مطعمك في رمضان",
-      "title_en": "Your restaurant facade for Ramadan",
-      "status": "todo",
-      "shots": [
-        {
-          "sec": 4,
-          "mode": "sfx",
-          "scene": "night street, a plain restaurant facade",
-          "action": "golden arches and lanterns light up across the facade one by one, warm glow, passers-by turn to look",
-          "line_ar": null,
-          "sub_en": null
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama in front of the plain restaurant facade in the evening",
-          "action": "Lama speaks to camera",
-          "line_ar": "الزبون يقرر من الواجهة… قبل لا يدخل",
-          "sub_en": "Guests decide at the facade, before they walk in"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama under a golden arch entrance with lanterns at night",
-          "action": "Lama gestures to the arch and speaks",
-          "line_ar": "أقواس ذهبية، فوانيس، وإضاءة دافية",
-          "sub_en": "Golden arches, lanterns and warm light"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama at an outdoor suhoor seating area by the restaurant",
-          "action": "Lama speaks while guests sit behind",
-          "line_ar": "وجلسة سحور برّا تشد الناس",
-          "sub_en": "And an outdoor suhoor corner that draws people in"
-        },
-        {
-          "sec": 4,
-          "mode": "sync",
-          "scene": "medium close shot of Lama at night",
-          "action": "Lama smiles and speaks",
-          "line_ar": "جهّز مطعمك قبل ٢٠ يناير",
-          "sub_en": "Get your restaurant ready before 20 January"
-        }
-      ],
-      "slot": "2027-01-04",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-04 -> 2027-01-04, 18:00."
-    },
-    {
-      "n": 11,
-      "slug": "ramadan-tent-corporate",
-      "pillar": "رمضان",
-      "title_ar": "غبقة شركتك علينا",
-      "title_en": "Your company ghabga, set up by us",
-      "status": "todo",
-      "shots": [
-        {
-          "sec": 4,
-          "mode": "sfx",
-          "scene": "an office courtyard at night with a large white tent, dark inside",
-          "action": "the tent lights switch on revealing a lantern-lit majlis inside",
-          "line_ar": null,
-          "sub_en": null
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama inside the Ramadan tent with majlis seating",
-          "action": "Lama speaks to camera",
-          "line_ar": "خيمة رمضان داخل مقر شركتك",
-          "sub_en": "A Ramadan tent inside your headquarters"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama beside lanterns, carpets and a hospitality table",
-          "action": "Lama gestures and speaks",
-          "line_ar": "جلسات، فوانيس، سجاد، وضيافة",
-          "sub_en": "Seating, lanterns, carpets and hospitality"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "employees gathering in the tent, Lama in foreground",
-          "action": "Lama speaks",
-          "line_ar": "للإفطار، السحور، أو الغبقة",
-          "sub_en": "For iftar, suhoor or ghabga"
-        },
-        {
-          "sec": 4,
-          "mode": "sync",
-          "scene": "medium close shot of Lama in the tent",
-          "action": "Lama smiles and speaks",
-          "line_ar": "جاهزة على يومك… من مصنعنا ومخزوننا",
-          "sub_en": "Ready on your day, from our factory and stock"
-        }
-      ],
-      "slot": "2027-01-06",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-10 -> 2027-01-06, 18:00."
-    },
-    {
-      "n": 19,
-      "slug": "gov-stage-founding",
-      "pillar": "يوم التأسيس",
-      "title_ar": "منصة احتفال تليق بجهتك",
-      "title_en": "A celebration stage worthy of your entity",
-      "status": "todo",
-      "shots": [
-        {
-          "sec": 4,
-          "mode": "sfx",
-          "scene": "a dark formal event hall with a stage",
-          "action": "stage lights sweep on and an LED wall glows with an abstract heritage pattern, no text",
-          "line_ar": null,
-          "sub_en": null
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama on the formal stage",
-          "action": "Lama speaks to camera",
-          "line_ar": "منصة احتفال تليق بجهتك",
-          "sub_en": "A celebration stage worthy of your entity"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama beside a heritage backdrop with carved patterns",
-          "action": "Lama gestures and speaks",
-          "line_ar": "خلفية تراثية، إضاءة، وصوت",
-          "sub_en": "Heritage backdrop, lighting and sound"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama in the hall with guests seated",
-          "action": "Lama speaks",
-          "line_ar": "بما يتوافق مع الهوية الرسمية ليوم التأسيس",
-          "sub_en": "In line with the official Founding Day identity"
-        },
-        {
-          "sec": 4,
-          "mode": "sync",
-          "scene": "medium close shot of Lama by the stage",
-          "action": "Lama smiles and speaks",
-          "line_ar": "تصميم وتنفيذ برودا",
-          "sub_en": "Designed and delivered by PRODA"
-        }
-      ],
-      "slot": "2027-01-07",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-31 -> 2027-01-07, 18:00."
-    },
-    {
-      "n": 5,
-      "slug": "ramadan-crescent-entrance",
-      "pillar": "رمضان",
-      "title_ar": "الهلال… أول شي يشوفه زوارك",
-      "title_en": "The crescent: the first thing your visitors see",
-      "status": "todo",
-      "shots": [
-        {
-          "sec": 4,
-          "mode": "sfx",
-          "scene": "mall entrance plaza at dusk, sky above",
-          "action": "a huge illuminated golden crescent descends slowly from the sky and settles above the entrance, soft dust and glow",
-          "line_ar": null,
-          "sub_en": null
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama at the mall entrance under the glowing crescent",
-          "action": "Lama looks up then to camera and speaks",
-          "line_ar": "أول شي يشوفه زوارك في رمضان… الهلال",
-          "sub_en": "In Ramadan, the first thing visitors see: the crescent"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "factory, Lama beside a crescent frame being fitted with LED strips",
-          "action": "Lama speaks while a worker fits lights",
-          "line_ar": "نصنعه بأي مقاس وتصميم في مصنعنا",
-          "sub_en": "Any size and design, made in our factory"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama in a hotel lobby with a crescent installation",
-          "action": "Lama speaks to camera",
-          "line_ar": "لمول، فندق، أو مقر شركتك",
-          "sub_en": "For a mall, a hotel or your HQ"
-        },
-        {
-          "sec": 4,
-          "mode": "sync",
-          "scene": "medium close shot of Lama at night with crescent bokeh",
-          "action": "Lama smiles and speaks",
-          "line_ar": "نركّبه قبل رمضان ونفكّه بعد العيد",
-          "sub_en": "Installed before Ramadan, removed after Eid"
-        }
-      ],
-      "slot": "2027-01-08",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-08 -> 2027-01-08, 18:00."
-    },
-    {
-      "n": 3,
-      "slug": "founding-souq-office",
-      "pillar": "يوم التأسيس",
-      "title_ar": "سوق شعبي داخل مقر شركتك",
-      "title_en": "A heritage souq inside your headquarters",
-      "status": "todo",
-      "shots": [
-        {
-          "sec": 4,
-          "mode": "sfx",
-          "scene": "a plain modern office lobby",
-          "action": "the lobby transforms into a heritage souq: wooden stalls, lanterns and sadu fabrics appear, warm light",
-          "line_ar": null,
-          "sub_en": null
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama in the heritage souq set inside the office lobby",
-          "action": "Lama speaks to camera",
-          "line_ar": "يوم التأسيس هالسنة يوافق ١٥ رمضان",
-          "sub_en": "Founding Day falls on 15 Ramadan this year"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama beside a wooden stall with traditional goods, employees browsing",
-          "action": "Lama gestures to the stalls and speaks",
-          "line_ar": "نحوّل مقر شركتك لسوق شعبي يعيشه موظفينك",
-          "sub_en": "We turn your HQ into a souq your staff can live"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "close detail of dakakeen, lanterns and sadu pattern, Lama in frame",
-          "action": "Lama touches the carved wood and speaks",
-          "line_ar": "دكاكين وبسطات وتفاصيل تراثية… من مصنعنا",
-          "sub_en": "Stalls and heritage details, from our factory"
-        },
-        {
-          "sec": 4,
-          "mode": "sync",
-          "scene": "medium close shot of Lama in the souq",
-          "action": "Lama smiles and speaks",
-          "line_ar": "احجز باقتك قبل ٣١ يناير",
-          "sub_en": "Book your package before 31 January"
-        }
-      ],
-      "slot": "2027-01-10",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-07 -> 2027-01-10, 18:00."
-    },
-    {
-      "n": 9,
-      "slug": "founding-horse",
-      "pillar": "يوم التأسيس",
-      "title_ar": "الخيل العربية… مجسم بطول ٣ أمتار",
-      "title_en": "The Arabian horse as a 3-meter sculpture",
-      "status": "todo",
-      "shots": [
-        {
-          "sec": 4,
-          "mode": "sfx",
-          "scene": "a desert plaza at golden hour, an Arabian horse galloping toward camera",
-          "action": "the horse rears and freezes into a gold sculpture with a burst of dust",
-          "line_ar": null,
-          "sub_en": null
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "factory, Lama beside a large carved foam horse",
-          "action": "Lama speaks to camera",
-          "line_ar": "الخيل العربية… من رموز يوم التأسيس",
-          "sub_en": "The Arabian horse, a Founding Day symbol"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "paint booth, horse sculpture being finished, Lama in frame",
-          "action": "Lama speaks",
-          "line_ar": "ننحتها بالحجم اللي تبيه ونشطبها في مصنعنا",
-          "sub_en": "Carved to any size and finished in our factory"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "public plaza with the gold horse sculpture and visitors taking photos, Lama beside it",
-          "action": "Lama gestures to visitors and speaks",
-          "line_ar": "وتصير نقطة التصوير في احتفالك",
-          "sub_en": "It becomes the photo spot of your celebration"
-        },
-        {
-          "sec": 4,
-          "mode": "sync",
-          "scene": "medium close shot of Lama in the plaza",
-          "action": "Lama smiles and speaks",
-          "line_ar": "احجز قبل ٣١ يناير",
-          "sub_en": "Book before 31 January"
-        }
-      ],
-      "slot": "2027-01-11",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-09 -> 2027-01-11, 18:00."
-    },
-    {
-      "n": 17,
-      "slug": "ramadan-deadline",
-      "pillar": "رمضان",
-      "title_ar": "آخر موعد لحجز ديكور رمضان: ٢٠ يناير",
-      "title_en": "Ramadan decor booking deadline: 20 January",
-      "status": "todo",
-      "shots": [
-        {
-          "sec": 4,
-          "mode": "sfx",
-          "scene": "factory at full production, lanterns and crescents lined up",
-          "action": "fast camera push through the busy factory, sparks and gold dust",
-          "line_ar": null,
-          "sub_en": null
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama in the busy factory",
-          "action": "Lama speaks to camera",
-          "line_ar": "جداول التصنيع لرمضان قاعدة تمتلي",
-          "sub_en": "Our Ramadan production schedule is filling up"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama beside rows of finished lanterns",
-          "action": "Lama speaks",
-          "line_ar": "آخر موعد للحجز: ٢٠ يناير",
-          "sub_en": "Booking deadline: 20 January"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama next to a crescent, a tent and a facade arch",
-          "action": "Lama gestures and speaks",
-          "line_ar": "فوانيس، أهلّة، خيام، وواجهات",
-          "sub_en": "Lanterns, crescents, tents and facades"
-        },
-        {
-          "sec": 4,
-          "mode": "sync",
-          "scene": "medium close shot of Lama",
-          "action": "Lama smiles and speaks",
-          "line_ar": "كلمنا اليوم على الواتساب",
-          "sub_en": "Message us on WhatsApp today"
-        }
-      ],
-      "slot": "2027-01-12",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-12 -> 2027-01-12, 18:00."
-    },
-    {
-      "n": 13,
-      "slug": "najdi-majlis",
-      "pillar": "يوم التأسيس",
-      "title_ar": "مجلس نجدي داخل مقرك",
-      "title_en": "A Najdi majlis inside your headquarters",
-      "status": "todo",
-      "shots": [
-        {
-          "sec": 4,
-          "mode": "sfx",
-          "scene": "closed carved wooden double doors in a modern hall",
-          "action": "the doors swing open revealing a Najdi majlis with sadu cushions, steam rising from a dallah",
-          "line_ar": null,
-          "sub_en": null
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama sitting in the Najdi majlis",
-          "action": "Lama speaks to camera",
-          "line_ar": "مجلس نجدي كامل… داخل مقر شركتك",
-          "sub_en": "A full Najdi majlis inside your HQ"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama holding a dallah beside finjan cups, sadu patterns around",
-          "action": "Lama pours coffee and speaks",
-          "line_ar": "جلسات سدو، دلال، وإضاءة دافية",
-          "sub_en": "Sadu seating, dallahs and warm light"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "guests being welcomed into the majlis, Lama in foreground",
-          "action": "Lama speaks",
-          "line_ar": "لاستقبال ضيوفك في يوم التأسيس",
-          "sub_en": "To welcome your guests on Founding Day"
-        },
-        {
-          "sec": 4,
-          "mode": "sync",
-          "scene": "medium close shot of Lama in the majlis",
-          "action": "Lama smiles and speaks",
-          "line_ar": "احجز باقتك قبل ٣١ يناير",
-          "sub_en": "Book your package before 31 January"
-        }
-      ],
-      "slot": "2027-01-14",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-11 -> 2027-01-14, 18:00."
-    },
-    {
-      "n": 7,
-      "slug": "furniture-warehouse",
-      "pillar": "تأجير أثاث",
-      "title_ar": "أكثر من ٤٠٠٠ قطعة أثاث جاهزة لفعاليتك",
-      "title_en": "4,000+ furniture pieces ready for your event",
-      "status": "scheduled",
-      "shots": [
-        {
-          "sec": 4,
-          "mode": "sfx",
-          "scene": "a huge warehouse with long rows of event furniture",
-          "action": "smooth gliding camera move down the aisle, lights switching on row by row",
-          "line_ar": null,
-          "sub_en": null
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama walking down the warehouse aisle",
-          "action": "Lama walks and speaks",
-          "line_ar": "هنا عندنا أكثر من ٤٠٠٠ قطعة أثاث جاهزة",
-          "sub_en": "We have over 4,000 furniture pieces ready"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama sitting on a majlis seating set in the warehouse",
-          "action": "Lama gestures around and speaks",
-          "line_ar": "مجالس، كنب، طاولات، وجلسات خارجية",
-          "sub_en": "Majlis sets, sofas, tables and outdoor seating"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "a finished conference hall setup with lounges, Lama standing in it",
-          "action": "Lama speaks to camera",
-          "line_ar": "لمعرضك أو مؤتمرك… نوصّل ونركّب",
-          "sub_en": "For your exhibition or conference, delivered and set up"
-        },
-        {
-          "sec": 4,
-          "mode": "sync",
-          "scene": "medium close shot of Lama in the event hall",
-          "action": "Lama smiles and speaks",
-          "line_ar": "كلمنا ونجهز لك المكان كامل",
-          "sub_en": "Call us and we set up the whole space"
-        }
-      ],
-      "slot": "2027-01-17",
-      "note": "Scheduled 16 Dec. Metricool 470904733 (IG/TT/YT 20 Dec 20:30), story 470904871 (20:35). No LinkedIn (Sunday). Shots: s1 s2 s3 (16 Dec dawn run), s4 (take 2) + s5 on shady.y.ksa 16 Dec 13:16. In-points: s1 0, s2 0.7083, s3 1.0416, s4 0.25, s5 0. | Calendar rebuilt 16 Dec (Shady): slot 2026-12-20 -> 2026-12-21, 18:00. | 17 Dec: slot 21 Dec -> 17 Jan 2027 18:00, making room for match-nights (24 Dec already has a furniture post at 10:00)."
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama inside a bright, busy, well-lit modern booth full of visitors",
+     "action": "Lama smiles at camera and speaks",
+     "line_ar": "خلّ بوثك علينا… من الفكرة للافتتاح",
+     "sub_en": "Leave your booth to us, from idea to opening"
     }
-  ]
+   ],
+   "note": "Moved by a chat session to 16 Dec 20:30 (Metricool 470210737). Shots: s1 hook (u/2, 15 Dec), s2 (sh.yasser u/3, in 0.40), s3 (u/2 15 Dec candidate, in 0.0), s4 (arch, in 1.05), s5 (arch, in 0.85). Frames f2/f4/f5 in Flow u/2 project c8ff9803. 16 Dec: frame-exact rebuild in PRODA_Lama_booth-3-mistakes_synced.mp4 (scheduled file has the picture 25-142 ms late); not swapped, waiting for Shady.",
+   "slot": "2026-12-16",
+   "scheduled": {
+    "reel": "2026-12-18 20:30 IG+TT+YT",
+    "story": "2026-12-18 20:35",
+    "metricool": [
+     468738704,
+     468738721
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "slug": "logo-sculpture",
+   "pillar": "مجسمات",
+   "title_ar": "مجسم يغيّر الاستقبال كله",
+   "title_en": "One sculpture that changes the whole reception",
+   "status": "scheduled",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "double-height corporate lobby, 2.4 m sculpture of three stacked balanced stones (charcoal black + polished gold top stone) on a round black base",
+     "action": "a soft light sweep glides across the gold top stone, slow push-in",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "design studio, monitor shows a 3D render of the stacked stones",
+     "action": "Lama faces camera and speaks",
+     "line_ar": "نصمّم مجسمك ثلاثي الأبعاد على مقاس مكانك",
+     "sub_en": "We design your sculpture in 3D, to fit your space"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "factory, CNC router carving a large white foam stone",
+     "action": "foam dust in the light, Lama speaks",
+     "line_ar": "نقصّه بالمقاس، ونكسيه فايبر ودهان",
+     "sub_en": "Cut to size, coated in fiberglass and paint"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama waist-up in the lobby, the stones sculpture behind her",
+     "action": "Lama speaks",
+     "line_ar": "ويصير أول شي يشوفه ضيفك في الاستقبال",
+     "sub_en": "The first thing your guests see at reception"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "chest-up close shot of Lama in the lobby, stones blurred behind",
+     "action": "Lama smiles and speaks",
+     "line_ar": "للمقرات، الفنادق، والمولات",
+     "sub_en": "For HQs, hotels and malls"
+    }
+   ],
+   "slot": "2026-12-20",
+   "note": "Scheduled 16 Dec. Metricool 470462844 (IG/TT/YT 19 Dec 12:30), story 470462858 (12:35), LinkedIn 470462875 (12:30). 12:30 instead of 20:30 because Dal episode 1 already holds 19 Dec 20:30 on the same accounts. Shots: s1 hook (info@), s2 s3 (arch), s4b (sh.yasser), s5b (info@). Faceted-bronze pair concept (S_faceted) kept for a later sculpture reel. | Calendar rebuilt 16 Dec (Shady): slot 2026-12-19 -> 2026-12-20, 18:00."
+  },
+  {
+   "n": 21,
+   "slug": "match-nights",
+   "pillar": "تأجير أثاث",
+   "title_ar": "فان زون جاهز في مكانك",
+   "title_en": "A ready fan zone at your place",
+   "status": "todo",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "an empty modern cafe terrace in Riyadh at night, a large blank dark screen on a black steel frame, string lights off, bare wooden deck",
+     "action": "the string lights switch on bulb by bulb, then the big screen lights up with a plain green football pitch seen from above, warm light spreads over the terrace",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama (look E) on the same terrace at night, waist up, the lit screen with the plain green pitch softly blurred behind her",
+     "action": "Lama faces camera and speaks",
+     "line_ar": "ليالي المباريات قرّبت… ومكانك جاهز؟",
+     "sub_en": "Match nights are close. Is your place ready?"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama beside rows of beige sofas, low tables and outdoor seating arranged in an arc facing the big screen",
+     "action": "Lama gestures once toward the seating, hand below chin height, and speaks",
+     "line_ar": "نجهز لك الجلسات والشاشة والإضاءة",
+     "sub_en": "We set up the seating, the screen and the lighting"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama inside a modern company majlis: floor seating in deep red sadu pattern along two walls, big screen with the plain green pitch, Arabic coffee on a low table",
+     "action": "Lama faces camera and speaks",
+     "line_ar": "للكافيه، ولمقر شركتك، وللمجمع السكني",
+     "sub_en": "For your cafe, your office or your compound"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "chest-up close shot of Lama on the terrace, string lights blurred behind",
+     "action": "Lama smiles and speaks",
+     "line_ar": "كلمنا قبل أول مباراة",
+     "sub_en": "Call us before the first match"
+    }
+   ],
+   "slot": "2027-01-18",
+   "note": "Approved by Shady 17 Dec 2026 as part of the Europe nights campaign. Slot: Mon 18 Jan 2027, 18:00. SHOW SHADY THE REEL BEFORE IT IS SCHEDULED. European nights start Tue 19 Jan (Riyadh time); check the dates again 3 days before (ideas/2026-12-17_europe-nights.md). Never show or say a competition name, club, logo, trophy, shirts, crests or flags: the screen shows only a plain green pitch with white lines. Caption: add \"ترخيص عرض المباريات للجمهور على صاحب المكان\". Look E (navy)."
+  },
+  {
+   "n": 1,
+   "slug": "ramadan-lantern-6m",
+   "pillar": "رمضان",
+   "title_ar": "فانوس بطول ٦ أمتار… من مصنعنا لمكانك",
+   "title_en": "A 6-meter lantern, from our factory to your venue",
+   "status": "scheduled",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "modern Riyadh mall atrium at night, a giant 6-meter traditional Ramadan lantern hangs from steel cables: octagonal gold-painted steel frame, laser-cut gold metal side panels with fine Islamic geometric patterns, onion dome with crescent finial, shoppers below (approved preview image)",
+     "action": "the lantern lights up from inside, patterned light spreads across the marble floor, shoppers look up",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "PRODA metal factory: Lama stands beside the lantern's upright octagonal steel frame, a CNC laser cutter cutting a gold metal sheet behind her, stacks of laser-cut gold panels on a rack",
+     "action": "Lama turns to camera and speaks while the laser cutter works behind her",
+     "line_ar": "هذا الفانوس بدأ ألواح معدن نقصّها بالليزر في مصنعنا",
+     "sub_en": "This lantern started as metal sheets we laser-cut in our factory"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "same factory: workers fit laser-cut gold panels onto the frame and weld a seam with bright sparks, the onion dome waits on a pallet, Lama in the foreground",
+     "action": "sparks fly behind her, Lama speaks",
+     "line_ar": "لحام، دهان ذهبي، وإضاءة… كل شي عندنا",
+     "sub_en": "Welding, gold finish and lighting, all in-house"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "mall atrium, Lama standing under the finished glowing lantern, shoppers passing",
+     "action": "Lama gestures up at the lantern and speaks",
+     "line_ar": "ونركّبه في مكانك قبل رمضان",
+     "sub_en": "And we install it at your venue before Ramadan"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "close medium shot of Lama in the atrium, lantern bokeh behind",
+     "action": "Lama smiles and speaks",
+     "line_ar": "احجز قبل ٢٠ يناير",
+     "sub_en": "Book before 20 January"
+    }
+   ],
+   "note": "Produced manually 15 Dec. Reel: lama/auto/out/ramadan-lantern-6m/. Metricool 468612480 (IG/TT/YT 21 Dec 20:30) + story 468612499 (20:35); moved from 17 Dec so it does not share a day with the LinkedIn 6 m lantern post. Voice: flow-native. | Calendar rebuilt 16 Dec (Shady): slot 2026-12-21 -> 2026-12-23, 18:00.",
+   "slot": "2026-12-23"
+  },
+  {
+   "n": 10,
+   "slug": "brief-checklist",
+   "pillar": "نصائح",
+   "title_ar": "وش نحتاج منك عشان نبدأ؟",
+   "title_en": "What we need from you to start",
+   "status": "in_progress",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "Lama at a bright office desk with a notepad",
+     "action": "three paper notes fly onto the desk one after another with soft paper sounds",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama at the desk holding a tape measure",
+     "action": "Lama speaks to camera",
+     "line_ar": "أول شي: المساحة ومقاساتها",
+     "sub_en": "First: the space and its measurements"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama holding a printed brand guideline booklet",
+     "action": "Lama speaks",
+     "line_ar": "ثاني شي: هويتك أو شعارك",
+     "sub_en": "Second: your brand identity or logo"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama next to a wall calendar without any text",
+     "action": "Lama taps the calendar and speaks",
+     "line_ar": "وثالث شي: تاريخ فعاليتك",
+     "sub_en": "Third: the date of your event"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close shot of Lama at the desk",
+     "action": "Lama smiles and speaks",
+     "line_ar": "والباقي علينا… من التصميم للتركيب",
+     "sub_en": "We handle the rest, from design to install"
+    }
+   ],
+   "slot": "2026-12-24",
+   "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-22 -> 2026-12-24, 18:00. | 19 Dec 04:12 scheduled run: started (look A, slot 24 Dec 18:00)."
+  },
+  {
+   "n": 12,
+   "slug": "sketch-to-3d",
+   "pillar": "تصميم",
+   "title_ar": "من الرسمة… للواقع",
+   "title_en": "From sketch to reality",
+   "status": "todo",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "a pencil sketch of an exhibition booth on paper on a desk",
+     "action": "the sketch lifts off the paper and builds itself into a glowing 3D booth model",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama at a drafting table with sketches",
+     "action": "Lama speaks to camera",
+     "line_ar": "كل مشروع يبدأ برسمة",
+     "sub_en": "Every project starts with a sketch"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama at a large screen with a rotating 3D booth render",
+     "action": "Lama speaks",
+     "line_ar": "نحولها تصميم ثلاثي الأبعاد تشوفه قبل التنفيذ",
+     "sub_en": "We turn it into 3D you see before we build"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama inside the real finished booth matching the render",
+     "action": "Lama spreads her arms and speaks",
+     "line_ar": "واللي تشوفه في التصميم… تلقاه في الواقع",
+     "sub_en": "What you see in the design is what you get"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close shot of Lama in the booth",
+     "action": "Lama smiles and speaks",
+     "line_ar": "صمّم معنا… ونصنّعه لك",
+     "sub_en": "Design it with us, we build it for you"
+    }
+   ],
+   "slot": "2026-12-25",
+   "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-23 -> 2026-12-25, 18:00."
+  },
+  {
+   "n": 14,
+   "slug": "ramadan-photo-spot",
+   "pillar": "رمضان",
+   "title_ar": "ركن تصوير = إعلان مجاني",
+   "title_en": "A photo spot is free advertising",
+   "status": "todo",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "a Ramadan photo spot with a lantern arch in a mall",
+     "action": "phone camera flashes go off as visitors take selfies, soft shutter sounds",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama standing at the lantern-arch photo spot",
+     "action": "Lama speaks to camera",
+     "line_ar": "كل صورة هنا… إعلان مجاني لمكانك",
+     "sub_en": "Every photo here is free advertising for you"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama beside a crescent photo frame with visitors posing",
+     "action": "Lama gestures and speaks",
+     "line_ar": "ركن تصوير رمضاني بهوية مكانك",
+     "sub_en": "A Ramadan photo spot in your own identity"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama at a cafe entrance with a small lantern photo corner",
+     "action": "Lama speaks",
+     "line_ar": "للمول، المطعم، أو المحل",
+     "sub_en": "For malls, restaurants or shops"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close shot of Lama at the photo spot",
+     "action": "Lama smiles and speaks",
+     "line_ar": "نصممه ونركّبه قبل رمضان",
+     "sub_en": "Designed and installed before Ramadan"
+    }
+   ],
+   "slot": "2026-12-27",
+   "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-25 -> 2026-12-27, 18:00."
+  },
+  {
+   "n": 4,
+   "slug": "booth-timeline",
+   "pillar": "معارض",
+   "title_ar": "كم ياخذ تنفيذ الجناح؟",
+   "title_en": "How long does a booth take?",
+   "status": "todo",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "an empty exhibition hall floor with a taped outline",
+     "action": "fast time-lapse: a booth assembles itself on the outline, crew moving quickly",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "design studio, Lama at a screen showing a 3D booth render",
+     "action": "Lama turns from the screen and speaks",
+     "line_ar": "نبدأ بالتصميم… وتعتمده قبل أي تنفيذ",
+     "sub_en": "We start with the design, you approve it first"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "PRODA factory floor, CNC and carpentry behind Lama",
+     "action": "Lama walks one step forward and speaks",
+     "line_ar": "بعدها التصنيع في مصنعنا بالرياض",
+     "sub_en": "Then fabrication in our Riyadh factory"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "exhibition hall, crew installing booth panels behind Lama",
+     "action": "Lama gestures to the crew and speaks",
+     "line_ar": "والتركيب في موقعك على نفس المقاسات",
+     "sub_en": "And installation on site, to the same measurements"
+    },
+    {
+     "sec": 6,
+     "mode": "sync",
+     "scene": "Lama in front of a finished small activation booth",
+     "action": "Lama speaks with a proud smile",
+     "line_ar": "أسرع جناح سويناه: ٢٤ ساعة تصنيع و٩ ساعات تركيب",
+     "sub_en": "Our fastest: 24 hours to build, 9 hours to install"
+    }
+   ],
+   "slot": "2026-12-28",
+   "note": "Moved 18->24 Dec on 15 Dec: booth-3-mistakes took 18 Dec; 24 Dec has no booth post on D-1/D/D+1. | Calendar rebuilt 16 Dec (Shady): slot 2026-12-24 -> 2026-12-28, 18:00."
+  },
+  {
+   "n": 15,
+   "slug": "foam-vs-fiberglass",
+   "pillar": "مجسمات",
+   "title_ar": "فوم ولا فايبر؟",
+   "title_en": "Foam or fiberglass?",
+   "status": "todo",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "two sculptures side by side in the factory, one white foam, one glossy fiberglass",
+     "action": "a hand knocks on each: a soft dull tap, then a hard solid knock",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama holding a light white foam piece easily in one hand",
+     "action": "Lama lifts it and speaks",
+     "line_ar": "الفوم خفيف وسريع… للداخل والفعاليات القصيرة",
+     "sub_en": "Foam is light and fast, for indoor and short events"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama beside a glossy fiberglass sculpture outdoors in sunlight",
+     "action": "Lama speaks",
+     "line_ar": "الفايبر أقوى… ويعيش برّا تحت الشمس",
+     "sub_en": "Fiberglass is stronger and lives outdoors in the sun"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "factory, Lama beside a sculpture with a foam core being coated",
+     "action": "Lama speaks",
+     "line_ar": "وكثير نجمعهم: قلب فوم وطبقة فايبر",
+     "sub_en": "Often we combine them: foam core, fiberglass shell"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close shot of Lama in the factory",
+     "action": "Lama smiles and speaks",
+     "line_ar": "قول لنا وين ومتى… ونختار لك الأنسب",
+     "sub_en": "Tell us where and when, we pick the right one"
+    }
+   ],
+   "slot": "2026-12-30",
+   "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-26 -> 2026-12-30, 18:00."
+  },
+  {
+   "n": 16,
+   "slug": "install-night",
+   "pillar": "معارض",
+   "title_ar": "ليلة التركيب",
+   "title_en": "Install night",
+   "status": "todo",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "empty exhibition hall at night",
+     "action": "time-lapse: crew and lifts build a booth overnight, lights coming on",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama in the hall at night with crew working behind",
+     "action": "Lama speaks to camera",
+     "line_ar": "الليلة اللي قبل الافتتاح… هنا يبدأ شغلنا",
+     "sub_en": "The night before opening is when we get to work"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama by a truck at a loading dock unloading booth parts",
+     "action": "Lama speaks",
+     "line_ar": "القطع جاية جاهزة من المصنع",
+     "sub_en": "Every piece arrives ready from the factory"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama in the booth as lighting turns on",
+     "action": "Lama looks around and speaks",
+     "line_ar": "نركّب، نوصل الإضاءة، ونراجع كل تفصيلة",
+     "sub_en": "We install, wire the lights and check every detail"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "morning, the finished booth with first visitors, Lama in front",
+     "action": "Lama smiles and speaks",
+     "line_ar": "والصبح… جناحك جاهز لزواره",
+     "sub_en": "By morning, your booth is ready for visitors"
+    }
+   ],
+   "slot": "2026-12-31",
+   "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-27 -> 2026-12-31, 18:00."
+  },
+  {
+   "n": 18,
+   "slug": "proda-architects",
+   "pillar": "تشطيبات",
+   "title_ar": "من التمديدات… لآخر لمسة",
+   "title_en": "From rough-in to the final touch",
+   "status": "todo",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "a bare concrete room with exposed pipes",
+     "action": "the room transforms into a finished modern office interior, light sweep",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama in a raw site with electrical rough-in",
+     "action": "Lama speaks to camera",
+     "line_ar": "من التمديدات… لآخر لمسة",
+     "sub_en": "From rough-in to the final touch"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama in the carpentry section of the PRODA factory beside custom furniture",
+     "action": "Lama speaks",
+     "line_ar": "تشطيبات، ديكور، وأثاث نصنعه بأنفسنا",
+     "sub_en": "Finishing, decor and furniture we make ourselves"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama in a finished showroom interior",
+     "action": "Lama gestures around and speaks",
+     "line_ar": "للمكاتب، المعارض الدائمة، والمحلات",
+     "sub_en": "For offices, showrooms and shops"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close shot of Lama in the showroom",
+     "action": "Lama smiles and speaks",
+     "line_ar": "برودا آركيتكتس… نفس الجودة",
+     "sub_en": "PRODA Architects, the same quality"
+    }
+   ],
+   "slot": "2027-01-01",
+   "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-28 -> 2027-01-01, 18:00."
+  },
+  {
+   "n": 20,
+   "slug": "opening-giant",
+   "pillar": "مجسمات",
+   "title_ar": "افتتاحك يحتاج شي يوقف الناس",
+   "title_en": "Your opening needs something that stops people",
+   "status": "todo",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "a shop front on opening day with a crowd",
+     "action": "a giant sculpture drops from the sky in front of the shop with a dust burst, the crowd turns",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama in front of the shop on opening day",
+     "action": "Lama speaks to camera",
+     "line_ar": "افتتاحك يحتاج شي يوقف الناس",
+     "sub_en": "Your opening needs something that stops people"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "factory, Lama beside a giant sculpture in brand colours",
+     "action": "Lama speaks",
+     "line_ar": "مجسم عملاق بهوية محلك",
+     "sub_en": "A giant sculpture in your brand"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama in a mall beside a very tall chair sculpture",
+     "action": "Lama looks up and speaks",
+     "line_ar": "سوّينا كرسي بطول ٧ أمتار لافتتاح مول",
+     "sub_en": "We made a 7-meter chair for a mall opening"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close shot of Lama with the crowd taking photos",
+     "action": "Lama smiles and speaks",
+     "line_ar": "خلّ افتتاحك يتصور… ويتشارك",
+     "sub_en": "Make your opening the one everyone shares"
+    }
+   ],
+   "slot": "2027-01-03",
+   "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-29 -> 2027-01-03, 18:00."
+  },
+  {
+   "n": 8,
+   "slug": "ramadan-restaurant-facade",
+   "pillar": "رمضان",
+   "title_ar": "واجهة مطعمك في رمضان",
+   "title_en": "Your restaurant facade for Ramadan",
+   "status": "todo",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "night street, a plain restaurant facade",
+     "action": "golden arches and lanterns light up across the facade one by one, warm glow, passers-by turn to look",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama in front of the plain restaurant facade in the evening",
+     "action": "Lama speaks to camera",
+     "line_ar": "الزبون يقرر من الواجهة… قبل لا يدخل",
+     "sub_en": "Guests decide at the facade, before they walk in"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama under a golden arch entrance with lanterns at night",
+     "action": "Lama gestures to the arch and speaks",
+     "line_ar": "أقواس ذهبية، فوانيس، وإضاءة دافية",
+     "sub_en": "Golden arches, lanterns and warm light"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama at an outdoor suhoor seating area by the restaurant",
+     "action": "Lama speaks while guests sit behind",
+     "line_ar": "وجلسة سحور برّا تشد الناس",
+     "sub_en": "And an outdoor suhoor corner that draws people in"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close shot of Lama at night",
+     "action": "Lama smiles and speaks",
+     "line_ar": "جهّز مطعمك قبل ٢٠ يناير",
+     "sub_en": "Get your restaurant ready before 20 January"
+    }
+   ],
+   "slot": "2027-01-04",
+   "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-04 -> 2027-01-04, 18:00."
+  },
+  {
+   "n": 11,
+   "slug": "ramadan-tent-corporate",
+   "pillar": "رمضان",
+   "title_ar": "غبقة شركتك علينا",
+   "title_en": "Your company ghabga, set up by us",
+   "status": "todo",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "an office courtyard at night with a large white tent, dark inside",
+     "action": "the tent lights switch on revealing a lantern-lit majlis inside",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama inside the Ramadan tent with majlis seating",
+     "action": "Lama speaks to camera",
+     "line_ar": "خيمة رمضان داخل مقر شركتك",
+     "sub_en": "A Ramadan tent inside your headquarters"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama beside lanterns, carpets and a hospitality table",
+     "action": "Lama gestures and speaks",
+     "line_ar": "جلسات، فوانيس، سجاد، وضيافة",
+     "sub_en": "Seating, lanterns, carpets and hospitality"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "employees gathering in the tent, Lama in foreground",
+     "action": "Lama speaks",
+     "line_ar": "للإفطار، السحور، أو الغبقة",
+     "sub_en": "For iftar, suhoor or ghabga"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close shot of Lama in the tent",
+     "action": "Lama smiles and speaks",
+     "line_ar": "جاهزة على يومك… من مصنعنا ومخزوننا",
+     "sub_en": "Ready on your day, from our factory and stock"
+    }
+   ],
+   "slot": "2027-01-06",
+   "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-10 -> 2027-01-06, 18:00."
+  },
+  {
+   "n": 19,
+   "slug": "gov-stage-founding",
+   "pillar": "يوم التأسيس",
+   "title_ar": "منصة احتفال تليق بجهتك",
+   "title_en": "A celebration stage worthy of your entity",
+   "status": "todo",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "a dark formal event hall with a stage",
+     "action": "stage lights sweep on and an LED wall glows with an abstract heritage pattern, no text",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama on the formal stage",
+     "action": "Lama speaks to camera",
+     "line_ar": "منصة احتفال تليق بجهتك",
+     "sub_en": "A celebration stage worthy of your entity"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama beside a heritage backdrop with carved patterns",
+     "action": "Lama gestures and speaks",
+     "line_ar": "خلفية تراثية، إضاءة، وصوت",
+     "sub_en": "Heritage backdrop, lighting and sound"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama in the hall with guests seated",
+     "action": "Lama speaks",
+     "line_ar": "بما يتوافق مع الهوية الرسمية ليوم التأسيس",
+     "sub_en": "In line with the official Founding Day identity"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close shot of Lama by the stage",
+     "action": "Lama smiles and speaks",
+     "line_ar": "تصميم وتنفيذ برودا",
+     "sub_en": "Designed and delivered by PRODA"
+    }
+   ],
+   "slot": "2027-01-07",
+   "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-31 -> 2027-01-07, 18:00."
+  },
+  {
+   "n": 5,
+   "slug": "ramadan-crescent-entrance",
+   "pillar": "رمضان",
+   "title_ar": "الهلال… أول شي يشوفه زوارك",
+   "title_en": "The crescent: the first thing your visitors see",
+   "status": "todo",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "mall entrance plaza at dusk, sky above",
+     "action": "a huge illuminated golden crescent descends slowly from the sky and settles above the entrance, soft dust and glow",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama at the mall entrance under the glowing crescent",
+     "action": "Lama looks up then to camera and speaks",
+     "line_ar": "أول شي يشوفه زوارك في رمضان… الهلال",
+     "sub_en": "In Ramadan, the first thing visitors see: the crescent"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "factory, Lama beside a crescent frame being fitted with LED strips",
+     "action": "Lama speaks while a worker fits lights",
+     "line_ar": "نصنعه بأي مقاس وتصميم في مصنعنا",
+     "sub_en": "Any size and design, made in our factory"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama in a hotel lobby with a crescent installation",
+     "action": "Lama speaks to camera",
+     "line_ar": "لمول، فندق، أو مقر شركتك",
+     "sub_en": "For a mall, a hotel or your HQ"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close shot of Lama at night with crescent bokeh",
+     "action": "Lama smiles and speaks",
+     "line_ar": "نركّبه قبل رمضان ونفكّه بعد العيد",
+     "sub_en": "Installed before Ramadan, removed after Eid"
+    }
+   ],
+   "slot": "2027-01-08",
+   "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-08 -> 2027-01-08, 18:00."
+  },
+  {
+   "n": 3,
+   "slug": "founding-souq-office",
+   "pillar": "يوم التأسيس",
+   "title_ar": "سوق شعبي داخل مقر شركتك",
+   "title_en": "A heritage souq inside your headquarters",
+   "status": "todo",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "a plain modern office lobby",
+     "action": "the lobby transforms into a heritage souq: wooden stalls, lanterns and sadu fabrics appear, warm light",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama in the heritage souq set inside the office lobby",
+     "action": "Lama speaks to camera",
+     "line_ar": "يوم التأسيس هالسنة يوافق ١٥ رمضان",
+     "sub_en": "Founding Day falls on 15 Ramadan this year"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama beside a wooden stall with traditional goods, employees browsing",
+     "action": "Lama gestures to the stalls and speaks",
+     "line_ar": "نحوّل مقر شركتك لسوق شعبي يعيشه موظفينك",
+     "sub_en": "We turn your HQ into a souq your staff can live"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "close detail of dakakeen, lanterns and sadu pattern, Lama in frame",
+     "action": "Lama touches the carved wood and speaks",
+     "line_ar": "دكاكين وبسطات وتفاصيل تراثية… من مصنعنا",
+     "sub_en": "Stalls and heritage details, from our factory"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close shot of Lama in the souq",
+     "action": "Lama smiles and speaks",
+     "line_ar": "احجز باقتك قبل ٣١ يناير",
+     "sub_en": "Book your package before 31 January"
+    }
+   ],
+   "slot": "2027-01-10",
+   "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-07 -> 2027-01-10, 18:00."
+  },
+  {
+   "n": 9,
+   "slug": "founding-horse",
+   "pillar": "يوم التأسيس",
+   "title_ar": "الخيل العربية… مجسم بطول ٣ أمتار",
+   "title_en": "The Arabian horse as a 3-meter sculpture",
+   "status": "todo",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "a desert plaza at golden hour, an Arabian horse galloping toward camera",
+     "action": "the horse rears and freezes into a gold sculpture with a burst of dust",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "factory, Lama beside a large carved foam horse",
+     "action": "Lama speaks to camera",
+     "line_ar": "الخيل العربية… من رموز يوم التأسيس",
+     "sub_en": "The Arabian horse, a Founding Day symbol"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "paint booth, horse sculpture being finished, Lama in frame",
+     "action": "Lama speaks",
+     "line_ar": "ننحتها بالحجم اللي تبيه ونشطبها في مصنعنا",
+     "sub_en": "Carved to any size and finished in our factory"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "public plaza with the gold horse sculpture and visitors taking photos, Lama beside it",
+     "action": "Lama gestures to visitors and speaks",
+     "line_ar": "وتصير نقطة التصوير في احتفالك",
+     "sub_en": "It becomes the photo spot of your celebration"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close shot of Lama in the plaza",
+     "action": "Lama smiles and speaks",
+     "line_ar": "احجز قبل ٣١ يناير",
+     "sub_en": "Book before 31 January"
+    }
+   ],
+   "slot": "2027-01-11",
+   "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-09 -> 2027-01-11, 18:00."
+  },
+  {
+   "n": 17,
+   "slug": "ramadan-deadline",
+   "pillar": "رمضان",
+   "title_ar": "آخر موعد لحجز ديكور رمضان: ٢٠ يناير",
+   "title_en": "Ramadan decor booking deadline: 20 January",
+   "status": "todo",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "factory at full production, lanterns and crescents lined up",
+     "action": "fast camera push through the busy factory, sparks and gold dust",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama in the busy factory",
+     "action": "Lama speaks to camera",
+     "line_ar": "جداول التصنيع لرمضان قاعدة تمتلي",
+     "sub_en": "Our Ramadan production schedule is filling up"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama beside rows of finished lanterns",
+     "action": "Lama speaks",
+     "line_ar": "آخر موعد للحجز: ٢٠ يناير",
+     "sub_en": "Booking deadline: 20 January"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama next to a crescent, a tent and a facade arch",
+     "action": "Lama gestures and speaks",
+     "line_ar": "فوانيس، أهلّة، خيام، وواجهات",
+     "sub_en": "Lanterns, crescents, tents and facades"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close shot of Lama",
+     "action": "Lama smiles and speaks",
+     "line_ar": "كلمنا اليوم على الواتساب",
+     "sub_en": "Message us on WhatsApp today"
+    }
+   ],
+   "slot": "2027-01-12",
+   "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-12 -> 2027-01-12, 18:00."
+  },
+  {
+   "n": 13,
+   "slug": "najdi-majlis",
+   "pillar": "يوم التأسيس",
+   "title_ar": "مجلس نجدي داخل مقرك",
+   "title_en": "A Najdi majlis inside your headquarters",
+   "status": "todo",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "closed carved wooden double doors in a modern hall",
+     "action": "the doors swing open revealing a Najdi majlis with sadu cushions, steam rising from a dallah",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama sitting in the Najdi majlis",
+     "action": "Lama speaks to camera",
+     "line_ar": "مجلس نجدي كامل… داخل مقر شركتك",
+     "sub_en": "A full Najdi majlis inside your HQ"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama holding a dallah beside finjan cups, sadu patterns around",
+     "action": "Lama pours coffee and speaks",
+     "line_ar": "جلسات سدو، دلال، وإضاءة دافية",
+     "sub_en": "Sadu seating, dallahs and warm light"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "guests being welcomed into the majlis, Lama in foreground",
+     "action": "Lama speaks",
+     "line_ar": "لاستقبال ضيوفك في يوم التأسيس",
+     "sub_en": "To welcome your guests on Founding Day"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close shot of Lama in the majlis",
+     "action": "Lama smiles and speaks",
+     "line_ar": "احجز باقتك قبل ٣١ يناير",
+     "sub_en": "Book your package before 31 January"
+    }
+   ],
+   "slot": "2027-01-14",
+   "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-11 -> 2027-01-14, 18:00."
+  },
+  {
+   "n": 7,
+   "slug": "furniture-warehouse",
+   "pillar": "تأجير أثاث",
+   "title_ar": "أكثر من ٤٠٠٠ قطعة أثاث جاهزة لفعاليتك",
+   "title_en": "4,000+ furniture pieces ready for your event",
+   "status": "scheduled",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "a huge warehouse with long rows of event furniture",
+     "action": "smooth gliding camera move down the aisle, lights switching on row by row",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama walking down the warehouse aisle",
+     "action": "Lama walks and speaks",
+     "line_ar": "هنا عندنا أكثر من ٤٠٠٠ قطعة أثاث جاهزة",
+     "sub_en": "We have over 4,000 furniture pieces ready"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama sitting on a majlis seating set in the warehouse",
+     "action": "Lama gestures around and speaks",
+     "line_ar": "مجالس، كنب، طاولات، وجلسات خارجية",
+     "sub_en": "Majlis sets, sofas, tables and outdoor seating"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "a finished conference hall setup with lounges, Lama standing in it",
+     "action": "Lama speaks to camera",
+     "line_ar": "لمعرضك أو مؤتمرك… نوصّل ونركّب",
+     "sub_en": "For your exhibition or conference, delivered and set up"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close shot of Lama in the event hall",
+     "action": "Lama smiles and speaks",
+     "line_ar": "كلمنا ونجهز لك المكان كامل",
+     "sub_en": "Call us and we set up the whole space"
+    }
+   ],
+   "slot": "2027-01-17",
+   "note": "Scheduled 16 Dec. Metricool 470904733 (IG/TT/YT 20 Dec 20:30), story 470904871 (20:35). No LinkedIn (Sunday). Shots: s1 s2 s3 (16 Dec dawn run), s4 (take 2) + s5 on shady.y.ksa 16 Dec 13:16. In-points: s1 0, s2 0.7083, s3 1.0416, s4 0.25, s5 0. | Calendar rebuilt 16 Dec (Shady): slot 2026-12-20 -> 2026-12-21, 18:00. | 17 Dec: slot 21 Dec -> 17 Jan 2027 18:00, making room for match-nights (24 Dec already has a furniture post at 10:00)."
+  }
+ ]
 }
