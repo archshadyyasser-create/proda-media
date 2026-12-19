@@ -25,6 +25,13 @@ This file wins over older times written in any scheduled task, runbook or skill.
 - Posts saved as drafts (winter/reindeer/snowman) stay drafts.
 - LinkedIn format for NEW posts (17 Dec 2026, from the page's own data): a document or a multi-image post first, video only when movement is the point. Clicks 22 Nov to 16 Dec: documents 73 and 19, multi-image 65, 14 videos median 2. Small sample (and page swipes may count as clicks), so check again after the six-page documents of 19, 21, 22 and 25 Dec. Posts already scheduled stay as they are.
 
+## AI disclosure on TikTok photo posts (19 Dec 2026, ideas run)
+- Metricool's TikTok AI flag (isAigc) works only on videos; on photo/carousel posts it is silently dropped. So a TikTok photo post made from AI images carries no platform label.
+- Rule: every TikTok photo post whose images are AI-made carries «(تصوّر توضيحي)» in the caption, before the hashtags (same text the Instagram and YouTube versions use). Instagram posts keep isAiGenerated true; TikTok and YouTube videos keep isAigc / isAiGeneratedContent true.
+- Why: Instagram announced on 2 Dec 2026 that unlabelled realistic AI posts lose recommendations and repeat cases can take the whole profile out of recommendations; clearly stylised cartoons are exempt (TechCrunch, 2 Dec 2026). Shady's standing rule is AI disclosure wherever AI is used.
+- Done 19 Dec: 10 scheduled TikTok photo posts (20, 22, 23, 25, 29 Dec; 3, 5, 10, 14, 27 Jan) had AI images (their Instagram twins are flagged) and no disclosure; the line was added, media unchanged.
+- Dal animation reels stay without the AI flag on Instagram (stylised animation, exempt); add a flag only if Shady asks.
+
 ## Search line (18 Dec 2026, from the TikTok traffic-source data; applies to every NEW Instagram, TikTok and YouTube caption)
 - Why: on TikTok, real-project posts of 21 Nov to 3 Dec got 10 to 29% of their views from search, highest where the caption named a place and city (21 Nov snowman in a Jeddah mall 28.7% of 2,244 views; 22 Nov snowman, Riyadh and Jeddah named, 24.3%; then 1 Dec compound decor 17%, 2 Dec mask 13.6%, 3 Dec Wonder Garden 10.6%). The 12 posts of 8 to 17 Dec, mostly concept and AI pieces with generic captions, got 0 to 3.5%, except the Founding Day coin post (a searched news topic) at 7.6%. Correlation only (content type changed too), so measure it.
 - Rule: the caption's first line (and the first on-screen line where it fits) carries the plain phrase a buyer types: service + place type + city. Examples: «مجسمات فايبر للمولات في الرياض», «ديكور رمضان للمطاعم بالرياض», «تصميم وتنفيذ بوث معرض في الرياض», «تأجير أثاث فعاليات الرياض». Add 1 or 2 hashtags with the same words.
