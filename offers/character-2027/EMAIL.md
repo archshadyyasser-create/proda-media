@@ -1,6 +1,6 @@
 # Character offer 2027: email to mall operators (draft, not sent)
 
-Status 19 Dec 2026: prepared. Not sent. Shady decides the date and the list.
+Status 19 Dec 2026: approved by Shady. Goes Sun 3 Jan 2027 from 09:00 Riyadh to the 22 mall operators of the 20 Dec seasonal email (scheduled reminder; skip anyone who replied or bounced; Makkah centres: Ramadan and Eid only).
 Recipients: the mall-operator list (kept out of this public repo). They receive the seasonal decor email on 20 Dec, so this one goes as a separate follow-up, not the same week.
 Attachments: `email/att/PRODA-Character-Offer-2027-AR.pdf`, `email/att/PRODA-Character-Offer-2027-EN.pdf` (about 0.5 MB together).
 Sign-off: Shady's signature images (inline), as in the seasonal emails.

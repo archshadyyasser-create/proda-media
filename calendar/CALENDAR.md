@@ -50,7 +50,7 @@ This file wins over older times written in any scheduled task, runbook or skill.
 - **2026-12-24 Thu**: 10:00 in REEL "كثيب رمل تجلس عليه، وفنجال صار طاولة. ٥ قطع أ"; 11:00 li "ثلاث تجارب ليوم التأسيس، لثلاثة أنواع من المن"; 12:00 ti "كثيب رمل تجلس عليه، وفنجال صار طاولة. ٥ قطع أ"; 14:00 yo yt:short "٥ قطع أثاث وديكور للبيت السعودي: كرسي كثيب رم"; 18:00 LAMA (to produce): وش نحتاج منك عشان نبدأ؟
 - **2026-12-25 Fri**: 10:00 in POST "مطعمك في رمضان.. وش يوقّف الزبون عندك؟ ٤ أفكا"; 11:00 li "العطر يُشم ولا يُرى، فكيف يلفت متجره الأنظار؟"; 12:00 ti "مطعمك في رمضان.. وش يوقّف الزبون عندك؟ ٤ أفكا"; 18:00 LAMA (to produce): من الرسمة… للواقع
 - **2026-12-26 Sat**: 11:00 li "هل يمكن استبدال حرف في الشعار بشيء آخر؟ في ال"; 18:00 in+ti+yo REEL yt:short "عندك أرض فاضية في المعرض؟ دال يتكفّل. نطة: ال"; 10:00 in POST + 10:30 STORY + 12:00 ti EUROPE NIGHTS "تراس كافيهك اليوم"
-- **2026-12-27 Sun**: 10:00 in REEL "بخور ما يطير، وقطرة عود وحدة تكفي. ٥ أفكار مج"; 11:00 li "من مساحة فارغة إلى جناح يستقبل زواره. في الحل"; 12:00 ti "بخور ما يطير، وصقر على قارورتك. ٥ أفكار مجسما"; 14:00 yo yt:short "٥ أفكار مجسمات لمحلات العطور والعود: بخور ما "; 18:00 LAMA (to produce): ركن تصوير = إعلان مجاني
+- **2026-12-27 Sun**: 10:00 in REEL "بخور ما يطير، وقطرة عود وحدة تكفي. ٥ أفكار مج"; 11:00 li CHARACTER OFFER document (6 pages, Metricool 475757032; Dal ep3 LinkedIn moved to 8 Jan); 12:00 ti "بخور ما يطير، وصقر على قارورتك. ٥ أفكار مجسما"; 14:00 yo yt:short "٥ أفكار مجسمات لمحلات العطور والعود: بخور ما "; 18:00 LAMA (to produce): ركن تصوير = إعلان مجاني
 - **2026-12-28 Mon**: 10:00 in REEL "من الرسم.. للنحت.. للتذهيب.. للتركيب. فانوس ب"; 11:00 li "ما أول ما يراه ضيوفكم عند دخول مقركم؟ قطعة وا"; 12:00 ti "من الرسم.. للنحت.. للتذهيب.. للتركيب. فانوس ب"; 14:00 yo yt:short "فانوس بطول ٦ أمتار يطلع من مصنعنا بالرياض لمك"; 18:00 LAMA (to produce): كم ياخذ تنفيذ الجناح؟
 - **2026-12-29 Tue**: 10:00 in POST "باقي ٥٥ يوم على يوم التأسيس، ٢٢ فبراير المواف"; 11:00 li "بقي ٥٥ يوماً على يوم التأسيس، الذي يوافق هذا "; 12:00 ti "باقي ٥٥ يوم على يوم التأسيس، ٢٢ فبراير المواف"; 18:00 in+ti+yo REEL yt:short "رقصة دال! خطوة خطوة، تصفيقتين، تلويحة، ولفة. "
 - **2026-12-30 Wed**: 10:00 in REEL "خيمة رمضان داخل مقر شركتك أو جهتك. للإفطار وا"; 11:00 li "خيمة رمضان داخل مقر شركتك أو جهتك. للإفطار وا"; 12:00 ti "خيمة رمضان داخل مقر شركتك أو جهتك. للإفطار وا"; 14:00 yo yt:short "خيمة رمضان للإفطار والسحور والغبقة، نجهزها كا"; 18:00 LAMA (to produce): فوم ولا فايبر؟
@@ -62,7 +62,7 @@ This file wins over older times written in any scheduled task, runbook or skill.
 - **2027-01-05 Tue**: 10:00 in POST "باقي ١٥ يوم على آخر موعد لحجز ديكور رمضان. بع"; 11:00 li "بقي ١٥ يوماً على آخر موعد لحجز ديكورات رمضان."; 12:00 ti "باقي ١٥ يوم على آخر موعد لحجز ديكور رمضان. بع"; 18:00 in+ti+yo REEL yt:short "الناس تمشي قدام محلك وما توقف؟ دال صار عطر، و"
 - **2027-01-06 Wed**: 11:00 li "كل مجسم يبدأ كتلة بيضاء لا توحي بشيء. في الحل"; 13:00 in STORY; 18:00 LAMA (to produce): غبقة شركتك علينا; 10:00 in POST + 10:30 STORY + 12:00 ti EUROPE NIGHTS "سهرة رمضان.. ومعها مباراة"
 - **2027-01-07 Thu**: 10:00 in REEL "رمضان قرّب.. ومكانك لازم يكون جاهز. سواء عندك"; 11:00 li "لماذا يتوقف المارّة أمام متجر دون آخر؟ في الح"; 12:00 ti "رمضان قرّب.. ومكانك لازم يكون جاهز. سواء عندك"; 14:00 yo yt:short "فوانيس عملاقة، أهلّة مضيئة، خيام رمضانية وواج"; 18:00 LAMA (to produce): منصة احتفال تليق بجهتك
-- **2027-01-08 Fri**: 13:00 in STORY; 18:00 LAMA (to produce): الهلال… أول شي يشوفه زوارك
+- **2027-01-08 Fri**: 11:00 li "من مساحة فارغة إلى جناح يستقبل زواره" (Dal ep3, moved from 27 Dec, Metricool 475757014; question now says «هذا العام»); 13:00 in STORY; 18:00 LAMA (to produce): الهلال… أول شي يشوفه زوارك
 - **2027-01-09 Sat**: 18:00 in+ti+yo REEL yt:short "الضيف وصل.. وما فيه كرسي! دال تصرّف وصار هو ا"; 11:00 li EUROPE NIGHTS document for cafes, companies and compounds
 - **2027-01-10 Sun**: 10:00 in POST "ديكور رمضان.. لكل مكان. مول، مطعم، كافيه، محل"; 11:00 li "لكل منشأة زوارها، ولكل زوار تجربة تناسبهم. في"; 12:00 ti "ديكور رمضان.. لكل مكان. مول، مطعم، كافيه، محل"; 18:00 LAMA (to produce): سوق شعبي داخل مقر شركتك
 - **2027-01-11 Mon**: 11:00 li "الحل المؤقت يخدم دقائق، والأثاث المناسب يخدم "; 13:00 in STORY; 18:00 LAMA (to produce): الخيل العربية… مجسم بطول ٣ أمتار
@@ -162,3 +162,8 @@ Shady created the account on 16 Dec and approved posting by hand from Claude's b
 - One a day every two days at 19:00, in order: 26, 28, 30 Dec; 1, 3, 5, 7, 9, 11, 13 Jan.
 - 23 Jan 19:00-19:09: all ten again (one month on).
 - After that: repeat the full set about once a month at 19:00 on a day with no 18:30/19:00 story, if Shady has not said otherwise.
+
+## Character offer (19 Dec 2026, Shady's yes)
+- Files: `offers/character-2027/` (one-page offer AR/EN, 6-page LinkedIn document, caption, email text); PDFs in `email/att/PRODA-Character-Offer-2027-*.pdf`.
+- LinkedIn document 27 Dec 11:00 (475757032), media read back byte-identical. Dal ep3 LinkedIn text moved to 8 Jan 11:00 (475757014).
+- Email to the 22 mall operators of the 20 Dec seasonal email: Sun 3 Jan 2027, 09:00 Riyadh, by a scheduled reminder in the 19 Dec ideas session (skips anyone who replied or bounced; Makkah centres get Ramadan and Eid only).
