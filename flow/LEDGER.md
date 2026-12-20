@@ -7,3 +7,4 @@
 - 2026-12-21 04:17 | Lama run A: ramadan-tent-corporate (slot 25 Dec) | /u/0, /u/3 | ~70 | planned
 - 2026-12-21 12:05 | Hook reels (its own task) | /u/4, /u/5 | 100 | planned
 - 2026-12-21 13:17 | Lama run B: ramadan-photo-spot (slot 27 Dec) | /u/2 if free, leftovers | ~70 | planned
+- by 2027-01-05 | Lama sketch-to-3d RESHOOT s2-s5 in look B (queue status scheduled_reshoot; post 477033100 keeps the look-A version until then) | leftovers at a 20:05 run | ~60 | planned

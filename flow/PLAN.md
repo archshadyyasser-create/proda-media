@@ -21,7 +21,7 @@ Confirm the account name in the avatar menu before generating: the /u/N order ch
 ## Priority (who gets the credits)
 1. A post already in Metricool or with a fixed slot in the next 3 days that still needs a clip (a Lama reel slot, a hook reel, a Dal episode).
 2. Work Shady is waiting for (e.g. PRODA Family Night final film).
-3. The next Lama idea (`lama/auto/queue.json`, earliest slot first).
+3. The next Lama idea (`lama/auto/queue.json`, earliest slot first), and any idea with status `scheduled_reshoot` before its slot.
 4. Tests and experiments (AI radar): images only, video only from leftovers after 1-3 are covered.
 Never leave credits on an account whose refresh comes before the next run. Never take credits another task has claimed.
 
