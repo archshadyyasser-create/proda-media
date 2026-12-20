@@ -34,6 +34,7 @@ Reply to him in Egyptian Arabic. No emojis in posts.
 - Look at every frame (Read the image) before using it; redo any with a wrong face/outfit, extra fingers, text, or a Christmas look.
 
 ## 2. Video in Flow
+- FIRST read `flow/PLAN.md` (shared by every task that uses Flow: priorities, daily rhythm, refresh times) and claim the accounts you will use in `flow/LEDGER.md` (push) before generating. Work in your own tab. In the avatar menu never click below the credits card ("Sign out of all accounts" logged every account out on 20 Dec).
 - Domain is now https://flow.google.com (old labs.google redirects). Accounts in the built-in browser (checked 20 Dec 2026;
   Shady added two new ones that day). Credits and refresh time show in the avatar menu inside a project (Riyadh time):
   | /u/ | account | refresh |
