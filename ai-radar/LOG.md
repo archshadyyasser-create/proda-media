@@ -36,3 +36,4 @@ Rules: never buy, subscribe or start a paid trial; never sign up to a new servic
 - Verdict: free stack covers all three jobs (Flow native for Lama on camera, Gemini TTS for standalone voice with a whisper check, Lyria 4 for music). Sent Shady the 6 A/B files; cancel ElevenLabs Creator before 5 Jan unless his ear rejects the Gemini voice.
 - 20 Dec, Shady's ear: Gemini Lama narration "much more real" than ElevenLabs; Gemini Dal take 1 (cartoon style) "too childish"; both oud tracks good.
   Dal retake with an adult playful style (Nika, median 225 Hz vs 294 Hz before): take 3 words exact on large-v3 and turbo (4x «وهذا»); brand word heard as «بريدا». Sent as 2C. How-to: ai-radar/gemini-tts.md.
+- 20 Dec: Shady: 2C says «بريدا», wrong. Fix found: text «بروودا» + pronunciation line in the style. Short test and full Dal line both heard «برودة» (vowel right) on large-v3 and turbo, words exact, median 235 Hz. Sent as 2D. gemini-tts.md updated.
