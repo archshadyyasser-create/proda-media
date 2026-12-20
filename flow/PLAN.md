@@ -25,14 +25,15 @@ Confirm the account name in the avatar menu before generating: the /u/N order ch
 4. Tests and experiments (AI radar): images only, video only from leftovers after 1-3 are covered.
 Never leave credits on an account whose refresh comes before the next run. Never take credits another task has claimed.
 
-## Daily rhythm
-| time (Riyadh) | who | accounts |
+## Daily rhythm (who owns which account when)
+| time (Riyadh) | task | accounts it owns |
 |---|---|---|
-| 03:52 | one-off jobs Shady is waiting for (Family Night on 21 Dec: 30 credits on /u/1) | /u/1 |
-| 04:17 | Lama run A: reel with the nearest slot, then the next idea | /u/1 (what is left), /u/0, /u/3 |
-| 12:00-13:00 | hook reels / Dal / other calendar clips (chat sessions) | /u/4, /u/5 (claim first) |
-| 13:17 | Lama run B: finish and prep | /u/2, plus whatever is left on /u/4, /u/5 |
+| 04:00 | one-off jobs Shady is waiting for. 21 Dec: PRODA Family Night last 3 shots (scheduled task, up to 45 credits) | /u/1 |
+| 04:17 | Lama run A: the reel with the nearest slot, then the next idea | /u/0, /u/3, and /u/1 only after the 04:00 job's ledger line says done |
+| 12:05 | hook reels (scheduled task «Next PRODA hook reels in Flow») | /u/4, /u/5 |
+| 13:17 | Lama run B: finish and prep | /u/2 (on 21 Dec only if Family Night did not claim it), then leftovers on /u/4, /u/5 after the hook job is done |
 | 20:05 | leftovers only (after the 17:00-20:00 block) | any account with >= 12 credits that refreshes before the next run |
+Scheduled tasks that cannot read this file keep to their own accounts above; the Lama runs adapt around them.
 
 ## Rules for every session in the browser
 - Claim before generating: add a line to `flow/LEDGER.md` (date time, task, account, credits planned), commit and push. If another task's claim on that account is less than 60 minutes old and not marked done, use another account. Mark your line `done` when finished.
