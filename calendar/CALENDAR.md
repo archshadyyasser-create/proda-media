@@ -167,3 +167,15 @@ Shady created the account on 16 Dec and approved posting by hand from Claude's b
 - Files: `offers/character-2027/` (one-page offer AR/EN, 6-page LinkedIn document, caption, email text); PDFs in `email/att/PRODA-Character-Offer-2027-*.pdf`.
 - LinkedIn document 27 Dec 11:00 (475757032), media read back byte-identical. Dal ep3 LinkedIn text moved to 8 Jan 11:00 (475757014).
 - Email to the 22 mall operators of the 20 Dec seasonal email: Sun 3 Jan 2027, 09:00 Riyadh, by a scheduled reminder in the 19 Dec ideas session (skips anyone who replied or bounced; Makkah centres get Ramadan and Eid only).
+
+## Eid kit (approved by Shady 20 Dec 2026)
+- Eid al-Fitr expected Tue 9 Mar 2027. Eid kit = add-on to Ramadan decor, fitted in one night in the last week of Ramadan, removed after Eid; full Eid decor for places without Ramadan decor. Booking deadline Sat 20 Feb 2027.
+- Ramadan catalogues (`email/att/PRODA-Malls-Ramadan-2027-AR/EN.pdf`, full and light) now have 15 pages: page 13 is the Eid kit.
+- Posts prepared in `eid2027/` (CAPTIONS.md): 10 Feb carousel + LinkedIn document, 13 Feb hospitality/Eidiya corner, 15 Feb staff Eid majlis + LinkedIn, 18 Feb two days left + LinkedIn. IG 10:00 + story 10:30, TikTok 12:00, LinkedIn 11:00. NOT scheduled until Shady says yes.
+
+## One stand, two shows (approved by Shady 20 Dec 2026)
+- Jeddah Construct (22-24 Mar) and Big 5 Construct Saudi (24-27 May): build once, store in the factory, refresh graphics, reinstall. No price is published; Shady sets the reinstall price.
+- Line added 20 Dec to: 12 Jan IG 476712494, TikTok 476712498, LinkedIn 476712506; 15 Mar IG 476712508, TikTok 476712514, LinkedIn 476712520 (media unchanged).
+- 12 Jan posts now also name Big 5 Construct Saudi 24-27 May: recheck big5constructsaudi.com before 9 Jan as well as jeddahconstruct.com.
+- LinkedIn document in `exhibitions/two-shows/` (proposed Sat 16 Jan 11:00), NOT scheduled until Shady says yes. Website: section added to both show pages in `web/proda-site-v9-patch.zip` and `web/build_show_pages.py`.
+
