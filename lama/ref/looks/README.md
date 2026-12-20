@@ -22,3 +22,6 @@ as an extra ingredient next to lama_face.png, and keep the look's hair/outfit se
 
 Rotation: pick the look that fits the reel's subject (the "Best for" column). If none fits, rotate A, B, D, E week by week.
 G only for Ramadan ads; F for Founding Day. Look sheets are also in the browser's IndexedDB `lama_frames` as LOOK_A ... LOOK_G.
+
+
+Assigned per idea since 20 Dec 2026: see the `look` field in lama/auto/queue.json (never the same look on two reels in a row, except G/F when the season forces it).

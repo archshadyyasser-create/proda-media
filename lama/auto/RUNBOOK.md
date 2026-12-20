@@ -28,6 +28,7 @@ Reply to him in Egyptian Arabic. No emojis in posts.
 - Make one 9:16 start frame per shot in Flow (Nano Banana image, uses the refs as ingredients) on account u/1 or u/2.
   Check the credit counter before and after the first image; if images cost credits, make the frames in Gemini or ChatGPT instead.
 - Photoreal, real light, slightly imperfect; no text, no logos, no signs. The hook shot (shot 1) has no Lama.
+- LOOK PER REEL (Shady, 20 Dec, angry that every reel still showed the base outfit): every idea in queue.json has a `look` field; use it in every shot. Never the same look on two Lama reels in a row, except G (Ramadan) or F (Founding Day) when the subject forces it. Look A is the exception, not the default. New ideas get a look when they are written. Write the look in LOG.md.
 - LOOKS (16 Dec): Lama rotates outfits and hair from `lama/ref/looks/` (see its README). Face and body never change. Always a long abaya,
   never a jacket or coat. One look per reel, the same look in every shot. Ramadan ads: look G only (loose tarha, not pinned or tied).
   Approved by Shady 16 Dec. Pick by subject (README "Best for"), else rotate A B D E weekly. Add LOOK_<x> from IndexedDB as an ingredient.

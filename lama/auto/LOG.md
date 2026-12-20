@@ -101,3 +101,4 @@
 - Reel 19.9 s, -13.2 LUFS; long Arabic cues of s3 and s4 split in two so no line touches the edges; final whisper (large-v3 + turbo) all 22 words in order.
 - Same-topic: 26 Dec 18:00 is Dal ep3 (a booth from an empty floor) -> moved to 6 Jan 18:00; ramadan-tent-corporate takes 25 Dec. Metricool 477033100 + story 477033121, read back, media byte-identical.
 - Credits now: u/3 20, every other account 2 (hook reels batch and Dal used u/2, u/4, u/5 today). New shared plan: flow/PLAN.md + flow/LEDGER.md.
+- 20 Dec 17:15 Shady: Lama keeps wearing the same outfit. True: brief-checklist and sketch-to-3d both used look A, and no approved look (B-G) has reached a reel yet. Fixed: a `look` per idea in queue.json (G Ramadan, F Founding Day, C factory, B interiors/design, D openings/sculptures, E conferences/exhibitions, A only for install-night), runbook rule "never the same look twice in a row". sketch-to-3d will be reshot in look B before 6 Jan.

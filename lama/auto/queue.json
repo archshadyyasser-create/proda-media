@@ -267,7 +267,8 @@
         }
       ],
       "slot": "2026-12-25",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-10 -> 2027-01-06, 18:00. | 20 Dec: slot 6 Jan -> 25 Dec (swapped with sketch-to-3d for the same-topic rule; 24-26 Dec have no tent/ghabga post; the 30 Dec tent post is 5 days later)."
+      "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-10 -> 2027-01-06, 18:00. | 20 Dec: slot 6 Jan -> 25 Dec (swapped with sketch-to-3d for the same-topic rule; 24-26 Dec have no tent/ghabga post; the 30 Dec tent post is 5 days later).",
+      "look": "G"
     },
     {
       "n": 14,
@@ -319,7 +320,8 @@
         }
       ],
       "slot": "2026-12-27",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-25 -> 2026-12-27, 18:00."
+      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-25 -> 2026-12-27, 18:00.",
+      "look": "G"
     },
     {
       "n": 4,
@@ -371,7 +373,8 @@
         }
       ],
       "slot": "2026-12-28",
-      "note": "Moved 18->24 Dec on 15 Dec: booth-3-mistakes took 18 Dec; 24 Dec has no booth post on D-1/D/D+1. | Calendar rebuilt 16 Dec (Shady): slot 2026-12-24 -> 2026-12-28, 18:00."
+      "note": "Moved 18->24 Dec on 15 Dec: booth-3-mistakes took 18 Dec; 24 Dec has no booth post on D-1/D/D+1. | Calendar rebuilt 16 Dec (Shady): slot 2026-12-24 -> 2026-12-28, 18:00.",
+      "look": "E"
     },
     {
       "n": 15,
@@ -423,7 +426,8 @@
         }
       ],
       "slot": "2026-12-30",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-26 -> 2026-12-30, 18:00."
+      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-26 -> 2026-12-30, 18:00.",
+      "look": "C"
     },
     {
       "n": 16,
@@ -475,7 +479,8 @@
         }
       ],
       "slot": "2026-12-31",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-27 -> 2026-12-31, 18:00."
+      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-27 -> 2026-12-31, 18:00.",
+      "look": "A"
     },
     {
       "n": 18,
@@ -527,7 +532,8 @@
         }
       ],
       "slot": "2027-01-01",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-28 -> 2027-01-01, 18:00."
+      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-28 -> 2027-01-01, 18:00.",
+      "look": "B"
     },
     {
       "n": 20,
@@ -579,7 +585,8 @@
         }
       ],
       "slot": "2027-01-03",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-29 -> 2027-01-03, 18:00."
+      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-29 -> 2027-01-03, 18:00.",
+      "look": "D"
     },
     {
       "n": 8,
@@ -631,7 +638,8 @@
         }
       ],
       "slot": "2027-01-04",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-04 -> 2027-01-04, 18:00."
+      "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-04 -> 2027-01-04, 18:00.",
+      "look": "G"
     },
     {
       "n": 12,
@@ -639,7 +647,7 @@
       "pillar": "تصميم",
       "title_ar": "من الرسمة… للواقع",
       "title_en": "From sketch to reality",
-      "status": "scheduled",
+      "status": "scheduled_reshoot",
       "shots": [
         {
           "sec": 4,
@@ -683,7 +691,8 @@
         }
       ],
       "slot": "2027-01-06",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-23 -> 2026-12-25, 18:00. | 19 Dec leftover credits (sh.yasser u/3): s2 and s5 done and passed QA (words 1.0, phone_sync PASS -60 ms both), files lama/auto/out/sketch-to-3d/shots/s2.mp4 (in 16/24, voice 0.74-2.18) and s5.mp4 (in 16/24, voice 0.70-2.62). Look A. Frames in IndexedDB K_f2b (drafting table, chest-up) and K_f5 (inside a finished booth). Still to make: s1 hook, s3, s4. Same-topic: this is a booth reel; 24 Dec brief-checklist caption was kept on event decor (no booth words). | 20 Dec 16:05 Riyadh run (dawn run fired 12 h late): frames K_hook, K_f3 (office + screen with the booth render), K_f4 (in the booth, mid-thigh up) saved in IndexedDB lama_frames. s3 take 1 (u/3 project a9922e66) downloaded = lama/auto/out/sketch-to-3d/shots/s3.mp4: words 0.99 (medium), check_speech FAIL only on corr lag +167 ms, phone_sync NOT RUN YET; looked at frames: faces camera, lips closed after the line. Generated but NOT downloaded: hook s1 (u/2 project 233c679c-dd2f-4194-af84-10e414fa8bc2, 4 s) and s4 take 1 (u/3 project a9922e66-8a3e-44c6-a5b2-7fcc50844b3e, 5 s). Download them without spending credits. BLOCKED ~16:30: the built-in browser got signed out of ALL Google accounts (Flow 401, accounts.google.com lists no account). Credits left: u/2 2, u/3 20, u/0 2, u/1 2. | 20 Dec 17:05 (Shady re-signed the accounts): hook s1 (u/2) and s4 take 1 (u/3) downloaded (SHA OK). Words: s3, s4 heard in full by large-v3-turbo; s1 no speech. phone_sync PASS s3 (-80 ms), s4 (-60 ms). In-points s2 16/24, s3 0, s4 12/24 (pre-speech mouth 0-0.5 s trimmed), s5 16/24. Pitch medians 230/232/241/231 Hz. Final reel 19.9 s, -13.2 LUFS, all 22 words in order on large-v3 and turbo. SAME-TOPIC: 26 Dec Dal ep3 is a booth episode, so the reel moved from 25 Dec to 6 Jan 18:00 (5-7 Jan have no booth post; 6 Jan already has LinkedIn -> none). Metricool 477033100 (IG/TT/YT 6 Jan 18:00), story 477033121 (18:30); media byte-identical to the repo files."
+      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-23 -> 2026-12-25, 18:00. | 19 Dec leftover credits (sh.yasser u/3): s2 and s5 done and passed QA (words 1.0, phone_sync PASS -60 ms both), files lama/auto/out/sketch-to-3d/shots/s2.mp4 (in 16/24, voice 0.74-2.18) and s5.mp4 (in 16/24, voice 0.70-2.62). Look A. Frames in IndexedDB K_f2b (drafting table, chest-up) and K_f5 (inside a finished booth). Still to make: s1 hook, s3, s4. Same-topic: this is a booth reel; 24 Dec brief-checklist caption was kept on event decor (no booth words). | 20 Dec 16:05 Riyadh run (dawn run fired 12 h late): frames K_hook, K_f3 (office + screen with the booth render), K_f4 (in the booth, mid-thigh up) saved in IndexedDB lama_frames. s3 take 1 (u/3 project a9922e66) downloaded = lama/auto/out/sketch-to-3d/shots/s3.mp4: words 0.99 (medium), check_speech FAIL only on corr lag +167 ms, phone_sync NOT RUN YET; looked at frames: faces camera, lips closed after the line. Generated but NOT downloaded: hook s1 (u/2 project 233c679c-dd2f-4194-af84-10e414fa8bc2, 4 s) and s4 take 1 (u/3 project a9922e66-8a3e-44c6-a5b2-7fcc50844b3e, 5 s). Download them without spending credits. BLOCKED ~16:30: the built-in browser got signed out of ALL Google accounts (Flow 401, accounts.google.com lists no account). Credits left: u/2 2, u/3 20, u/0 2, u/1 2. | 20 Dec 17:05 (Shady re-signed the accounts): hook s1 (u/2) and s4 take 1 (u/3) downloaded (SHA OK). Words: s3, s4 heard in full by large-v3-turbo; s1 no speech. phone_sync PASS s3 (-80 ms), s4 (-60 ms). In-points s2 16/24, s3 0, s4 12/24 (pre-speech mouth 0-0.5 s trimmed), s5 16/24. Pitch medians 230/232/241/231 Hz. Final reel 19.9 s, -13.2 LUFS, all 22 words in order on large-v3 and turbo. SAME-TOPIC: 26 Dec Dal ep3 is a booth episode, so the reel moved from 25 Dec to 6 Jan 18:00 (5-7 Jan have no booth post; 6 Jan already has LinkedIn -> none). Metricool 477033100 (IG/TT/YT 6 Jan 18:00), story 477033121 (18:30); media byte-identical to the repo files. | 20 Dec 17:15 Shady: Lama always wears the same outfit (look A) - the approved looks never reached a reel. RESHOOT s2-s5 in look B (camel) before 5 Jan from leftover credits (hook s1 has no Lama and stays). The 6 Jan post 477033100/477033121 stays with the look-A version as a fallback; when the look-B reel passes QA, replace its media and cover with updateScheduledPost and read it back.",
+      "look": "B"
     },
     {
       "n": 19,
@@ -735,7 +744,8 @@
         }
       ],
       "slot": "2027-01-07",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-31 -> 2027-01-07, 18:00."
+      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-31 -> 2027-01-07, 18:00.",
+      "look": "F"
     },
     {
       "n": 5,
@@ -787,7 +797,8 @@
         }
       ],
       "slot": "2027-01-08",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-08 -> 2027-01-08, 18:00."
+      "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-08 -> 2027-01-08, 18:00.",
+      "look": "G"
     },
     {
       "n": 3,
@@ -839,7 +850,8 @@
         }
       ],
       "slot": "2027-01-10",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-07 -> 2027-01-10, 18:00."
+      "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-07 -> 2027-01-10, 18:00.",
+      "look": "F"
     },
     {
       "n": 9,
@@ -891,7 +903,8 @@
         }
       ],
       "slot": "2027-01-11",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-09 -> 2027-01-11, 18:00."
+      "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-09 -> 2027-01-11, 18:00.",
+      "look": "F"
     },
     {
       "n": 17,
@@ -943,7 +956,8 @@
         }
       ],
       "slot": "2027-01-12",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-12 -> 2027-01-12, 18:00."
+      "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-12 -> 2027-01-12, 18:00.",
+      "look": "G"
     },
     {
       "n": 13,
@@ -995,7 +1009,8 @@
         }
       ],
       "slot": "2027-01-14",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-11 -> 2027-01-14, 18:00."
+      "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-11 -> 2027-01-14, 18:00.",
+      "look": "B"
     },
     {
       "n": 7,
@@ -1099,7 +1114,8 @@
         }
       ],
       "slot": "2027-01-18",
-      "note": "Approved by Shady 17 Dec 2026 as part of the Europe nights campaign. Slot: Mon 18 Jan 2027, 18:00. SHOW SHADY THE REEL BEFORE IT IS SCHEDULED. European nights start Tue 19 Jan (Riyadh time); check the dates again 3 days before (ideas/2026-12-17_europe-nights.md). Never show or say a competition name, club, logo, trophy, shirts, crests or flags: the screen shows only a plain green pitch with white lines. Caption: add \"ترخيص عرض المباريات للجمهور على صاحب المكان\". Look E (navy)."
+      "note": "Approved by Shady 17 Dec 2026 as part of the Europe nights campaign. Slot: Mon 18 Jan 2027, 18:00. SHOW SHADY THE REEL BEFORE IT IS SCHEDULED. European nights start Tue 19 Jan (Riyadh time); check the dates again 3 days before (ideas/2026-12-17_europe-nights.md). Never show or say a competition name, club, logo, trophy, shirts, crests or flags: the screen shows only a plain green pitch with white lines. Caption: add \"ترخيص عرض المباريات للجمهور على صاحب المكان\". Look E (navy).",
+      "look": "E"
     }
   ]
 }
