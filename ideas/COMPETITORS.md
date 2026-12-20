@@ -30,3 +30,4 @@ Each run: check at least 3 companies from the list below (rotate, oldest "last c
 
 ## Log
 - 2026-12-20: first pass, 9 companies read (above). Not read: newplann.com (fetch failed), mentorksa.com, Shamiekh.
+- 2026-12-20: The Concept (Bahrain): "ذا كونسبت ذ.م.م", office in Al Hidd; site says no branch in Saudi Arabia, Saudi projects built in Al Hidd and trucked over the causeway with field teams per show; get-quote promises a 3D design in 48 hours and a reply within 24 working hours. Shady's idea: offer PRODA as their production partner in KSA (email drafted).
