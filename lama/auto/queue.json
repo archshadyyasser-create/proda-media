@@ -223,7 +223,7 @@
       "pillar": "رمضان",
       "title_ar": "غبقة شركتك علينا",
       "title_en": "Your company ghabga, set up by us",
-      "status": "todo",
+      "status": "prepped",
       "shots": [
         {
           "sec": 4,
@@ -267,7 +267,7 @@
         }
       ],
       "slot": "2026-12-25",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-10 -> 2027-01-06, 18:00. | 20 Dec: slot 6 Jan -> 25 Dec (swapped with sketch-to-3d for the same-topic rule; 24-26 Dec have no tent/ghabga post; the 30 Dec tent post is 5 days later).",
+      "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-10 -> 2027-01-06, 18:00. | 20 Dec: slot 6 Jan -> 25 Dec (swapped with sketch-to-3d for the same-topic rule; 24-26 Dec have no tent/ghabga post; the 30 Dec tent post is 5 days later). | 20 Dec 20:15: look G frames made (free, u/3 project cffdeb33-cbc2-4859-85a4-1b7da19a48ca), saved in IndexedDB lama_frames: T25_hook (white marquee in a night office courtyard, dark inside), T25_f2 (majlis + lanterns, waist up), T25_f3 (hospitality table with dallahs and dates), T25_f4 (employees on the majlis behind her), T25_f5 (chest-up at the tent entrance, courtyard behind). Four different backgrounds so no jump cut (RUNBOOK 3b). Preview: lama/auto/out/ramadan-tent-corporate/shots/frames_preview.jpg. NO clip yet: u/3 had 5 credits, not 20 (another task spent 15 after 17:05). All 5 clips still to make.",
       "look": "G"
     },
     {

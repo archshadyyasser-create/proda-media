@@ -2,7 +2,7 @@
 # format: - YYYY-MM-DD HH:MM | task | /u/N account | credits planned | status
 - 2026-12-20 16:10 | Lama sketch-to-3d (hook) | /u/2 shady.y.ksa | 12 | done
 - 2026-12-20 16:15 | Lama sketch-to-3d (s3, s4) | /u/3 sh.yasser | 30 | done (20 left)
-- 2026-12-20 20:10 | Lama prep: ramadan-tent-corporate frames + one clip | /u/3 sh.yasser | 15 | planned
+- 2026-12-20 20:10 | Lama prep: ramadan-tent-corporate frames + one clip | /u/3 sh.yasser | 15 | done: frames only (free); u/3 had 5 credits left, 15 were spent by an unclaimed job after 17:05
 - 2026-12-21 04:00 | Family Night last 3 shots (its own task) | /u/1 arch (+/u/2 after 13:03 if needed) | <=45 | planned
 - 2026-12-21 04:17 | Lama run A: ramadan-tent-corporate (slot 25 Dec) | /u/0, /u/3 | ~70 | planned
 - 2026-12-21 12:05 | Hook reels (its own task) | /u/4, /u/5 | 100 | planned
