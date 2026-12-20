@@ -1,0 +1,23 @@
+# AI radar log (weekly, for PRODA)
+
+One line per item: date | item | tested? | verdict. Later runs: do not re-report an item already here unless it changed.
+Rules: never buy, subscribe or start a paid trial; never sign up to a new service without Shady's OK; Flow video credits not before 12:00 Riyadh.
+
+## 2026-12-20 (first run, covers 13-20 Dec; Flow items from 5-8 Dec added because this is the first run)
+- ElevenLabs decision | tested on 5 real reels (LOG 15-19 Dec) | flow-native voice passed 5/5 -> Lama no longer needs ElevenLabs. Creator period ends 5 Jan 2027 21:01 UTC, 19,879 credits left on 20 Dec. Told Shady it can be cancelled; offered to cancel (needs his yes). RUNBOOK section 4 now makes flow-native the default.
+- Lyria 4 in Flow Music (Google, 15 Dec) | not tested: flowmusic.app needs a first "Continue with Google" sign-up, asked Shady | free plan with daily credits and unlimited downloads (flowmusic.app home page, read 20 Dec); edit one section/stem/lyric without regenerating; songs 45 s-5 min, 48 kHz; SynthID watermark; Arabic lyrics not confirmed. Verdict: best free source for reel music and the oud sonic signature; replaces ElevenLabs music. How-to: ai-radar/flow-music-lyria4.md.
+- Flow Tools: SVG Editor, Blueprint Editor (room photo -> floor plan), Image Extract layers (Google, 8 Dec) | checked in the built-in browser on u/1: banner "Layers and SVGs in Flow Tools - Upgrade" | paid (AI Pro/Ultra) only; not proposed. Free route for CNC vectors stays: local potrace/vtracer.
+- Flow agent, 60 s multi-shot film from one chat (Google, 15 Dec) | not available | AI Ultra early access only; wider rollout early 2027. Re-check then.
+- Veo 3.1 Fast/Quality and Omni 1.1 retired from Flow (5 Dec) | n/a | pipeline already on Omni 1.2 Flash (3 cr/s, clips 3-15 s). No change.
+- Gemini Helium (Google, 18 Dec) in Gemini app and Workspace (Docs, Sheets, Slides) | not tested | rolls out over 15+ days to eligible Workspace plans; check if proda-sa.com Workspace gets it.
+- Gemini Live 1 GA, 70+ languages (16 Dec); Gemini Transcribe 1 (10 Dec) | not tested | API, needs a key; no PRODA gain over whisper today.
+- GPT-Live-1.2 in ChatGPT (OpenAI, 18 Dec) | not tested | live camera/screen sharing in voice on Plus (phone apps); 15 new voices incl. Egyptian Arabic, no Saudi voice -> not for Lama. Useful for Shady on site: show the camera, talk through a snag.
+- ChatGPT: Chat+Work merged, file creation in chat (14 Dec); dot emails suppliers and compares quotes (Plus, mid-Dec) | not tested | supplier RFQ comparison could help procurement; keep RFQ rule (no exact specs).
+- Claude Sheets out of beta, all plans (17 Dec); Claude Design inside Claude (14 Dec) | not tested | already paid; Excel quotations stay on the arabic-excel skill (client needs .xlsx).
+- ElevenLabs Dubbing v2.5 (15 Dec), Lipsync (17 Dec), Apps in ElevenCreative (18 Dec) | not tested | not needed by PRODA; does not change the cancel decision.
+- Seed3D 3.0 (ByteDance, 14 Dec): 1-6 views -> 3D, part-level editing, up to 4K geometry, 8K PBR | not tested | only in China's Jimeng app, no global free access. Watch: strongest new base-mesh source for foam/fiberglass sculptures.
+- Image-to-3D state (Dec): Hunyuan3D 3.6, Tripo v3.1 (top blind vote Nov), Meshy 7.1, Rodin Gen 2.5, TRELLIS.2 (MIT, needs 24 GB GPU) | not tested this week | nothing new released 13-20 Dec outside Seed3D.
+- Seedance 2.6 (ByteDance, 16 Dec) | n/a | API "to follow", paid. Skip.
+- DeepSeek V4.1-Flash-1214 open weights (14 Dec); Grok 4.8 announced for next week (18 Dec) | n/a | no PRODA use.
+- Meta WhatsApp Business API: general-purpose AI assistants banned, business-scoped bots allowed (reported from 14 Dec; date disputed, Meta terms since Jan 2026) | n/a | any PRODA WhatsApp bot must answer only about PRODA (quotes, site visits, rentals), hand over to a person, and its vendor must not train on the chats.
+- last30days engine run (topic: 3D/rendering/video/Arabic TTS, 7 days) | ran | only 2 Hacker News items; Reddit and YouTube unreachable from the sandbox. Web search carried this week.

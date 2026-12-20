@@ -107,7 +107,15 @@ Run on every dialogue shot BEFORE using it, and again on the final reel:
 - After the voice changer (step 4) run check_speech.py again with `--audio` on the converted track for each shot.
 - Final reel: whisper the whole file and compare to all lines in order; look at a frame at every subtitle cue.
 
-## 4. Voice — goal: stop paying for ElevenLabs if Google's own voice is good enough
+## 4. Voice — flow-native is now the DEFAULT (AI radar, 20 Dec 2026)
+The trial below is finished: flow-native passed on all 5 reels made since 15 Dec (lantern, booth-3-mistakes, logo-sculpture,
+furniture-warehouse, brief-checklist). From now on: native Flow dialogue only, one fixed voice description in every prompt,
+check_speech + phone_sync + pitch/similarity as before. If a shot's voice fails, REGENERATE the shot in Flow (do not reach for
+ElevenLabs). Keep pitch medians within ~12% between neighbouring shots; if a shot drifts, regenerate it rather than accepting it.
+ElevenLabs Creator ends its period 5 Jan 2027 21:01 UTC (19,879 credits left on 20 Dec); the radar told Shady it can be cancelled.
+Until he answers, ElevenLabs stays only as a last resort and must not be used for routine reels.
+
+(Trial notes kept for history:)
 Shady does not want money wasted. ElevenLabs Creator renews ~6 Jan 2027 (about 24,700 credits left on 15 Dec, ~220 per reel).
 - TRIAL (ideas 1–3): generate Lama's dialogue natively in Flow with ONE fixed voice for all shots (Ingredients mode with
   Lama's ref image + the same built-in voice preset every time, if Flow offers presets; otherwise the same voice
