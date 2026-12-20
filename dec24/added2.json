@@ -1,0 +1,55 @@
+{
+ "tawal": {
+  "add": [
+   "tawal-1.webp",
+   "tawal-2.webp",
+   "tawal-3.webp",
+   "tawal-4.webp",
+   "tawal-5.webp",
+   "tawal-6.webp"
+  ],
+  "t": [
+   900,
+   675
+  ]
+ },
+ "tahakom": {
+  "add": [
+   "tahakom-1.webp",
+   "tahakom-2.webp",
+   "tahakom-3.webp",
+   "tahakom-4.webp"
+  ],
+  "t": [
+   900,
+   675
+  ]
+ },
+ "blvdcity": {
+  "add": [
+   "blvdcity-1.webp",
+   "blvdcity-2.webp",
+   "blvdcity-3.webp",
+   "blvdcity-4.webp",
+   "blvdcity-5.webp",
+   "blvdcity-6.webp"
+  ],
+  "t": [
+   900,
+   675
+  ]
+ },
+ "blvdworld": {
+  "add": [
+   "blvdworld-1.webp",
+   "blvdworld-2.webp",
+   "blvdworld-3.webp",
+   "blvdworld-4.webp",
+   "blvdworld-5.webp"
+  ],
+  "t": [
+   900,
+   506
+  ]
+ }
+}
