@@ -29,3 +29,10 @@ Shady (20 Dec): make new, stronger hooks after studying the newest and strongest
   (hooks/2026-12/proda_logo_ref.png) as an ingredient and check every frame.
 - Reveal by 4 s, total 6-8 s, loops cleanly. Text sits above the Instagram caption area (y < 1560 on 1080x1920).
 - Measure: Metricool 3-second view rate and average watch time of each hook reel against batch 1, 7 days after posting.
+
+## QA that blocks scheduling (Shady, 20 Dec 2026, after batch 2 was pulled)
+Batch 2 failed: the crate was slammed to the ground, the vest logo was wrong ("PRODA" plus a stray gold D, "PD"), and the lantern grew by itself between shots. Never schedule a clip with any of these:
+- Physics: objects are handled the way a real crew would (no dropping, slamming or throwing PRODA products; panels are unbolted and lowered). Check the action frame by frame at 0.2 s.
+- Scale and continuity: the hero object keeps the same size, shape and position from its first frame to the last. Compare the first and last frames side by side with a ruler line; any growth or redesign fails.
+- Logo: wherever the vest logo is readable it must read exactly PRODA with the gold D, nothing added. Otherwise regenerate. Method: make the start frame as a still first (Flow image, free), check the logo letter by letter and the object scale, then Frames mode (Start = that frame, End = a checked frame of the same object at the same size) so the video cannot redraw them.
+- If any doubt remains, regenerate or drop the shot. A flaw is never "flagged and scheduled".

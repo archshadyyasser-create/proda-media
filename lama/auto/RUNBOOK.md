@@ -46,6 +46,7 @@ Reply to him in Egyptian Arabic. No emojis in posts.
   | 3 | sh.yasser@proda-sa.com | "AI credits", refreshed overnight (50 on 20 Dec morning) |
   | 4 | proda.smedia@gmail.com (new) | 11:54 |
   | 5 | jemyted69@gmail.com (new) | 11:55 |
+  NEVER click the avatar / "Google Account" button by script: it is a link to Google's sign-out options, and Shady's accounts got signed out on 20 Dec. Read credits only from the settings menu ("Generating will use N credits" plus the insufficient-credits warning), and never press anything in an account menu.
   Always confirm the account name in the avatar menu before generating: the /u/N order can change when an account signs in again.
   If one asks "Verify it's you", skip it (never type a password) and tell Shady in one line.
 - SCHEDULE (20 Dec 2026, Shady: use the new accounts and run the jobs with the daily refresh times): this task runs twice a day,
