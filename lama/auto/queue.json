@@ -275,7 +275,7 @@
       "pillar": "تصميم",
       "title_ar": "من الرسمة… للواقع",
       "title_en": "From sketch to reality",
-      "status": "prepped",
+      "status": "in_progress",
       "shots": [
         {
           "sec": 4,
@@ -319,7 +319,7 @@
         }
       ],
       "slot": "2026-12-25",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-23 -> 2026-12-25, 18:00. | 19 Dec leftover credits (sh.yasser u/3): s2 and s5 done and passed QA (words 1.0, phone_sync PASS -60 ms both), files lama/auto/out/sketch-to-3d/shots/s2.mp4 (in 16/24, voice 0.74-2.18) and s5.mp4 (in 16/24, voice 0.70-2.62). Look A. Frames in IndexedDB K_f2b (drafting table, chest-up) and K_f5 (inside a finished booth). Still to make: s1 hook, s3, s4. Same-topic: this is a booth reel; 24 Dec brief-checklist caption was kept on event decor (no booth words)."
+      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-23 -> 2026-12-25, 18:00. | 19 Dec leftover credits (sh.yasser u/3): s2 and s5 done and passed QA (words 1.0, phone_sync PASS -60 ms both), files lama/auto/out/sketch-to-3d/shots/s2.mp4 (in 16/24, voice 0.74-2.18) and s5.mp4 (in 16/24, voice 0.70-2.62). Look A. Frames in IndexedDB K_f2b (drafting table, chest-up) and K_f5 (inside a finished booth). Still to make: s1 hook, s3, s4. Same-topic: this is a booth reel; 24 Dec brief-checklist caption was kept on event decor (no booth words). | 20 Dec 16:05 Riyadh run (dawn run fired 12 h late): frames K_hook, K_f3 (office + screen with the booth render), K_f4 (in the booth, mid-thigh up) saved in IndexedDB lama_frames. s3 take 1 (u/3 project a9922e66) downloaded = lama/auto/out/sketch-to-3d/shots/s3.mp4: words 0.99 (medium), check_speech FAIL only on corr lag +167 ms, phone_sync NOT RUN YET; looked at frames: faces camera, lips closed after the line. Generated but NOT downloaded: hook s1 (u/2 project 233c679c-dd2f-4194-af84-10e414fa8bc2, 4 s) and s4 take 1 (u/3 project a9922e66-8a3e-44c6-a5b2-7fcc50844b3e, 5 s). Download them without spending credits. BLOCKED ~16:30: the built-in browser got signed out of ALL Google accounts (Flow 401, accounts.google.com lists no account). Credits left: u/2 2, u/3 20, u/0 2, u/1 2."
     },
     {
       "n": 14,

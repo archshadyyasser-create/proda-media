@@ -85,3 +85,10 @@
   Rule: install the interceptor only right before downloading, after all generations of that tab are submitted.
 - Leftover credits -> sketch-to-3d (25 Dec) prepped: s2 + s5 on sh.yasser (24 cr), both pass (phone_sync -60 ms; pitch 229 / 230 Hz). Still to make: hook, s3, s4.
 - Credits left: arch 5, info 2, shady.y.ksa 2 (refresh 13:03), sh.yasser 2 -> none >= 12.
+
+## 20 Dec 2026 16:05 Riyadh (dawn run fired ~12 h late) — idea 12 sketch-to-3d, BLOCKED by sign-out
+- Credits at start: arch 2 and info@ 2 (spent earlier today by another session), shady.y.ksa 50, sh.yasser 50.
+- Frames (Nano Banana 3, u/2, free): hook sketch on desk (no text), s3 Lama beside a wall screen showing the K_f5 booth render, s4 Lama in the booth (first try full body, face too small -> redone mid-thigh up, face ~1/6).
+- u/2: hook clip submitted (12 cr); within ~15 min u/2 dropped from 38 to 2 credits — another session is generating on u/2 at the same time.
+- u/3: s3 + s4 clips (30 cr). s3 downloaded (SHA OK). s3 words 0.99 (whisper medium: تشوفها = Najdi -ah), check_speech fails only on corr lag +167 ms; phone_sync pending (torch/transformers reinstalling).
+- ~16:30 the built-in browser was signed out of every Google account (Flow batchexecute 401, then redirect to /about; accounts.google.com shows no account). Cause unknown; no sign-out was clicked in this run. Passwords are never typed -> run stopped, retry scheduled in 3 h, Shady told.
