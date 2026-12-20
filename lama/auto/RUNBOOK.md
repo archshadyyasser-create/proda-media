@@ -125,8 +125,8 @@ The trial below is finished: flow-native passed on all 5 reels made since 15 Dec
 furniture-warehouse, brief-checklist). From now on: native Flow dialogue only, one fixed voice description in every prompt,
 check_speech + phone_sync + pitch/similarity as before. If a shot's voice fails, REGENERATE the shot in Flow (do not reach for
 ElevenLabs). Keep pitch medians within ~12% between neighbouring shots; if a shot drifts, regenerate it rather than accepting it.
-ElevenLabs Creator ends its period 5 Jan 2027 21:01 UTC (19,879 credits left on 20 Dec); the radar told Shady it can be cancelled.
-Until he answers, ElevenLabs stays only as a last resort and must not be used for routine reels.
+ElevenLabs Creator ends its period 5 Jan 2027 21:01 UTC (19,879 credits left on 20 Dec). NOT cancelled (20 Dec comparison): it is still
+the only tested source for Dal's voice, film narration and music. For Lama reels it is a last resort only and must not be used routinely.
 
 (Trial notes kept for history:)
 Shady does not want money wasted. ElevenLabs Creator renews ~6 Jan 2027 (about 24,700 credits left on 15 Dec, ~220 per reel).
