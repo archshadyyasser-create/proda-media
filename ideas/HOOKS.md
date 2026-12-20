@@ -36,3 +36,9 @@ Batch 2 failed: the crate was slammed to the ground, the vest logo was wrong ("P
 - Scale and continuity: the hero object keeps the same size, shape and position from its first frame to the last. Compare the first and last frames side by side with a ruler line; any growth or redesign fails.
 - Logo: wherever the vest logo is readable it must read exactly PRODA with the gold D, nothing added. Otherwise regenerate. Method: make the start frame as a still first (Flow image, free), check the logo letter by letter and the object scale, then Frames mode (Start = that frame, End = a checked frame of the same object at the same size) so the video cannot redraw them.
 - If any doubt remains, regenerate or drop the shot. A flaw is never "flagged and scheduled".
+
+## Sound and variety (Shady, 20 Dec 2026: "why the same music on every reel, and it clashes with the clips' own sound")
+- No shared stock music bed. Each reel keeps the sound Flow generated for it (truck, footsteps, mall hush), levelled with dynaudnorm + loudnorm -14 LUFS, -1.5 TP.
+- If a reel needs music, ask for it inside that clip's Flow prompt so it is born matching the picture, and never reuse the same track on two reels.
+- Listen to every reel end to end before scheduling: no clash between music and on-screen action, no sudden loud jump at the reveal.
+- Vary every new reel: different hook mechanism, location, camera move, time of day, colour mood and sound world from the last three reels. Never two reels in a row with the same structure.
