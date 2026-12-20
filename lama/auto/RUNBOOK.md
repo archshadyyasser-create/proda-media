@@ -1,6 +1,6 @@
 # Lama daily reel — runbook
 
-One reel per Flow credit refresh (~03:50 Riyadh). Shady asked for this to run end to end on its own:
+One reel per Flow credit refresh (runs 04:17 and 13:17 Riyadh, see SCHEDULE in section 2). Shady asked for this to run end to end on its own:
 generate in Google Flow, edit, voice, schedule on all platforms. He will not click anything.
 Reply to him in Egyptian Arabic. No emojis in posts.
 
@@ -33,10 +33,22 @@ Reply to him in Egyptian Arabic. No emojis in posts.
 - Look at every frame (Read the image) before using it; redo any with a wrong face/outfit, extra fingers, text, or a Christmas look.
 
 ## 2. Video in Flow
-- Domain is now https://flow.google.com (old labs.google redirects). Accounts in the built-in browser:
-  all four work (Shady re-signed u/0 and u/3 on 15 Dec): `/u/0/` info@proda-sa.com, `/u/1/` arch.shady.yasser,
-  `/u/2/` shady.y.ksa, `/u/3/` sh.yasser@proda-sa.com = 200 credits/day. If one asks "Verify it's you", skip it
-  (never type a password) and tell Shady in one line.
+- Domain is now https://flow.google.com (old labs.google redirects). Accounts in the built-in browser (checked 20 Dec 2026;
+  Shady added two new ones that day). Credits and refresh time show in the avatar menu inside a project (Riyadh time):
+  | /u/ | account | refresh |
+  |---|---|---|
+  | 0 | info@proda-sa.com | "AI credits", no time shown (was 2 all day on 20 Dec) |
+  | 1 | arch.shady.yasser@gmail.com | 03:50 |
+  | 2 | shady.y.ksa@gmail.com | 13:03 |
+  | 3 | sh.yasser@proda-sa.com | "AI credits", refreshed overnight (50 on 20 Dec morning) |
+  | 4 | proda.smedia@gmail.com (new) | 11:54 |
+  | 5 | jemyted69@gmail.com (new) | 11:55 |
+  Always confirm the account name in the avatar menu before generating: the /u/N order can change when an account signs in again.
+  If one asks "Verify it's you", skip it (never type a password) and tell Shady in one line.
+- SCHEDULE (20 Dec 2026, Shady: use the new accounts and run the jobs with the daily refresh times): this task runs twice a day,
+  04:17 (after /u/1 refreshes; also spend what is left on /u/2-/u/5 before their own refresh) and 13:17 (after /u/4, /u/5
+  and /u/2 refresh). Each run: check every account's credits, finish `prepped`/`in_progress` ideas, then produce the next ones,
+  until every account is below 12 credits. Never leave credits on an account whose refresh comes before the next run.
 - Free plan: 50 credits/day per account. Omni Flash 720p = 3 credits/s (4 s = 12, 5 s = 15, 6 s = 18).
   A reel is ~23 s = ~69 credits; the rest is for retakes (regenerate freely until every shot passes QA). Flow blocks free generations ~17:00–20:00 Riyadh.
 - Mode: Frames (Start = the shot's frame), 9:16, Omni Flash, duration = shot `sec`.
