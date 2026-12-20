@@ -123,6 +123,13 @@ Run on every dialogue shot BEFORE using it, and again on the final reel:
 - After the voice changer (step 4) run check_speech.py again with `--audio` on the converted track for each shot.
 - Final reel: whisper the whole file and compare to all lines in order; look at a frame at every subtitle cue.
 
+### 3b. Edit QA that the 20 Dec sketch-to-3d reel failed (Shady: cuts "مخطوفة وغريبة", «ونصنّعه لك» pronounced wrong)
+- CUT POINTS: at the last frame before every cut and the first frame after it, Lama's eyes are open (no blink) and her mouth is closed or in a neutral smile. Measure it (mediapipe eye/lip gap at those frames) and LOOK at a strip of both frames for every cut; move the in/out by whole frames until it holds.
+- HOLD: every dialogue shot keeps at least 0.35 s after the last syllable with closed lips before the cut; no shot shorter than 2.8 s. Never cut while she moves her hands or head.
+- NO JUMP CUTS: two shots in a row in the same place must not just change size (wide to close of the same booth reads as a glitch). Make it one continuous take with both lines (8 s), or a clearly different angle and background.
+- PRONUNCIATION: Whisper normalises dialect and accepted a wrong «ونصنعه». In every prompt write the line with tashkeel on every shadda and ending (e.g. «صَمِّمْ مَعَنا، وِنْصَنِّعَه لَك»), and run phone_sync with the exact romanised line; any word with aligner confidence far below the rest = regenerate. If a line has a hard cluster, rewrite it simpler before generating.
+- The whole reel plays at 1x in a frame strip of every 0.25 s before scheduling; anything that looks wrong to you is wrong.
+
 ## 4. Voice — flow-native is now the DEFAULT (AI radar, 20 Dec 2026)
 The trial below is finished: flow-native passed on all 5 reels made since 15 Dec (lantern, booth-3-mistakes, logo-sculpture,
 furniture-warehouse, brief-checklist). From now on: native Flow dialogue only, one fixed voice description in every prompt,
