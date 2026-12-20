@@ -12,6 +12,7 @@ Reply to him in Egyptian Arabic. No emojis in posts.
   (edit `make_queue.py`, rerun) — new angles: exhibitions, sculptures, Ramadan (deadline 20 Jan), Founding Day
   (15 Ramadan, deadline 31 Jan), furniture rental (~4,000 pieces), PRODA Architects interiors, tips/FAQ.
   After 20 Jan drop Ramadan booking angles; after 31 Jan drop Founding Day booking angles.
+- WORKERS (Shady, 20 Dec 2026): every factory or site worker in any generated image or video wears a BLACK work vest with the PRODA logo on the chest (and back when seen). Write it in every prompt that has workers, and reject any shot where a worker's vest is missing, another colour, or carries a different logo or garbled text.
 - Hard rules: no Christmas / Santa / nutcracker / winter-celebration imagery; never "ورشة/workshop" (always مصنع/factory);
   no real client names or logos; no invented numbers (allowed facts: factory in Riyadh, ~4,000 furniture pieces,
   fastest booth 24 h build + 9 h install, a 7-m chair for a mall opening); Lama is a digital host — never present her as a real employee.
