@@ -114,58 +114,6 @@
       "note": "Scheduled 16 Dec. Metricool 470462844 (IG/TT/YT 19 Dec 12:30), story 470462858 (12:35), LinkedIn 470462875 (12:30). 12:30 instead of 20:30 because Dal episode 1 already holds 19 Dec 20:30 on the same accounts. Shots: s1 hook (info@), s2 s3 (arch), s4b (sh.yasser), s5b (info@). Faceted-bronze pair concept (S_faceted) kept for a later sculpture reel. | Calendar rebuilt 16 Dec (Shady): slot 2026-12-19 -> 2026-12-20, 18:00."
     },
     {
-      "n": 21,
-      "slug": "match-nights",
-      "pillar": "تأجير أثاث",
-      "title_ar": "فان زون جاهز في مكانك",
-      "title_en": "A ready fan zone at your place",
-      "status": "todo",
-      "shots": [
-        {
-          "sec": 4,
-          "mode": "sfx",
-          "scene": "an empty modern cafe terrace in Riyadh at night, a large blank dark screen on a black steel frame, string lights off, bare wooden deck",
-          "action": "the string lights switch on bulb by bulb, then the big screen lights up with a plain green football pitch seen from above, warm light spreads over the terrace",
-          "line_ar": null,
-          "sub_en": null
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama (look E) on the same terrace at night, waist up, the lit screen with the plain green pitch softly blurred behind her",
-          "action": "Lama faces camera and speaks",
-          "line_ar": "ليالي المباريات قرّبت… ومكانك جاهز؟",
-          "sub_en": "Match nights are close. Is your place ready?"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama beside rows of beige sofas, low tables and outdoor seating arranged in an arc facing the big screen",
-          "action": "Lama gestures once toward the seating, hand below chin height, and speaks",
-          "line_ar": "نجهز لك الجلسات والشاشة والإضاءة",
-          "sub_en": "We set up the seating, the screen and the lighting"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama inside a modern company majlis: floor seating in deep red sadu pattern along two walls, big screen with the plain green pitch, Arabic coffee on a low table",
-          "action": "Lama faces camera and speaks",
-          "line_ar": "للكافيه، ولمقر شركتك، وللمجمع السكني",
-          "sub_en": "For your cafe, your office or your compound"
-        },
-        {
-          "sec": 4,
-          "mode": "sync",
-          "scene": "chest-up close shot of Lama on the terrace, string lights blurred behind",
-          "action": "Lama smiles and speaks",
-          "line_ar": "كلمنا قبل أول مباراة",
-          "sub_en": "Call us before the first match"
-        }
-      ],
-      "slot": "2027-01-18",
-      "note": "Approved by Shady 17 Dec 2026 as part of the Europe nights campaign. Slot: Mon 18 Jan 2027, 18:00. SHOW SHADY THE REEL BEFORE IT IS SCHEDULED. European nights start Tue 19 Jan (Riyadh time); check the dates again 3 days before (ideas/2026-12-17_europe-nights.md). Never show or say a competition name, club, logo, trophy, shirts, crests or flags: the screen shows only a plain green pitch with white lines. Caption: add \"ترخيص عرض المباريات للجمهور على صاحب المكان\". Look E (navy)."
-    },
-    {
       "n": 1,
       "slug": "ramadan-lantern-6m",
       "pillar": "رمضان",
@@ -270,56 +218,56 @@
       "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-22 -> 2026-12-24, 18:00. | 19 Dec 04:12 scheduled run: started (look A, slot 24 Dec 18:00). | Scheduled 19 Dec (dawn run). Metricool 475376612 (IG/TT/YT 24 Dec 18:00), story 475376331 (18:30). No LinkedIn (24 Dec already has one). Look A. Shots: s2 s3 s4 (arch u/1), s1 hook take 3 + s5 (info u/0). Reel lama/auto/out/brief-checklist/."
     },
     {
-      "n": 12,
-      "slug": "sketch-to-3d",
-      "pillar": "تصميم",
-      "title_ar": "من الرسمة… للواقع",
-      "title_en": "From sketch to reality",
-      "status": "in_progress",
+      "n": 11,
+      "slug": "ramadan-tent-corporate",
+      "pillar": "رمضان",
+      "title_ar": "غبقة شركتك علينا",
+      "title_en": "Your company ghabga, set up by us",
+      "status": "todo",
       "shots": [
         {
           "sec": 4,
           "mode": "sfx",
-          "scene": "a pencil sketch of an exhibition booth on paper on a desk",
-          "action": "the sketch lifts off the paper and builds itself into a glowing 3D booth model",
+          "scene": "an office courtyard at night with a large white tent, dark inside",
+          "action": "the tent lights switch on revealing a lantern-lit majlis inside",
           "line_ar": null,
           "sub_en": null
         },
         {
           "sec": 5,
           "mode": "sync",
-          "scene": "Lama at a drafting table with sketches",
+          "scene": "Lama inside the Ramadan tent with majlis seating",
           "action": "Lama speaks to camera",
-          "line_ar": "كل مشروع يبدأ برسمة",
-          "sub_en": "Every project starts with a sketch"
+          "line_ar": "خيمة رمضان داخل مقر شركتك",
+          "sub_en": "A Ramadan tent inside your headquarters"
         },
         {
           "sec": 5,
           "mode": "sync",
-          "scene": "Lama at a large screen with a rotating 3D booth render",
+          "scene": "Lama beside lanterns, carpets and a hospitality table",
+          "action": "Lama gestures and speaks",
+          "line_ar": "جلسات، فوانيس، سجاد، وضيافة",
+          "sub_en": "Seating, lanterns, carpets and hospitality"
+        },
+        {
+          "sec": 5,
+          "mode": "sync",
+          "scene": "employees gathering in the tent, Lama in foreground",
           "action": "Lama speaks",
-          "line_ar": "نحولها تصميم ثلاثي الأبعاد تشوفه قبل التنفيذ",
-          "sub_en": "We turn it into 3D you see before we build"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama inside the real finished booth matching the render",
-          "action": "Lama spreads her arms and speaks",
-          "line_ar": "واللي تشوفه في التصميم… تلقاه في الواقع",
-          "sub_en": "What you see in the design is what you get"
+          "line_ar": "للإفطار، السحور، أو الغبقة",
+          "sub_en": "For iftar, suhoor or ghabga"
         },
         {
           "sec": 4,
           "mode": "sync",
-          "scene": "medium close shot of Lama in the booth",
+          "scene": "medium close shot of Lama in the tent",
           "action": "Lama smiles and speaks",
-          "line_ar": "صمّم معنا… ونصنّعه لك",
-          "sub_en": "Design it with us, we build it for you"
+          "line_ar": "جاهزة على يومك… من مصنعنا ومخزوننا",
+          "sub_en": "Ready on your day, from our factory and stock"
         }
       ],
       "slot": "2026-12-25",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-23 -> 2026-12-25, 18:00. | 19 Dec leftover credits (sh.yasser u/3): s2 and s5 done and passed QA (words 1.0, phone_sync PASS -60 ms both), files lama/auto/out/sketch-to-3d/shots/s2.mp4 (in 16/24, voice 0.74-2.18) and s5.mp4 (in 16/24, voice 0.70-2.62). Look A. Frames in IndexedDB K_f2b (drafting table, chest-up) and K_f5 (inside a finished booth). Still to make: s1 hook, s3, s4. Same-topic: this is a booth reel; 24 Dec brief-checklist caption was kept on event decor (no booth words). | 20 Dec 16:05 Riyadh run (dawn run fired 12 h late): frames K_hook, K_f3 (office + screen with the booth render), K_f4 (in the booth, mid-thigh up) saved in IndexedDB lama_frames. s3 take 1 (u/3 project a9922e66) downloaded = lama/auto/out/sketch-to-3d/shots/s3.mp4: words 0.99 (medium), check_speech FAIL only on corr lag +167 ms, phone_sync NOT RUN YET; looked at frames: faces camera, lips closed after the line. Generated but NOT downloaded: hook s1 (u/2 project 233c679c-dd2f-4194-af84-10e414fa8bc2, 4 s) and s4 take 1 (u/3 project a9922e66-8a3e-44c6-a5b2-7fcc50844b3e, 5 s). Download them without spending credits. BLOCKED ~16:30: the built-in browser got signed out of ALL Google accounts (Flow 401, accounts.google.com lists no account). Credits left: u/2 2, u/3 20, u/0 2, u/1 2."
+      "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-10 -> 2027-01-06, 18:00. | 20 Dec: slot 6 Jan -> 25 Dec (swapped with sketch-to-3d for the same-topic rule; 24-26 Dec have no tent/ghabga post; the 30 Dec tent post is 5 days later)."
     },
     {
       "n": 14,
@@ -686,56 +634,56 @@
       "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-04 -> 2027-01-04, 18:00."
     },
     {
-      "n": 11,
-      "slug": "ramadan-tent-corporate",
-      "pillar": "رمضان",
-      "title_ar": "غبقة شركتك علينا",
-      "title_en": "Your company ghabga, set up by us",
-      "status": "todo",
+      "n": 12,
+      "slug": "sketch-to-3d",
+      "pillar": "تصميم",
+      "title_ar": "من الرسمة… للواقع",
+      "title_en": "From sketch to reality",
+      "status": "scheduled",
       "shots": [
         {
           "sec": 4,
           "mode": "sfx",
-          "scene": "an office courtyard at night with a large white tent, dark inside",
-          "action": "the tent lights switch on revealing a lantern-lit majlis inside",
+          "scene": "a pencil sketch of an exhibition booth on paper on a desk",
+          "action": "the sketch lifts off the paper and builds itself into a glowing 3D booth model",
           "line_ar": null,
           "sub_en": null
         },
         {
           "sec": 5,
           "mode": "sync",
-          "scene": "Lama inside the Ramadan tent with majlis seating",
+          "scene": "Lama at a drafting table with sketches",
           "action": "Lama speaks to camera",
-          "line_ar": "خيمة رمضان داخل مقر شركتك",
-          "sub_en": "A Ramadan tent inside your headquarters"
+          "line_ar": "كل مشروع يبدأ برسمة",
+          "sub_en": "Every project starts with a sketch"
         },
         {
           "sec": 5,
           "mode": "sync",
-          "scene": "Lama beside lanterns, carpets and a hospitality table",
-          "action": "Lama gestures and speaks",
-          "line_ar": "جلسات، فوانيس، سجاد، وضيافة",
-          "sub_en": "Seating, lanterns, carpets and hospitality"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "employees gathering in the tent, Lama in foreground",
+          "scene": "Lama at a large screen with a rotating 3D booth render",
           "action": "Lama speaks",
-          "line_ar": "للإفطار، السحور، أو الغبقة",
-          "sub_en": "For iftar, suhoor or ghabga"
+          "line_ar": "نحولها تصميم ثلاثي الأبعاد تشوفه قبل التنفيذ",
+          "sub_en": "We turn it into 3D you see before we build"
+        },
+        {
+          "sec": 5,
+          "mode": "sync",
+          "scene": "Lama inside the real finished booth matching the render",
+          "action": "Lama spreads her arms and speaks",
+          "line_ar": "واللي تشوفه في التصميم… تلقاه في الواقع",
+          "sub_en": "What you see in the design is what you get"
         },
         {
           "sec": 4,
           "mode": "sync",
-          "scene": "medium close shot of Lama in the tent",
+          "scene": "medium close shot of Lama in the booth",
           "action": "Lama smiles and speaks",
-          "line_ar": "جاهزة على يومك… من مصنعنا ومخزوننا",
-          "sub_en": "Ready on your day, from our factory and stock"
+          "line_ar": "صمّم معنا… ونصنّعه لك",
+          "sub_en": "Design it with us, we build it for you"
         }
       ],
       "slot": "2027-01-06",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-10 -> 2027-01-06, 18:00."
+      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-23 -> 2026-12-25, 18:00. | 19 Dec leftover credits (sh.yasser u/3): s2 and s5 done and passed QA (words 1.0, phone_sync PASS -60 ms both), files lama/auto/out/sketch-to-3d/shots/s2.mp4 (in 16/24, voice 0.74-2.18) and s5.mp4 (in 16/24, voice 0.70-2.62). Look A. Frames in IndexedDB K_f2b (drafting table, chest-up) and K_f5 (inside a finished booth). Still to make: s1 hook, s3, s4. Same-topic: this is a booth reel; 24 Dec brief-checklist caption was kept on event decor (no booth words). | 20 Dec 16:05 Riyadh run (dawn run fired 12 h late): frames K_hook, K_f3 (office + screen with the booth render), K_f4 (in the booth, mid-thigh up) saved in IndexedDB lama_frames. s3 take 1 (u/3 project a9922e66) downloaded = lama/auto/out/sketch-to-3d/shots/s3.mp4: words 0.99 (medium), check_speech FAIL only on corr lag +167 ms, phone_sync NOT RUN YET; looked at frames: faces camera, lips closed after the line. Generated but NOT downloaded: hook s1 (u/2 project 233c679c-dd2f-4194-af84-10e414fa8bc2, 4 s) and s4 take 1 (u/3 project a9922e66-8a3e-44c6-a5b2-7fcc50844b3e, 5 s). Download them without spending credits. BLOCKED ~16:30: the built-in browser got signed out of ALL Google accounts (Flow 401, accounts.google.com lists no account). Credits left: u/2 2, u/3 20, u/0 2, u/1 2. | 20 Dec 17:05 (Shady re-signed the accounts): hook s1 (u/2) and s4 take 1 (u/3) downloaded (SHA OK). Words: s3, s4 heard in full by large-v3-turbo; s1 no speech. phone_sync PASS s3 (-80 ms), s4 (-60 ms). In-points s2 16/24, s3 0, s4 12/24 (pre-speech mouth 0-0.5 s trimmed), s5 16/24. Pitch medians 230/232/241/231 Hz. Final reel 19.9 s, -13.2 LUFS, all 22 words in order on large-v3 and turbo. SAME-TOPIC: 26 Dec Dal ep3 is a booth episode, so the reel moved from 25 Dec to 6 Jan 18:00 (5-7 Jan have no booth post; 6 Jan already has LinkedIn -> none). Metricool 477033100 (IG/TT/YT 6 Jan 18:00), story 477033121 (18:30); media byte-identical to the repo files."
     },
     {
       "n": 19,
@@ -1100,6 +1048,58 @@
       ],
       "slot": "2027-01-17",
       "note": "Scheduled 16 Dec. Metricool 470904733 (IG/TT/YT 20 Dec 20:30), story 470904871 (20:35). No LinkedIn (Sunday). Shots: s1 s2 s3 (16 Dec dawn run), s4 (take 2) + s5 on shady.y.ksa 16 Dec 13:16. In-points: s1 0, s2 0.7083, s3 1.0416, s4 0.25, s5 0. | Calendar rebuilt 16 Dec (Shady): slot 2026-12-20 -> 2026-12-21, 18:00. | 17 Dec: slot 21 Dec -> 17 Jan 2027 18:00, making room for match-nights (24 Dec already has a furniture post at 10:00)."
+    },
+    {
+      "n": 21,
+      "slug": "match-nights",
+      "pillar": "تأجير أثاث",
+      "title_ar": "فان زون جاهز في مكانك",
+      "title_en": "A ready fan zone at your place",
+      "status": "todo",
+      "shots": [
+        {
+          "sec": 4,
+          "mode": "sfx",
+          "scene": "an empty modern cafe terrace in Riyadh at night, a large blank dark screen on a black steel frame, string lights off, bare wooden deck",
+          "action": "the string lights switch on bulb by bulb, then the big screen lights up with a plain green football pitch seen from above, warm light spreads over the terrace",
+          "line_ar": null,
+          "sub_en": null
+        },
+        {
+          "sec": 5,
+          "mode": "sync",
+          "scene": "Lama (look E) on the same terrace at night, waist up, the lit screen with the plain green pitch softly blurred behind her",
+          "action": "Lama faces camera and speaks",
+          "line_ar": "ليالي المباريات قرّبت… ومكانك جاهز؟",
+          "sub_en": "Match nights are close. Is your place ready?"
+        },
+        {
+          "sec": 5,
+          "mode": "sync",
+          "scene": "Lama beside rows of beige sofas, low tables and outdoor seating arranged in an arc facing the big screen",
+          "action": "Lama gestures once toward the seating, hand below chin height, and speaks",
+          "line_ar": "نجهز لك الجلسات والشاشة والإضاءة",
+          "sub_en": "We set up the seating, the screen and the lighting"
+        },
+        {
+          "sec": 5,
+          "mode": "sync",
+          "scene": "Lama inside a modern company majlis: floor seating in deep red sadu pattern along two walls, big screen with the plain green pitch, Arabic coffee on a low table",
+          "action": "Lama faces camera and speaks",
+          "line_ar": "للكافيه، ولمقر شركتك، وللمجمع السكني",
+          "sub_en": "For your cafe, your office or your compound"
+        },
+        {
+          "sec": 4,
+          "mode": "sync",
+          "scene": "chest-up close shot of Lama on the terrace, string lights blurred behind",
+          "action": "Lama smiles and speaks",
+          "line_ar": "كلمنا قبل أول مباراة",
+          "sub_en": "Call us before the first match"
+        }
+      ],
+      "slot": "2027-01-18",
+      "note": "Approved by Shady 17 Dec 2026 as part of the Europe nights campaign. Slot: Mon 18 Jan 2027, 18:00. SHOW SHADY THE REEL BEFORE IT IS SCHEDULED. European nights start Tue 19 Jan (Riyadh time); check the dates again 3 days before (ideas/2026-12-17_europe-nights.md). Never show or say a competition name, club, logo, trophy, shirts, crests or flags: the screen shows only a plain green pitch with white lines. Caption: add \"ترخيص عرض المباريات للجمهور على صاحب المكان\". Look E (navy)."
     }
   ]
 }

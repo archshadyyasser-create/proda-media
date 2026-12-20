@@ -92,3 +92,12 @@
 - u/2: hook clip submitted (12 cr); within ~15 min u/2 dropped from 38 to 2 credits — another session is generating on u/2 at the same time.
 - u/3: s3 + s4 clips (30 cr). s3 downloaded (SHA OK). s3 words 0.99 (whisper medium: تشوفها = Najdi -ah), check_speech fails only on corr lag +167 ms; phone_sync pending (torch/transformers reinstalling).
 - ~16:30 the built-in browser was signed out of every Google account (Flow batchexecute 401, then redirect to /about; accounts.google.com shows no account). Cause unknown; no sign-out was clicked in this run. Passwords are never typed -> run stopped, retry scheduled in 3 h, Shady told.
+
+## 20 Dec 2026 17:05 — sketch-to-3d finished after Shady signed the accounts back in -> scheduled 6 Jan 18:00
+- The 16:30 sign-out was done by the PRODA Family Night session (its own note: "I accidentally signed out all accounts on 20 Dec ~16:20").
+- Downloaded hook s1 (u/2) and s4 (u/3), no new credits. Hook: pencil sketch glows, lifts and becomes a solid scale model of the same booth; no text, no hands.
+- Words: s3/s4 in full on large-v3-turbo (medium hears واللي as والذي). phone_sync PASS s3 -80 ms, s4 -60 ms (s2/s5 passed 19 Dec). s4 in-point 12/24 trims 0.5 s of silent mouth movement.
+- Voice flow-native: pitch medians s2 230 / s3 232 / s4 241 / s5 231 Hz (5% spread, the tightest so far).
+- Reel 19.9 s, -13.2 LUFS; long Arabic cues of s3 and s4 split in two so no line touches the edges; final whisper (large-v3 + turbo) all 22 words in order.
+- Same-topic: 26 Dec 18:00 is Dal ep3 (a booth from an empty floor) -> moved to 6 Jan 18:00; ramadan-tent-corporate takes 25 Dec. Metricool 477033100 + story 477033121, read back, media byte-identical.
+- Credits now: u/3 20, every other account 2 (hook reels batch and Dal used u/2, u/4, u/5 today). New shared plan: flow/PLAN.md + flow/LEDGER.md.
