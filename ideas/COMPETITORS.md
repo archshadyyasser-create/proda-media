@@ -15,8 +15,11 @@ Each run: check at least 3 companies from the list below (rotate, oldest "last c
 | Darb Productions | darbproductions.com | Booths incl. 200 m2+, modular, media production | Own Riyadh workshop (Al Mashael), print house, 3D studio | IG darb.productions, LinkedIn | 2026-12-20 |
 | The Touch | thetouch.sa (Jeddah) | Booths, modular rental stands, exhibition furniture, promoters | "Carpentry and CNC under one roof", 10+ CNC machines | IG thetouchsa, LinkedIn, X @thetouchsaa | 2026-12-20 |
 | LOOKUP / Creative Events | lookupevents.co | Booth design, build and operation, stages, tech | No factory claim | none linked | 2026-12-20 |
-| 3D Ocean Art | 3doceanart.com | Sculptures, light structures, fibreglass (GRP/GRC), creative decor | "Factory in Riyadh", large sculptures | IG 3doceanart, TikTok @3doceanart, Snapchat | 2026-12-20 |
-| Art Creator (مبدع الفن) | artcreator.sa | Sculptures, character and cartoon figures, kiosks, games | Factory in Qatif, Eastern Province, since 2015 | IG/X/TikTok/YouTube artcreator_sa, LinkedIn | 2026-12-20 |
+| 3D Ocean Art | 3doceanart.com | Sculptures, light structures, fibreglass (GRP/GRC), creative decor | "Factory in Riyadh", large sculptures | IG 3doceanart, TikTok @3doceanart, Snapchat | 2026-12-21 |
+| Art Creator (مبدع الفن) | artcreator.sa | Sculptures, character and cartoon figures, kiosks, games | Factory in Qatif, Eastern Province, since 2015 | IG/X/TikTok/YouTube artcreator_sa, LinkedIn | 2026-12-21 |
+| CMT | cmtworlds.com | Booths, sculptures and giant product replicas (foam, fibreglass, steel) | "1,800 m2 factory in Riyadh" (Al Manakh); Dubai head office, Amman | LinkedIn cmtworlds, IG cmt_llc_production | 2026-12-21 |
+| Artistic Formation (التشكيل الفني) | artisticf.com | Fibreglass planters, fountains, custom statues | "Factory", city not stated | none seen | 2026-12-21 |
+| Prolines | prolines.sa | Booths, kiosks, pavilions, furniture and AV rental; mostly a web and branding agency | "We are the factory directly" (image text), no address | IG prolines_ksa, LinkedIn, X | 2026-12-21 |
 | Mentor, New Plann, Shamiekh | mentorksa.com, newplann.com | Booths | not read yet | | |
 
 ## What they do that PRODA does not (20 Dec 2026)
@@ -31,3 +34,9 @@ Each run: check at least 3 companies from the list below (rotate, oldest "last c
 ## Log
 - 2026-12-20: first pass, 9 companies read (above). Not read: newplann.com (fetch failed), mentorksa.com, Shamiekh.
 - 2026-12-20: The Concept (Bahrain): "ذا كونسبت ذ.م.م", office in Al Hidd; site says no branch in Saudi Arabia, Saudi projects built in Al Hidd and trucked over the causeway with field teams per show; get-quote promises a 3D design in 48 hours and a reply within 24 working hours. Shady's idea: offer PRODA as their production partner in KSA (email drafted).
+- 2026-12-21: Art Creator (Qatif): smiley sculpture at Boulevard Riyadh whose digital eyes track people, fibreglass, "7 days" (page dated 12 Jan 2026). Also an animatronics page ("moving sculptures"), a claim of four factories, and camels in stock for immediate delivery. No prices, warranty or repair service on the pages read.
+- 2026-12-21: 3D Ocean Art (Riyadh): three more blog posts on 19 Dec (factory FAQ, foam sculptures in Riyadh, sculpture maker from design to execution), six since 29 Nov. No prices, timelines, warranty or repair service on the pages read.
+- 2026-12-21: CMT (new to this list): sculpture page with an FAQ (outdoor use, copying a product at scale) and a quote form for sculptures. No prices or timelines on that page.
+- 2026-12-21: Artistic Formation (new): blog claims 2 to 6 weeks for custom work, a 10-year manufacturing and 5-year weather warranty, repair of fibreglass products and Ramadan discounts up to 25%. General fibreglass, not sculptures.
+- 2026-12-21: Prolines (new): free-consultation form with a reply within 24 hours; storage and dismantling after the event.
+- 2026-12-21: Not readable: Instagram and TikTok pages of Art Creator, TikTok of 3D Ocean Art (nothing shown without login), mentorksa.com and newplann.com (not opened, access not granted). The Wikipedia page on Shamiekh Holding Group shows no booth or sculpture business; it may be a different company.
