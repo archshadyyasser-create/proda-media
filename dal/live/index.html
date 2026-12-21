@@ -26,8 +26,8 @@ video{display:none}
 <!--
   Dal's face, live: the eyes follow the nearest visitor.
   Everything runs on this computer. No picture is saved, sent or used to identify anyone: it finds the outline box of a person (not the face), uses its position and size, then drops it.
-  Open in Chrome or Edge. First start needs internet (it downloads the detector). Keys: F full screen, D numbers.
-  Add ?auto=1 to the address to start the camera without the button (after the browser has been allowed once).
+  Keys: F full screen, G frame of the face opening, arrows move it (Shift = faster), + and - width, [ and ] height, R reset, D numbers.
+  build.py packs the detector into one page that works without internet: PRODA_Dal_Live.html. Detector: MediaPipe 0.10.21 and EfficientDet-Lite0 (Google, Apache 2.0).
 -->
 <script type="module">
 const CDN='https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.21';
@@ -35,6 +35,7 @@ const MODEL='https://storage.googleapis.com/mediapipe-models/object_detector/eff
 const c=document.getElementById('c'),g=c.getContext('2d'),v=document.getElementById('v'),info=document.getElementById("dalInfo");
 const CREAM='#F6F3ED';
 const NEAR=0.28, FAR=0.22;          // person width as a share of the picture: happy above NEAR (about 1.2 m), normal again below FAR
+const auto=new URLSearchParams(location.search).get('auto');
 let mode='off',det=null,showDbg=false;
 const seen={x:0,y:0,size:0,count:0,t:-1e9};   // x,y from -1 to 1 as the visitor sees the screen
 const face={x:0,y:0,happy:0,sleep:0,blink:0};
@@ -43,25 +44,33 @@ let happy=false,nextBlink=1500,blinkAt=-1e9,idle={x:0,y:0,next:0},greetAt=-1e9,w
 function size(){const d=devicePixelRatio||1;c.width=innerWidth*d;c.height=innerHeight*d}
 addEventListener('resize',size);size();
 
-function rr(x,y,w,h,r){r=Math.max(0,Math.min(r,w/2,h/2));g.beginPath();g.roundRect(x-w/2,y-h/2,w,h,r);g.fill()}
-function eye(x,y,u,open,hap){
+// Sizes come from the animation stills: window 3.1:1, eyes 18% of its width, 28% either side of the middle.
+function eye(x,y,w,h,open,hap,side){
   g.fillStyle=g.strokeStyle=CREAM;
-  const w=u*1.25,h=u*1.45*open;
-  if(hap<.5){const k=1-hap*1.2;rr(x,y,w,Math.max(u*.14,h*k),u*.34)}
-  else{const k=(hap-.5)*2;g.lineWidth=u*.36;g.lineCap='round';g.lineJoin='round';
-    g.beginPath();g.moveTo(x-w*.5,y+u*.42*k);g.quadraticCurveTo(x,y-u*1.0*k,x+w*.5,y+u*.42*k);g.stroke()}
+  if(hap<.5){
+    const hh=Math.max(h*.1,h*open*(1-hap*1.2)),s=Math.min(h*.07,hh*.2)*side,r=Math.min(w,hh)*.2;
+    g.lineWidth=r*2;g.lineJoin='round';           // slightly slanted square with soft corners, mirrored on the other eye
+    g.beginPath();g.moveTo(x-w/2+r,y-hh/2+r-s);g.lineTo(x+w/2-r,y-hh/2+r+s);g.lineTo(x+w/2-r,y+hh/2-r+s);g.lineTo(x-w/2+r,y+hh/2-r-s);g.closePath();g.fill();g.stroke();
+  }else{
+    const k=(hap-.5)*2;g.lineWidth=w*.2;g.lineCap='round';g.lineJoin='round';
+    g.beginPath();g.moveTo(x-w*.55,y+h*.28*k);g.quadraticCurveTo(x,y-h*.78*k,x+w*.55,y+h*.28*k);g.stroke();
+  }
 }
-function mouth(x,y,u,hap){
+function mouth(x,y,w,hap){
   g.fillStyle=g.strokeStyle=CREAM;
-  if(hap<.5){g.lineWidth=u*.15;g.lineCap='round';g.beginPath();g.moveTo(x-u*.4,y);
-    g.quadraticCurveTo(x-u*.2,y+u*.28,x,y);g.quadraticCurveTo(x+u*.2,y+u*.28,x+u*.4,y);g.stroke()}
-  else{const k=(hap-.5)*2;g.beginPath();g.moveTo(x-u*.55,y-u*.1);g.lineTo(x+u*.55,y-u*.1);
-    g.bezierCurveTo(x+u*.55,y+u*.85*k,x-u*.55,y+u*.85*k,x-u*.55,y-u*.1);g.fill()}
+  if(hap<.5){const q=w*.2;g.lineWidth=w*.13;g.lineCap='round';g.beginPath();g.moveTo(x-q*2,y);
+    g.quadraticCurveTo(x-q,y+w*.24,x,y);g.quadraticCurveTo(x+q,y+w*.24,x+q*2,y);g.stroke()}
+  else{const k=(hap-.5)*2,m=w*.42;g.beginPath();g.moveTo(x-m,y-w*.12);g.lineTo(x+m,y-w*.12);
+    g.bezierCurveTo(x+m,y+w*.5*k,x-m,y+w*.5*k,x-m,y-w*.12);g.fill()}
 }
+// Where the face opening is on the TV. Set it on the real statue with the keys; it is remembered on that computer.
+const DEF={x:.5,y:.5,w:.94,r:3.1,guide:false};
+let fit={...DEF};try{Object.assign(fit,JSON.parse(localStorage.getItem('dalFit')||'{}'))}catch{}
+const keep=()=>{try{localStorage.setItem('dalFit',JSON.stringify(fit))}catch{}};
 let last=performance.now();
 function draw(t){
   const dt=Math.min(.05,(t-last)/1000);last=t;
-  const present=t-seen.t<900, away=t-seen.t;
+  const present=t-seen.t<(mode==='mouse'?5000:900), away=t-seen.t;
   if(present&&wasEmpty){greetAt=t;wasEmpty=false}
   if(away>4000)wasEmpty=true;
   if(present){if(seen.size>NEAR)happy=true;else if(seen.size<FAR)happy=false}else happy=false;
@@ -76,16 +85,16 @@ function draw(t){
   if(t>nextBlink){blinkAt=t;nextBlink=t+2200+Math.random()*3200}
   const b=(t-blinkAt)/170,blink=b<1?Math.abs(b*2-1):1;
   const open=Math.max(.08,blink*(1-face.sleep*.9));
-  const W=c.width,H=c.height,u=Math.min(W/9.2,H/5.2);
+  const W=c.width,H=c.height,w=W*fit.w,h=w/fit.r,X=W*fit.x,Y=H*fit.y;
   g.fillStyle='#050403';g.fillRect(0,0,W,H);
-  const bob=greeting?Math.sin((t-greetAt)/1300*Math.PI*4)*u*.18:Math.sin(t/900)*u*.03;
-  const maxX=(W-u*5.6)/2,cx=W/2+face.x*Math.min(maxX,u*1.7),cy=H/2+face.y*u*.75+bob-u*.15;
-  const gap=u*1.75,turn=face.x*.16;
-  eye(cx-gap,cy,u*(1-turn*.6),open,face.happy);
-  eye(cx+gap,cy,u*(1+turn*.6),open,face.happy);
-  mouth(cx+face.x*u*.15,cy+u*.62,u,face.happy);
+  if(fit.guide){g.strokeStyle='#C8A96F';g.lineWidth=Math.max(2,W/400);g.strokeRect(X-w/2,Y-h/2,w,h);g.beginPath();g.moveTo(X,Y-h/2);g.lineTo(X,Y+h/2);g.stroke()}
+  const bob=greeting?Math.sin((t-greetAt)/1300*Math.PI*4)*h*.05:Math.sin(t/900)*h*.01;
+  const cx=X+face.x*w*.11,cy=Y+face.y*h*.10+bob-h*.03,turn=face.x*.12;
+  eye(cx-w*.28,cy,w*.18*(1-turn),h*.58*(1-turn),open,face.happy,1);
+  eye(cx+w*.28,cy,w*.18*(1+turn),h*.58*(1+turn),open,face.happy,-1);
+  mouth(cx+face.x*w*.01,cy+h*.17,w*.17,face.happy);
   if(showDbg)info.textContent=`mode ${mode}\nperson boxes ${present?seen.count:0}\nx ${seen.x.toFixed(2)} y ${seen.y.toFixed(2)}\nsize ${seen.size.toFixed(3)}\nhappy ${face.happy.toFixed(2)} sleep ${face.sleep.toFixed(2)}`;
-  window.__dal={mode,present,x:face.x,happy:face.happy,sleep:face.sleep,count:seen.count};
+  window.__dal={mode,fit:{...fit},present,x:face.x,happy:face.happy,sleep:face.sleep,count:seen.count};
   requestAnimationFrame(draw);
 }
 requestAnimationFrame(draw);
@@ -99,11 +108,13 @@ function look(){
     lastVid=v.currentTime;
     const W=v.videoWidth,H=v.videoHeight,S=Math.min(W,H),x0=(W-S)*cut/2,y0=(H-S)/2,k=S/320,now=performance.now();
     og.drawImage(v,x0,y0,S,S,0,0,320,320);
-    found[cut]=det.detect(o).detections.map(d=>{const q=d.boundingBox;return{x:x0+(q.originX+q.width/2)*k,y:y0+(q.originY+Math.min(q.height,q.width)*.35)*k,w:q.width*k,t:now}});
+    found[cut]=det.detect(o).detections.map(d=>{const q=d.boundingBox;return{x:x0+(q.originX+q.width/2)*k,y:y0+(q.originY+Math.min(q.height,q.width)*.35)*k,w:q.width*k,cutOff:(cut>0&&q.originX<4)||(cut<2&&q.originX+q.width>316),t:now}});
     cut=(cut+1)%3;
     const all=found.flat().filter(d=>now-d.t<700);
     if(all.length){
-      const d=all.reduce((a,b)=>b.w>a.w*1.05?b:a),x=d.x/W,y=d.y/H;
+      // nearest = widest box; boxes cut by the edge of a square count less, and the person he is already looking at counts a little more
+      const score=d=>d.w*(d.cutOff?.6:1)*(Math.abs(-(d.x/W-.5)*2.4-seen.x)<.25?1.2:1);
+      const d=all.reduce((a,b)=>score(b)>score(a)?b:a),x=d.x/W,y=d.y/H;
       seen.x=Math.max(-1,Math.min(1,-(x-.5)*2.4));   // the camera faces the visitor, so left and right swap
       seen.y=Math.max(-1,Math.min(1,(y-.4)*2));
       seen.size=d.w/W;seen.count=all.length;seen.t=now;
@@ -111,23 +122,52 @@ function look(){
   }
   setTimeout(look,30);
 }
-function hide(){document.getElementById('start').remove();document.body.classList.add('live')}
+function hide(){document.getElementById('start')?.remove();document.body.classList.add('live')}
+async function part(id,type){            // files packed into the page by build.py (gzip + base64)
+  const e=document.getElementById(id);if(!e)return null;
+  const raw=Uint8Array.from(atob(e.textContent.trim()),x=>x.charCodeAt(0));
+  const buf=await new Response(new Blob([raw]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+  return type?URL.createObjectURL(new Blob([buf],{type})):new Uint8Array(buf);
+}
+async function loadDetector(){
+  const lib=await part('p-lib','text/javascript');
+  const {ObjectDetector,FilesetResolver}=await import(lib||CDN+'/vision_bundle.mjs');
+  const files=lib?{wasmLoaderPath:await part('p-js','text/javascript'),wasmBinaryPath:await part('p-wasm','application/wasm')}:await FilesetResolver.forVisionTasks(CDN+'/wasm');
+  const model=lib?{modelAssetBuffer:await part('p-model')}:{modelAssetPath:MODEL};
+  det=await ObjectDetector.createFromOptions(files,{baseOptions:model,runningMode:'IMAGE',scoreThreshold:.45,maxResults:8,categoryAllowlist:['person']});
+}
+async function openCamera(){
+  const st=await navigator.mediaDevices.getUserMedia({video:{width:{ideal:1280},height:{ideal:720}},audio:false});
+  st.getVideoTracks()[0].addEventListener('ended',()=>{mode='waiting';retry()});   // camera unplugged: keep the face alive and try again
+  v.srcObject=st;await v.play();seen.t=performance.now()-1000;mode='camera';look();
+  navigator.wakeLock?.request('screen').catch(()=>{});
+}
+function retry(){setTimeout(()=>openCamera().catch(retry),5000)}
 async function startCamera(){
   const b=document.getElementById('cam');b.textContent='...';
   try{
-    const {ObjectDetector,FilesetResolver}=await import(CDN+'/vision_bundle.mjs');
-    const files=await FilesetResolver.forVisionTasks(CDN+'/wasm');
-    det=await ObjectDetector.createFromOptions(files,{baseOptions:{modelAssetPath:MODEL},runningMode:'IMAGE',scoreThreshold:.45,maxResults:8,categoryAllowlist:['person']});
-    v.srcObject=await navigator.mediaDevices.getUserMedia({video:{width:1280,height:720},audio:false});
-    await v.play();seen.t=performance.now()-1000;mode='camera';hide();look();
-  }catch(err){b.textContent='الكاميرا لم تعمل / Camera failed: '+err.name;console.error(err)}
+    if(!det)await loadDetector();
+    await openCamera();hide();
+  }catch(err){b.textContent='الكاميرا لم تعمل / Camera failed: '+err.name;console.error(err);if(auto){hide();mode='waiting';retry()}}
 }
 document.getElementById('cam').onclick=startCamera;
 document.getElementById('mouse').onclick=()=>{mode='mouse';hide();document.body.classList.remove('live')};
 addEventListener('pointermove',e=>{if(mode!=='mouse')return;seen.x=e.clientX/innerWidth*2-1;seen.y=e.clientY/innerHeight*2-1;seen.size=.1;seen.count=1;seen.t=performance.now()});
 addEventListener('pointerdown',()=>{if(mode==='mouse'){seen.size=.3;seen.t=performance.now()}});
-addEventListener('keydown',e=>{if(e.key==='f'||e.key==='F')document.documentElement.requestFullscreen?.();if(e.key==='d'||e.key==='D'){showDbg=!showDbg;info.style.display=showDbg?'block':'none'}});
-if(new URLSearchParams(location.search).get('auto'))startCamera();
+addEventListener('keydown',e=>{
+  const k=e.key.length===1?e.key.toLowerCase():e.key,st=e.shiftKey?.02:.004;let ch=true;
+  if(e.code==='KeyF')document.documentElement.requestFullscreen?.();
+  else if(e.code==='KeyD'){showDbg=!showDbg;info.style.display=showDbg?'block':'none'}
+  else if(e.code==='KeyG')fit.guide=!fit.guide;
+  else if(e.code==='KeyR')fit={...DEF,guide:fit.guide};
+  else if(k==='ArrowLeft')fit.x-=st;else if(k==='ArrowRight')fit.x+=st;
+  else if(k==='ArrowUp')fit.y-=st;else if(k==='ArrowDown')fit.y+=st;
+  else if(k==='+'||k==='=')fit.w=Math.min(1,fit.w+.01);else if(k==='-'||k==='_')fit.w=Math.max(.3,fit.w-.01);
+  else if(e.code==='BracketLeft')fit.r=Math.max(1.6,fit.r-.05);else if(e.code==='BracketRight')fit.r=Math.min(5,fit.r+.05);
+  else ch=false;
+  if(ch){e.preventDefault();keep()}
+});
+if(auto)startCamera();
 </script>
 </body>
 </html>
