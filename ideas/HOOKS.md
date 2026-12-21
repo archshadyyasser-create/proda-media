@@ -42,3 +42,8 @@ Batch 2 failed: the crate was slammed to the ground, the vest logo was wrong ("P
 - If a reel needs music, ask for it inside that clip's Flow prompt so it is born matching the picture, and never reuse the same track on two reels.
 - Listen to every reel end to end before scheduling: no clash between music and on-screen action, no sudden loud jump at the reveal.
 - Vary every new reel: different hook mechanism, location, camera move, time of day, colour mood and sound world from the last three reels. Never two reels in a row with the same structure.
+
+## Lessons 21 Dec (what worked in Flow)
+- Logo: put PRODA LARGE ACROSS THE BACK of the vest and shoot from behind the workers. Chest logos came out with a white D; back logos held the gold D in every frame of the video.
+- Frames mode with an approved Start and End image kept the crate and lantern size steady. Describe the action as one simple forward motion ("hinged panel swings open like a door and never closes again"); a two-man lift made the panel close again mid-shot.
+- Foam hot-wire reveal without people fails: Omni bulges the carving out of the flat block and throws the slabs. Next try needs a worker (back logo) lifting the last offcut away by hand, or a real factory clip.
