@@ -184,3 +184,5 @@ Shady created the account on 16 Dec and approved posting by hand from Claude's b
 - 20 Dec 17:12: hook reels 1-3 re-cut (v2): shared music bed removed, native Flow sound only, levelled. Same slots.
 
 - 21 Dec 15:41: HOOK 4 crate REDONE (v3: verified start/end frames, PRODA back logo checked letter by letter every second, hinged panel, no slam, lantern constant size, native sound) and re-scheduled 24 Dec 21:00 (478455897) + story 21:30 (478455928). HOOK 5 (scale model) stays draft. Foam-cut hook: 2 Flow takes failed QA (head bulged out of the block, slabs flew/collapsed) - not scheduled.
+
+- 21 Dec 15:56: Shady dropped the AI hook-reel idea ("feels too fake"). ALL hook reels 1-5 and their stories are DRAFT in Metricool (21, 22, 24, 26 Dec slots freed). Do not reschedule them. Future hooks only from real footage Shady sends.
