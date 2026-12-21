@@ -218,271 +218,6 @@
       "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-22 -> 2026-12-24, 18:00. | 19 Dec 04:12 scheduled run: started (look A, slot 24 Dec 18:00). | Scheduled 19 Dec (dawn run). Metricool 475376612 (IG/TT/YT 24 Dec 18:00), story 475376331 (18:30). No LinkedIn (24 Dec already has one). Look A. Shots: s2 s3 s4 (arch u/1), s1 hook take 3 + s5 (info u/0). Reel lama/auto/out/brief-checklist/."
     },
     {
-      "n": 11,
-      "slug": "ramadan-tent-corporate",
-      "pillar": "رمضان",
-      "title_ar": "غبقة شركتك علينا",
-      "title_en": "Your company ghabga, set up by us",
-      "status": "in_progress",
-      "shots": [
-        {
-          "sec": 4,
-          "mode": "sfx",
-          "scene": "an office courtyard at night with a large white tent, dark inside",
-          "action": "the tent lights switch on revealing a lantern-lit majlis inside",
-          "line_ar": null,
-          "sub_en": null
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama inside the Ramadan tent with majlis seating",
-          "action": "Lama speaks to camera",
-          "line_ar": "خيمة رمضان داخل مقر شركتك",
-          "sub_en": "A Ramadan tent inside your headquarters"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama beside lanterns, carpets and a hospitality table",
-          "action": "Lama gestures and speaks",
-          "line_ar": "جلسات، فوانيس، سجاد، وضيافة",
-          "sub_en": "Seating, lanterns, carpets and hospitality"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "employees gathering in the tent, Lama in foreground",
-          "action": "Lama speaks",
-          "line_ar": "للإفطار، السحور، أو الغبقة",
-          "sub_en": "For iftar, suhoor or ghabga"
-        },
-        {
-          "sec": 4,
-          "mode": "sync",
-          "scene": "medium close shot of Lama in the tent",
-          "action": "Lama smiles and speaks",
-          "line_ar": "جاهزة على يومك… من مصنعنا ومخزوننا",
-          "sub_en": "Ready on your day, from our factory and stock"
-        }
-      ],
-      "slot": "2026-12-25",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-10 -> 2027-01-06, 18:00. | 20 Dec: slot 6 Jan -> 25 Dec (swapped with sketch-to-3d for the same-topic rule; 24-26 Dec have no tent/ghabga post; the 30 Dec tent post is 5 days later). | 20 Dec 20:15: look G frames made (free, u/3 project cffdeb33-cbc2-4859-85a4-1b7da19a48ca), saved in IndexedDB lama_frames: T25_hook (white marquee in a night office courtyard, dark inside), T25_f2 (majlis + lanterns, waist up), T25_f3 (hospitality table with dallahs and dates), T25_f4 (employees on the majlis behind her), T25_f5 (chest-up at the tent entrance, courtyard behind). Four different backgrounds so no jump cut (RUNBOOK 3b). Preview: lama/auto/out/ramadan-tent-corporate/shots/frames_preview.jpg. NO clip yet: u/3 had 5 credits, not 20 (another task spent 15 after 17:05). All 5 clips still to make. Check: T25_f4 has the same pose and angle as T25_f2 (only the people behind differ); s3 sits between them so it is not a jump cut, but if s3 gets dropped, remake f4 from a lower side angle first. | 21 Dec 04:22 run: only u/3 had credits (50; u/0, u/2, u/4, u/5 below 12; u/1 belongs to Family Night). Made s2, s3, s5 (45 cr). PASS: shots/s2r.mp4 = s2 with 5 silent mouth-opening frames removed (use s2r, not s2; in 0, lips closed on frames 0-5, voice from 0.56 s to about 3.0 s, blink 3.4-3.8 s, so cut at or before 3.33 s); phone_sync -60 ms; pitch 239 Hz. PASS: shots/s5.mp4 (in 3/24, voice 0.46-3.45 s, blink 3.7-4.5 s; a cut before the blink leaves only about 0.2 s of hold, so keep the blink inside the shot and cut at 4.6 s or later, eyes open); phone_sync -40 ms; pitch 209 Hz. Words of both 1.0 on medium, large-v3-turbo and large-v3. REJECTED: s3 take 1 (speech starts on frame 1 with the mouth already moving, so no clean cut; flat voice 200 Hz, 17% under s2; similarity 0.70-0.72). Words were right. STILL TO MAKE (about 42 cr): s3 retake 5 s from T25_f3b, s4 5 s from T25_f4b, hook 4 s with Start = T25_hook and End = T25_hook_lit (same camera, dark then lit). All four frames are already uploaded in u/2 project cbd7eec8-58db-4882-a0e3-343b8b3fbf47 and are in IndexedDB. Aim for pitch 210-235 Hz on s3 and s4. s3 line in the prompt: «جَلْسات، فَوانيس، سِجّاد، وضِيافَة»; add: She stands still with closed lips for half a second, then speaks in a lively, inviting tone. s4 line: «لِلإفْطار، السُّحور، أو الغَبْقَة». Use the same prompt text as s2 (LOG 21 Dec). Endcard is rendered: endcard.mp4. Same-topic check done 21 Dec: 25 Dec 18:00 is free, no tent or ghabga post on 24-26 Dec (nearest 22 and 30 Dec). | 21 Dec 15:20 run B (/u/2, 42 cr): ONLY s3 IS MISSING. s1 hook PASS (dark tent, lights on at 1.0 s, camera locked). s4 PASS as shots/s4r.mp4 (5 silent mouth-opening frames removed; words 1.0 on 3 models; phone_sync -80 ms; pitch 240 Hz; hold 0.45 s to the cut at 3.7 s). s3 take 2 REJECTED only for the voice: words and sync right (phone_sync -60 ms, lag 0) but flat 201 Hz (p10-p90 176-216), 17% under s2 and s4, same fault as take 1. TO FINISH: 1) one new s3 take, 15 cr, 5 s, Start = T25_f3b (already uploaded in u/2 project cbd7eec8, u/3 project cffdeb33, and in IndexedDB); prompt in LOG 21 Dec 15:20; needs pitch about 215-265 Hz; 2) save as shots/s3.mp4 (cut the silent mouth opening like s4r if needed), set its in/len/cue in make.py; 3) python3 make.py && build_reel.py spec.json PRODA_Lama_ramadan-tent-corporate.mp4; 4) final QA, then schedule 25 Dec 18:00 / story 18:30. Endcard, cover, story, subtitles, music and all other cuts are done and checked in a test cut (-13.7 LUFS). No LinkedIn post (25 Dec 11:00 is taken). s4 to s5 pitch gap is 12.6%, at the limit: if credits are left, a new s5 at about 225 Hz is better.",
-      "look": "G"
-    },
-    {
-      "n": 14,
-      "slug": "ramadan-photo-spot",
-      "pillar": "رمضان",
-      "title_ar": "ركن تصوير = إعلان مجاني",
-      "title_en": "A photo spot is free advertising",
-      "status": "prepped",
-      "shots": [
-        {
-          "sec": 4,
-          "mode": "sfx",
-          "scene": "a Ramadan photo spot with a lantern arch in a mall",
-          "action": "phone camera flashes go off as visitors take selfies, soft shutter sounds",
-          "line_ar": null,
-          "sub_en": null
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama standing at the lantern-arch photo spot",
-          "action": "Lama speaks to camera",
-          "line_ar": "كل صورة هنا… إعلان مجاني لمكانك",
-          "sub_en": "Every photo here is free advertising for you"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama beside a crescent photo frame with visitors posing",
-          "action": "Lama gestures and speaks",
-          "line_ar": "ركن تصوير رمضاني بهوية مكانك",
-          "sub_en": "A Ramadan photo spot in your own identity"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama at a cafe entrance with a small lantern photo corner",
-          "action": "Lama speaks",
-          "line_ar": "للمول، المطعم، أو المحل",
-          "sub_en": "For malls, restaurants or shops"
-        },
-        {
-          "sec": 4,
-          "mode": "sync",
-          "scene": "medium close shot of Lama at the photo spot",
-          "action": "Lama smiles and speaks",
-          "line_ar": "نصممه ونركّبه قبل رمضان",
-          "sub_en": "Designed and installed before Ramadan"
-        }
-      ],
-      "slot": "2026-12-27",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-25 -> 2026-12-27, 18:00. | 21 Dec 04:45: look G frames made (free) and looked at full size, saved in IndexedDB as P27_hook, P27_f2, P27_f3, P27_f4, P27_f5 and in u/2 project cbd7eec8-58db-4882-a0e3-343b8b3fbf47. Hook: teal and gold arch in a mall, family on the bench, three phones in front (a dark shopfront at the far left edge has a blurred letter fragment: zoom in 3-4% or keep it out of the crop). f2 waist-up at the arch, f3 gold crescent in a hotel lobby, f4 cafe entrance with a wooden arch, f5 same arch from the side. No clips yet. Preview: lama/auto/out/ramadan-photo-spot/shots/frames_preview.jpg.",
-      "look": "G"
-    },
-    {
-      "n": 4,
-      "slug": "booth-timeline",
-      "pillar": "معارض",
-      "title_ar": "كم ياخذ تنفيذ الجناح؟",
-      "title_en": "How long does a booth take?",
-      "status": "todo",
-      "shots": [
-        {
-          "sec": 4,
-          "mode": "sfx",
-          "scene": "an empty exhibition hall floor with a taped outline",
-          "action": "fast time-lapse: a booth assembles itself on the outline, crew moving quickly",
-          "line_ar": null,
-          "sub_en": null
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "design studio, Lama at a screen showing a 3D booth render",
-          "action": "Lama turns from the screen and speaks",
-          "line_ar": "نبدأ بالتصميم… وتعتمده قبل أي تنفيذ",
-          "sub_en": "We start with the design, you approve it first"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "PRODA factory floor, CNC and carpentry behind Lama",
-          "action": "Lama walks one step forward and speaks",
-          "line_ar": "بعدها التصنيع في مصنعنا بالرياض",
-          "sub_en": "Then fabrication in our Riyadh factory"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "exhibition hall, crew installing booth panels behind Lama",
-          "action": "Lama gestures to the crew and speaks",
-          "line_ar": "والتركيب في موقعك على نفس المقاسات",
-          "sub_en": "And installation on site, to the same measurements"
-        },
-        {
-          "sec": 6,
-          "mode": "sync",
-          "scene": "Lama in front of a finished small activation booth",
-          "action": "Lama speaks with a proud smile",
-          "line_ar": "أسرع جناح سويناه: ٢٤ ساعة تصنيع و٩ ساعات تركيب",
-          "sub_en": "Our fastest: 24 hours to build, 9 hours to install"
-        }
-      ],
-      "slot": "2026-12-28",
-      "note": "Moved 18->24 Dec on 15 Dec: booth-3-mistakes took 18 Dec; 24 Dec has no booth post on D-1/D/D+1. | Calendar rebuilt 16 Dec (Shady): slot 2026-12-24 -> 2026-12-28, 18:00.",
-      "look": "E"
-    },
-    {
-      "n": 15,
-      "slug": "foam-vs-fiberglass",
-      "pillar": "مجسمات",
-      "title_ar": "فوم ولا فايبر؟",
-      "title_en": "Foam or fiberglass?",
-      "status": "todo",
-      "shots": [
-        {
-          "sec": 4,
-          "mode": "sfx",
-          "scene": "two sculptures side by side in the factory, one white foam, one glossy fiberglass",
-          "action": "a hand knocks on each: a soft dull tap, then a hard solid knock",
-          "line_ar": null,
-          "sub_en": null
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama holding a light white foam piece easily in one hand",
-          "action": "Lama lifts it and speaks",
-          "line_ar": "الفوم خفيف وسريع… للداخل والفعاليات القصيرة",
-          "sub_en": "Foam is light and fast, for indoor and short events"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama beside a glossy fiberglass sculpture outdoors in sunlight",
-          "action": "Lama speaks",
-          "line_ar": "الفايبر أقوى… ويعيش برّا تحت الشمس",
-          "sub_en": "Fiberglass is stronger and lives outdoors in the sun"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "factory, Lama beside a sculpture with a foam core being coated",
-          "action": "Lama speaks",
-          "line_ar": "وكثير نجمعهم: قلب فوم وطبقة فايبر",
-          "sub_en": "Often we combine them: foam core, fiberglass shell"
-        },
-        {
-          "sec": 4,
-          "mode": "sync",
-          "scene": "medium close shot of Lama in the factory",
-          "action": "Lama smiles and speaks",
-          "line_ar": "قول لنا وين ومتى… ونختار لك الأنسب",
-          "sub_en": "Tell us where and when, we pick the right one"
-        }
-      ],
-      "slot": "2026-12-30",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-26 -> 2026-12-30, 18:00.",
-      "look": "C"
-    },
-    {
-      "n": 16,
-      "slug": "install-night",
-      "pillar": "معارض",
-      "title_ar": "ليلة التركيب",
-      "title_en": "Install night",
-      "status": "todo",
-      "shots": [
-        {
-          "sec": 4,
-          "mode": "sfx",
-          "scene": "empty exhibition hall at night",
-          "action": "time-lapse: crew and lifts build a booth overnight, lights coming on",
-          "line_ar": null,
-          "sub_en": null
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama in the hall at night with crew working behind",
-          "action": "Lama speaks to camera",
-          "line_ar": "الليلة اللي قبل الافتتاح… هنا يبدأ شغلنا",
-          "sub_en": "The night before opening is when we get to work"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama by a truck at a loading dock unloading booth parts",
-          "action": "Lama speaks",
-          "line_ar": "القطع جاية جاهزة من المصنع",
-          "sub_en": "Every piece arrives ready from the factory"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama in the booth as lighting turns on",
-          "action": "Lama looks around and speaks",
-          "line_ar": "نركّب، نوصل الإضاءة، ونراجع كل تفصيلة",
-          "sub_en": "We install, wire the lights and check every detail"
-        },
-        {
-          "sec": 4,
-          "mode": "sync",
-          "scene": "morning, the finished booth with first visitors, Lama in front",
-          "action": "Lama smiles and speaks",
-          "line_ar": "والصبح… جناحك جاهز لزواره",
-          "sub_en": "By morning, your booth is ready for visitors"
-        }
-      ],
-      "slot": "2026-12-31",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-27 -> 2026-12-31, 18:00.",
-      "look": "A"
-    },
-    {
       "n": 18,
       "slug": "proda-architects",
       "pillar": "تشطيبات",
@@ -536,57 +271,57 @@
       "look": "B"
     },
     {
-      "n": 20,
-      "slug": "opening-giant",
-      "pillar": "مجسمات",
-      "title_ar": "افتتاحك يحتاج شي يوقف الناس",
-      "title_en": "Your opening needs something that stops people",
-      "status": "todo",
+      "n": 11,
+      "slug": "ramadan-tent-corporate",
+      "pillar": "رمضان",
+      "title_ar": "غبقة شركتك علينا",
+      "title_en": "Your company ghabga, set up by us",
+      "status": "in_progress",
       "shots": [
         {
           "sec": 4,
           "mode": "sfx",
-          "scene": "a shop front on opening day with a crowd",
-          "action": "a giant sculpture drops from the sky in front of the shop with a dust burst, the crowd turns",
+          "scene": "an office courtyard at night with a large white tent, dark inside",
+          "action": "the tent lights switch on revealing a lantern-lit majlis inside",
           "line_ar": null,
           "sub_en": null
         },
         {
           "sec": 5,
           "mode": "sync",
-          "scene": "Lama in front of the shop on opening day",
+          "scene": "Lama inside the Ramadan tent with majlis seating",
           "action": "Lama speaks to camera",
-          "line_ar": "افتتاحك يحتاج شي يوقف الناس",
-          "sub_en": "Your opening needs something that stops people"
+          "line_ar": "خيمة رمضان داخل مقر شركتك",
+          "sub_en": "A Ramadan tent inside your headquarters"
         },
         {
           "sec": 5,
           "mode": "sync",
-          "scene": "factory, Lama beside a giant sculpture in brand colours",
+          "scene": "Lama beside lanterns, carpets and a hospitality table",
+          "action": "Lama gestures and speaks",
+          "line_ar": "جلسات، فوانيس، سجاد، وضيافة",
+          "sub_en": "Seating, lanterns, carpets and hospitality"
+        },
+        {
+          "sec": 5,
+          "mode": "sync",
+          "scene": "employees gathering in the tent, Lama in foreground",
           "action": "Lama speaks",
-          "line_ar": "مجسم عملاق بهوية محلك",
-          "sub_en": "A giant sculpture in your brand"
-        },
-        {
-          "sec": 5,
-          "mode": "sync",
-          "scene": "Lama in a mall beside a very tall chair sculpture",
-          "action": "Lama looks up and speaks",
-          "line_ar": "سوّينا كرسي بطول ٧ أمتار لافتتاح مول",
-          "sub_en": "We made a 7-meter chair for a mall opening"
+          "line_ar": "للإفطار، السحور، أو الغبقة",
+          "sub_en": "For iftar, suhoor or ghabga"
         },
         {
           "sec": 4,
           "mode": "sync",
-          "scene": "medium close shot of Lama with the crowd taking photos",
+          "scene": "medium close shot of Lama in the tent",
           "action": "Lama smiles and speaks",
-          "line_ar": "خلّ افتتاحك يتصور… ويتشارك",
-          "sub_en": "Make your opening the one everyone shares"
+          "line_ar": "جاهزة على يومك… من مصنعنا ومخزوننا",
+          "sub_en": "Ready on your day, from our factory and stock"
         }
       ],
       "slot": "2027-01-03",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-29 -> 2027-01-03, 18:00.",
-      "look": "D"
+      "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-10 -> 2027-01-06, 18:00. | 20 Dec: slot 6 Jan -> 25 Dec (swapped with sketch-to-3d for the same-topic rule; 24-26 Dec have no tent/ghabga post; the 30 Dec tent post is 5 days later). | 20 Dec 20:15: look G frames made (free, u/3 project cffdeb33-cbc2-4859-85a4-1b7da19a48ca), saved in IndexedDB lama_frames: T25_hook (white marquee in a night office courtyard, dark inside), T25_f2 (majlis + lanterns, waist up), T25_f3 (hospitality table with dallahs and dates), T25_f4 (employees on the majlis behind her), T25_f5 (chest-up at the tent entrance, courtyard behind). Four different backgrounds so no jump cut (RUNBOOK 3b). Preview: lama/auto/out/ramadan-tent-corporate/shots/frames_preview.jpg. NO clip yet: u/3 had 5 credits, not 20 (another task spent 15 after 17:05). All 5 clips still to make. Check: T25_f4 has the same pose and angle as T25_f2 (only the people behind differ); s3 sits between them so it is not a jump cut, but if s3 gets dropped, remake f4 from a lower side angle first. | 21 Dec 04:22 run: only u/3 had credits (50; u/0, u/2, u/4, u/5 below 12; u/1 belongs to Family Night). Made s2, s3, s5 (45 cr). PASS: shots/s2r.mp4 = s2 with 5 silent mouth-opening frames removed (use s2r, not s2; in 0, lips closed on frames 0-5, voice from 0.56 s to about 3.0 s, blink 3.4-3.8 s, so cut at or before 3.33 s); phone_sync -60 ms; pitch 239 Hz. PASS: shots/s5.mp4 (in 3/24, voice 0.46-3.45 s, blink 3.7-4.5 s; a cut before the blink leaves only about 0.2 s of hold, so keep the blink inside the shot and cut at 4.6 s or later, eyes open); phone_sync -40 ms; pitch 209 Hz. Words of both 1.0 on medium, large-v3-turbo and large-v3. REJECTED: s3 take 1 (speech starts on frame 1 with the mouth already moving, so no clean cut; flat voice 200 Hz, 17% under s2; similarity 0.70-0.72). Words were right. STILL TO MAKE (about 42 cr): s3 retake 5 s from T25_f3b, s4 5 s from T25_f4b, hook 4 s with Start = T25_hook and End = T25_hook_lit (same camera, dark then lit). All four frames are already uploaded in u/2 project cbd7eec8-58db-4882-a0e3-343b8b3fbf47 and are in IndexedDB. Aim for pitch 210-235 Hz on s3 and s4. s3 line in the prompt: «جَلْسات، فَوانيس، سِجّاد، وضِيافَة»; add: She stands still with closed lips for half a second, then speaks in a lively, inviting tone. s4 line: «لِلإفْطار، السُّحور، أو الغَبْقَة». Use the same prompt text as s2 (LOG 21 Dec). Endcard is rendered: endcard.mp4. Same-topic check done 21 Dec: 25 Dec 18:00 is free, no tent or ghabga post on 24-26 Dec (nearest 22 and 30 Dec). | 21 Dec 15:20 run B (/u/2, 42 cr): ONLY s3 IS MISSING. s1 hook PASS (dark tent, lights on at 1.0 s, camera locked). s4 PASS as shots/s4r.mp4 (5 silent mouth-opening frames removed; words 1.0 on 3 models; phone_sync -80 ms; pitch 240 Hz; hold 0.45 s to the cut at 3.7 s). s3 take 2 REJECTED only for the voice: words and sync right (phone_sync -60 ms, lag 0) but flat 201 Hz (p10-p90 176-216), 17% under s2 and s4, same fault as take 1. TO FINISH: 1) one new s3 take, 15 cr, 5 s, Start = T25_f3b (already uploaded in u/2 project cbd7eec8, u/3 project cffdeb33, and in IndexedDB); prompt in LOG 21 Dec 15:20; needs pitch about 215-265 Hz; 2) save as shots/s3.mp4 (cut the silent mouth opening like s4r if needed), set its in/len/cue in make.py; 3) python3 make.py && build_reel.py spec.json PRODA_Lama_ramadan-tent-corporate.mp4; 4) final QA, then schedule 25 Dec 18:00 / story 18:30. Endcard, cover, story, subtitles, music and all other cuts are done and checked in a test cut (-13.7 LUFS). No LinkedIn post (25 Dec 11:00 is taken). s4 to s5 pitch gap is 12.6%, at the limit: if credits are left, a new s5 at about 225 Hz is better. | 21 Dec: slot 2026-12-25 -> 2027-01-03, 18:00, because Shady approved real-footage factory reels on 25, 27, 28, 30, 31 Dec.",
+      "look": "G"
     },
     {
       "n": 8,
@@ -695,57 +430,57 @@
       "look": "B"
     },
     {
-      "n": 19,
-      "slug": "gov-stage-founding",
-      "pillar": "يوم التأسيس",
-      "title_ar": "منصة احتفال تليق بجهتك",
-      "title_en": "A celebration stage worthy of your entity",
-      "status": "todo",
+      "n": 14,
+      "slug": "ramadan-photo-spot",
+      "pillar": "رمضان",
+      "title_ar": "ركن تصوير = إعلان مجاني",
+      "title_en": "A photo spot is free advertising",
+      "status": "prepped",
       "shots": [
         {
           "sec": 4,
           "mode": "sfx",
-          "scene": "a dark formal event hall with a stage",
-          "action": "stage lights sweep on and an LED wall glows with an abstract heritage pattern, no text",
+          "scene": "a Ramadan photo spot with a lantern arch in a mall",
+          "action": "phone camera flashes go off as visitors take selfies, soft shutter sounds",
           "line_ar": null,
           "sub_en": null
         },
         {
           "sec": 5,
           "mode": "sync",
-          "scene": "Lama on the formal stage",
+          "scene": "Lama standing at the lantern-arch photo spot",
           "action": "Lama speaks to camera",
-          "line_ar": "منصة احتفال تليق بجهتك",
-          "sub_en": "A celebration stage worthy of your entity"
+          "line_ar": "كل صورة هنا… إعلان مجاني لمكانك",
+          "sub_en": "Every photo here is free advertising for you"
         },
         {
           "sec": 5,
           "mode": "sync",
-          "scene": "Lama beside a heritage backdrop with carved patterns",
+          "scene": "Lama beside a crescent photo frame with visitors posing",
           "action": "Lama gestures and speaks",
-          "line_ar": "خلفية تراثية، إضاءة، وصوت",
-          "sub_en": "Heritage backdrop, lighting and sound"
+          "line_ar": "ركن تصوير رمضاني بهوية مكانك",
+          "sub_en": "A Ramadan photo spot in your own identity"
         },
         {
           "sec": 5,
           "mode": "sync",
-          "scene": "Lama in the hall with guests seated",
+          "scene": "Lama at a cafe entrance with a small lantern photo corner",
           "action": "Lama speaks",
-          "line_ar": "بما يتوافق مع الهوية الرسمية ليوم التأسيس",
-          "sub_en": "In line with the official Founding Day identity"
+          "line_ar": "للمول، المطعم، أو المحل",
+          "sub_en": "For malls, restaurants or shops"
         },
         {
           "sec": 4,
           "mode": "sync",
-          "scene": "medium close shot of Lama by the stage",
+          "scene": "medium close shot of Lama at the photo spot",
           "action": "Lama smiles and speaks",
-          "line_ar": "تصميم وتنفيذ برودا",
-          "sub_en": "Designed and delivered by PRODA"
+          "line_ar": "نصممه ونركّبه قبل رمضان",
+          "sub_en": "Designed and installed before Ramadan"
         }
       ],
       "slot": "2027-01-07",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-31 -> 2027-01-07, 18:00.",
-      "look": "F"
+      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-25 -> 2026-12-27, 18:00. | 21 Dec 04:45: look G frames made (free) and looked at full size, saved in IndexedDB as P27_hook, P27_f2, P27_f3, P27_f4, P27_f5 and in u/2 project cbd7eec8-58db-4882-a0e3-343b8b3fbf47. Hook: teal and gold arch in a mall, family on the bench, three phones in front (a dark shopfront at the far left edge has a blurred letter fragment: zoom in 3-4% or keep it out of the crop). f2 waist-up at the arch, f3 gold crescent in a hotel lobby, f4 cafe entrance with a wooden arch, f5 same arch from the side. No clips yet. Preview: lama/auto/out/ramadan-photo-spot/shots/frames_preview.jpg. | 21 Dec: slot 2026-12-27 -> 2027-01-07, 18:00, because Shady approved real-footage factory reels on 25, 27, 28, 30, 31 Dec.",
+      "look": "G"
     },
     {
       "n": 5,
@@ -1116,6 +851,271 @@
       "slot": "2027-01-18",
       "note": "Approved by Shady 17 Dec 2026 as part of the Europe nights campaign. Slot: Mon 18 Jan 2027, 18:00. SHOW SHADY THE REEL BEFORE IT IS SCHEDULED. European nights start Tue 19 Jan (Riyadh time); check the dates again 3 days before (ideas/2026-12-17_europe-nights.md). Never show or say a competition name, club, logo, trophy, shirts, crests or flags: the screen shows only a plain green pitch with white lines. Caption: add \"ترخيص عرض المباريات للجمهور على صاحب المكان\". Look E (navy).",
       "look": "E"
+    },
+    {
+      "n": 19,
+      "slug": "gov-stage-founding",
+      "pillar": "يوم التأسيس",
+      "title_ar": "منصة احتفال تليق بجهتك",
+      "title_en": "A celebration stage worthy of your entity",
+      "status": "todo",
+      "shots": [
+        {
+          "sec": 4,
+          "mode": "sfx",
+          "scene": "a dark formal event hall with a stage",
+          "action": "stage lights sweep on and an LED wall glows with an abstract heritage pattern, no text",
+          "line_ar": null,
+          "sub_en": null
+        },
+        {
+          "sec": 5,
+          "mode": "sync",
+          "scene": "Lama on the formal stage",
+          "action": "Lama speaks to camera",
+          "line_ar": "منصة احتفال تليق بجهتك",
+          "sub_en": "A celebration stage worthy of your entity"
+        },
+        {
+          "sec": 5,
+          "mode": "sync",
+          "scene": "Lama beside a heritage backdrop with carved patterns",
+          "action": "Lama gestures and speaks",
+          "line_ar": "خلفية تراثية، إضاءة، وصوت",
+          "sub_en": "Heritage backdrop, lighting and sound"
+        },
+        {
+          "sec": 5,
+          "mode": "sync",
+          "scene": "Lama in the hall with guests seated",
+          "action": "Lama speaks",
+          "line_ar": "بما يتوافق مع الهوية الرسمية ليوم التأسيس",
+          "sub_en": "In line with the official Founding Day identity"
+        },
+        {
+          "sec": 4,
+          "mode": "sync",
+          "scene": "medium close shot of Lama by the stage",
+          "action": "Lama smiles and speaks",
+          "line_ar": "تصميم وتنفيذ برودا",
+          "sub_en": "Designed and delivered by PRODA"
+        }
+      ],
+      "slot": "2027-01-20",
+      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-31 -> 2027-01-07, 18:00. | 21 Dec: slot 2027-01-07 -> 2027-01-20, 18:00, because Shady approved real-footage factory reels on 25, 27, 28, 30, 31 Dec.",
+      "look": "F"
+    },
+    {
+      "n": 20,
+      "slug": "opening-giant",
+      "pillar": "مجسمات",
+      "title_ar": "افتتاحك يحتاج شي يوقف الناس",
+      "title_en": "Your opening needs something that stops people",
+      "status": "todo",
+      "shots": [
+        {
+          "sec": 4,
+          "mode": "sfx",
+          "scene": "a shop front on opening day with a crowd",
+          "action": "a giant sculpture drops from the sky in front of the shop with a dust burst, the crowd turns",
+          "line_ar": null,
+          "sub_en": null
+        },
+        {
+          "sec": 5,
+          "mode": "sync",
+          "scene": "Lama in front of the shop on opening day",
+          "action": "Lama speaks to camera",
+          "line_ar": "افتتاحك يحتاج شي يوقف الناس",
+          "sub_en": "Your opening needs something that stops people"
+        },
+        {
+          "sec": 5,
+          "mode": "sync",
+          "scene": "factory, Lama beside a giant sculpture in brand colours",
+          "action": "Lama speaks",
+          "line_ar": "مجسم عملاق بهوية محلك",
+          "sub_en": "A giant sculpture in your brand"
+        },
+        {
+          "sec": 5,
+          "mode": "sync",
+          "scene": "Lama in a mall beside a very tall chair sculpture",
+          "action": "Lama looks up and speaks",
+          "line_ar": "سوّينا كرسي بطول ٧ أمتار لافتتاح مول",
+          "sub_en": "We made a 7-meter chair for a mall opening"
+        },
+        {
+          "sec": 4,
+          "mode": "sync",
+          "scene": "medium close shot of Lama with the crowd taking photos",
+          "action": "Lama smiles and speaks",
+          "line_ar": "خلّ افتتاحك يتصور… ويتشارك",
+          "sub_en": "Make your opening the one everyone shares"
+        }
+      ],
+      "slot": "2027-01-21",
+      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-29 -> 2027-01-03, 18:00. | 21 Dec: slot 2027-01-03 -> 2027-01-21, 18:00, because Shady approved real-footage factory reels on 25, 27, 28, 30, 31 Dec.",
+      "look": "D"
+    },
+    {
+      "n": 4,
+      "slug": "booth-timeline",
+      "pillar": "معارض",
+      "title_ar": "كم ياخذ تنفيذ الجناح؟",
+      "title_en": "How long does a booth take?",
+      "status": "todo",
+      "shots": [
+        {
+          "sec": 4,
+          "mode": "sfx",
+          "scene": "an empty exhibition hall floor with a taped outline",
+          "action": "fast time-lapse: a booth assembles itself on the outline, crew moving quickly",
+          "line_ar": null,
+          "sub_en": null
+        },
+        {
+          "sec": 5,
+          "mode": "sync",
+          "scene": "design studio, Lama at a screen showing a 3D booth render",
+          "action": "Lama turns from the screen and speaks",
+          "line_ar": "نبدأ بالتصميم… وتعتمده قبل أي تنفيذ",
+          "sub_en": "We start with the design, you approve it first"
+        },
+        {
+          "sec": 5,
+          "mode": "sync",
+          "scene": "PRODA factory floor, CNC and carpentry behind Lama",
+          "action": "Lama walks one step forward and speaks",
+          "line_ar": "بعدها التصنيع في مصنعنا بالرياض",
+          "sub_en": "Then fabrication in our Riyadh factory"
+        },
+        {
+          "sec": 5,
+          "mode": "sync",
+          "scene": "exhibition hall, crew installing booth panels behind Lama",
+          "action": "Lama gestures to the crew and speaks",
+          "line_ar": "والتركيب في موقعك على نفس المقاسات",
+          "sub_en": "And installation on site, to the same measurements"
+        },
+        {
+          "sec": 6,
+          "mode": "sync",
+          "scene": "Lama in front of a finished small activation booth",
+          "action": "Lama speaks with a proud smile",
+          "line_ar": "أسرع جناح سويناه: ٢٤ ساعة تصنيع و٩ ساعات تركيب",
+          "sub_en": "Our fastest: 24 hours to build, 9 hours to install"
+        }
+      ],
+      "slot": "2027-01-24",
+      "note": "Moved 18->24 Dec on 15 Dec: booth-3-mistakes took 18 Dec; 24 Dec has no booth post on D-1/D/D+1. | Calendar rebuilt 16 Dec (Shady): slot 2026-12-24 -> 2026-12-28, 18:00. | 21 Dec: slot 2026-12-28 -> 2027-01-24, 18:00, because Shady approved real-footage factory reels on 25, 27, 28, 30, 31 Dec.",
+      "look": "E"
+    },
+    {
+      "n": 15,
+      "slug": "foam-vs-fiberglass",
+      "pillar": "مجسمات",
+      "title_ar": "فوم ولا فايبر؟",
+      "title_en": "Foam or fiberglass?",
+      "status": "todo",
+      "shots": [
+        {
+          "sec": 4,
+          "mode": "sfx",
+          "scene": "two sculptures side by side in the factory, one white foam, one glossy fiberglass",
+          "action": "a hand knocks on each: a soft dull tap, then a hard solid knock",
+          "line_ar": null,
+          "sub_en": null
+        },
+        {
+          "sec": 5,
+          "mode": "sync",
+          "scene": "Lama holding a light white foam piece easily in one hand",
+          "action": "Lama lifts it and speaks",
+          "line_ar": "الفوم خفيف وسريع… للداخل والفعاليات القصيرة",
+          "sub_en": "Foam is light and fast, for indoor and short events"
+        },
+        {
+          "sec": 5,
+          "mode": "sync",
+          "scene": "Lama beside a glossy fiberglass sculpture outdoors in sunlight",
+          "action": "Lama speaks",
+          "line_ar": "الفايبر أقوى… ويعيش برّا تحت الشمس",
+          "sub_en": "Fiberglass is stronger and lives outdoors in the sun"
+        },
+        {
+          "sec": 5,
+          "mode": "sync",
+          "scene": "factory, Lama beside a sculpture with a foam core being coated",
+          "action": "Lama speaks",
+          "line_ar": "وكثير نجمعهم: قلب فوم وطبقة فايبر",
+          "sub_en": "Often we combine them: foam core, fiberglass shell"
+        },
+        {
+          "sec": 4,
+          "mode": "sync",
+          "scene": "medium close shot of Lama in the factory",
+          "action": "Lama smiles and speaks",
+          "line_ar": "قول لنا وين ومتى… ونختار لك الأنسب",
+          "sub_en": "Tell us where and when, we pick the right one"
+        }
+      ],
+      "slot": "2027-01-26",
+      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-26 -> 2026-12-30, 18:00. | 21 Dec: slot 2026-12-30 -> 2027-01-26, 18:00, because Shady approved real-footage factory reels on 25, 27, 28, 30, 31 Dec.",
+      "look": "C"
+    },
+    {
+      "n": 16,
+      "slug": "install-night",
+      "pillar": "معارض",
+      "title_ar": "ليلة التركيب",
+      "title_en": "Install night",
+      "status": "todo",
+      "shots": [
+        {
+          "sec": 4,
+          "mode": "sfx",
+          "scene": "empty exhibition hall at night",
+          "action": "time-lapse: crew and lifts build a booth overnight, lights coming on",
+          "line_ar": null,
+          "sub_en": null
+        },
+        {
+          "sec": 5,
+          "mode": "sync",
+          "scene": "Lama in the hall at night with crew working behind",
+          "action": "Lama speaks to camera",
+          "line_ar": "الليلة اللي قبل الافتتاح… هنا يبدأ شغلنا",
+          "sub_en": "The night before opening is when we get to work"
+        },
+        {
+          "sec": 5,
+          "mode": "sync",
+          "scene": "Lama by a truck at a loading dock unloading booth parts",
+          "action": "Lama speaks",
+          "line_ar": "القطع جاية جاهزة من المصنع",
+          "sub_en": "Every piece arrives ready from the factory"
+        },
+        {
+          "sec": 5,
+          "mode": "sync",
+          "scene": "Lama in the booth as lighting turns on",
+          "action": "Lama looks around and speaks",
+          "line_ar": "نركّب، نوصل الإضاءة، ونراجع كل تفصيلة",
+          "sub_en": "We install, wire the lights and check every detail"
+        },
+        {
+          "sec": 4,
+          "mode": "sync",
+          "scene": "morning, the finished booth with first visitors, Lama in front",
+          "action": "Lama smiles and speaks",
+          "line_ar": "والصبح… جناحك جاهز لزواره",
+          "sub_en": "By morning, your booth is ready for visitors"
+        }
+      ],
+      "slot": "2027-01-29",
+      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-27 -> 2026-12-31, 18:00. | 21 Dec: slot 2026-12-31 -> 2027-01-29, 18:00, because Shady approved real-footage factory reels on 25, 27, 28, 30, 31 Dec.",
+      "look": "A"
     }
   ]
 }
