@@ -10,3 +10,4 @@
 - by 2027-01-05 | Lama sketch-to-3d RESHOOT in look B: s2, s3, one 8 s booth take (s4+s5); posts 477042561/477042571 are DRAFT until it passes | leftovers | ~63 | planned
 - 2026-12-21 21:45 | Lama: ramadan-tent-corporate s3 retake (15), only if the hook-reel job is finished and left >= 15 | leftovers of /u/4 or /u/5 | 15 | planned
 - 2026-12-22 04:17 | Lama run A: tent s3 if still missing (15), then ramadan-photo-spot clips (69) | /u/0, /u/1, /u/3 | ~85 | planned
+- 2026-12-21 15:26 | Hook reels retry (Shady: 'جرب تاني'): crate redo + foam-cut | /u/4, /u/5 | 100 | in_progress
