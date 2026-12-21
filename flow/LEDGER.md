@@ -8,6 +8,6 @@
 - 2026-12-21 12:05 | Hook reels (its own task) | /u/4, /u/5 | 100 | planned
 - 2026-12-21 13:17 | Lama run B: FIRST ramadan-tent-corporate s3 retake, s4, hook (42), then ramadan-photo-spot clips | /u/2 | 42 | done 15:20 (u/2 has 8 left; u/0, u/1, u/3 below 12; u/4 and u/5 NOT touched: they belong to the hook-reel retry at 20:05)
 - by 2027-01-05 | Lama sketch-to-3d RESHOOT in look B: s2, s3, one 8 s booth take (s4+s5); posts 477042561/477042571 are DRAFT until it passes | leftovers | ~63 | planned
-- 2026-12-21 21:45 | Lama: ramadan-tent-corporate s3 retake (15), only if the hook-reel job is finished and left >= 15 | leftovers of /u/4 or /u/5 | 15 | planned
+- 2026-12-21 21:45 | Lama: ramadan-tent-corporate s3 retake (15), only if the hook-reel job is finished and left >= 15 | none | 0 | done 21:45: nothing spent, the hook job left about 2 credits on /u/4 and /u/5; s3 goes to the 04:17 run
 - 2026-12-22 04:17 | Lama run A: tent s3 if still missing (15), then ramadan-photo-spot clips (69) | /u/0, /u/1, /u/3 | ~85 | planned
 - 2026-12-21 15:26 | Hook reels retry (Shady: 'جرب تاني'): crate redo + foam-cut | /u/4, /u/5 | 100 | done 15:45: crate 2 takes (2nd passed), foam 2 takes (both failed); u/4 and u/5 about 2 left

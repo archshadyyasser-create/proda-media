@@ -122,3 +122,4 @@
 - s3 prompt for take 3: same as s2, but replace the voice part with: "She stands still with closed lips for half a second, looking into the camera, then in a bright, warm, fairly high-pitched adult female voice with a natural Saudi Najdi accent, lively and inviting, her intonation rising on each item of the list and falling on the last one, at a calm medium pace, says every word clearly: «جَلْسات، فَوانيس، سِجّاد، وضِيافَة»".
 - Test cut built with the rejected s3 as a placeholder: every other cut has open eyes and closed lips, no text collision, cover grid OK, look G. Hook text «وش ناقص شركتك في رمضان؟».
 - Setup notes: resemblyzer needs torch.load weights_only=False with the current torch; pip also needs praat-parselmouth.
+- 21 Dec 21:45 retry: no account had 15 credits, nothing generated. Tent slot is now 3 Jan (factory reels took 25 Dec); the finishing note in queue.json is corrected to match.
