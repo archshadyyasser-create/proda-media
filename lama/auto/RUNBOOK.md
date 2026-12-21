@@ -84,6 +84,12 @@ Reply to him in Egyptian Arabic. No emojis in posts.
   Open one tab per account (tabs_create + navigate; preview_start reuses the same tab). Credits: avatar menu inside a project.
   19 Dec: on u/3 an image generation FAILED ("unusual activity ... browser extensions that modify the page") while the interceptor was
   installed. Generate with a clean page (reload first) and paste flow_helper.js only right before downloading, after all jobs of that tab are submitted.
+- CONTEXT MENUS (21 Dec): right-click a tile, take a screenshot, THEN click "Add to prompt" or "Animate" where the screenshot shows it. Never click a menu blind: it moves,
+  and one row off is "Download" (Save dialog on Shady's PC). The first click is often ignored; look again before clicking twice. "Animate" puts the tile in the Start slot.
+- FACE SIZE (21 Dec): Nano Banana makes Lama too small when the scene is described with her. Make the wide frame first, add it as the only reference and ask "the same scene,
+  but the camera has moved much closer ... her face is about one fifth of the frame height". Worked 4 times out of 4.
+- PULLING CLIPS (21 Dec): use tagged chunks `window._k` and tools/lama/flow_rebuild2.py; make the last batch 3 chunks too (a small result comes back inline and is not saved).
+- Whisper large models: `python3 tools/lama/words.py clip.mp4 ...` (decodes with ffmpeg; faster-whisper's own decoder is broken with the current PyAV).
 - Moving a frame image to another account: in the built-in browser, fetch the tile's /asb/...=s0 URL on the source
   account page, keep it as a dataURL in localStorage, open the target account's project and drop it on the
   composer's parent DIV with a synthetic DragEvent.
