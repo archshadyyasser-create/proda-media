@@ -6,5 +6,5 @@
 - 2026-12-21 04:00 | Family Night last 3 shots (its own task) | /u/1 arch (+/u/2 after 13:03 if needed) | <=45 | planned
 - 2026-12-21 04:22 | Lama run A: ramadan-tent-corporate (slot 25 Dec) | /u/3 | 45 | done (u/3 about 5 left; u/0, u/2, u/4, u/5 were already below 12)
 - 2026-12-21 12:05 | Hook reels (its own task) | /u/4, /u/5 | 100 | planned
-- 2026-12-21 13:17 | Lama run B: FIRST ramadan-tent-corporate s3 retake, s4, hook (42), then ramadan-photo-spot clips | /u/2, then leftovers | ~70 | planned
+- 2026-12-21 13:17 | Lama run B: FIRST ramadan-tent-corporate s3 retake, s4, hook (42), then ramadan-photo-spot clips | /u/2, then leftovers | ~70 | in progress since 14:55
 - by 2027-01-05 | Lama sketch-to-3d RESHOOT in look B: s2, s3, one 8 s booth take (s4+s5); posts 477042561/477042571 are DRAFT until it passes | leftovers | ~63 | planned
