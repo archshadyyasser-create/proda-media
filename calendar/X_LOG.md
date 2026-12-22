@@ -5,3 +5,4 @@
 - 2026-12-19: Dal episode 1 evening reel, the escape (marked Made with AI) https://x.com/prodaksa/status/2134325229463990415
 - 2026-12-20: evening reel, one sculpture changes the reception (Lama, marked Made with AI) https://x.com/prodaksa/status/2134687825152954379
 - 2026-12-21: 16:00 YouTube Short, five sculpture ideas for fashion stores (the 18:00 reel was dropped; marked Made with AI) https://x.com/prodaksa/status/2135051186306769274
+- 2026-12-22: Dal episode 2 evening reel, the empty seat auditions (marked Made with AI) https://x.com/prodaksa/status/2135412339046560122
