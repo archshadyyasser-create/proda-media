@@ -28,7 +28,7 @@ Reply to him in Egyptian Arabic. No emojis in posts.
 - Never pull a scheduled reel without a replacement ready for that evening, unless Shady asks for it or it breaks a hard rule.
 - 22 Dec decision (Shady left it to Claude): the old-style Lama reels of 23 Dec (lantern) and 24 Dec (brief checklist) stay live, because pulling them
   would leave those evenings empty. furniture-warehouse (17 Jan) stays as a fallback until a new-style version passes, then replace its media.
-  Gap days found on 22 Dec: 31 Dec (18:00 held for Shady's factory footage; if none by 29 Dec, fill it), 3 Jan (tent reshoot), 4 Jan
+  Gap days found on 22 Dec: 31 Dec (18:00 is now reserved for the booth teardown film, see CALENDAR.md; do not fill it), 3 Jan (tent reshoot), 4 Jan
   (ramadan-restaurant-facade), and the Lama slots of 6, 8, 10, 11, 12 and 14 Jan.
 
 ## 0b. DIRECTION — shoot it like a TV ad (Shady, 22 Dec 2026, rejected the tent reel: "واقفة طول الفيديو… الكادرات كلها مركزة على لمى مش على المحتوى")
