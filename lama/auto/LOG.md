@@ -123,3 +123,18 @@
 - Test cut built with the rejected s3 as a placeholder: every other cut has open eyes and closed lips, no text collision, cover grid OK, look G. Hook text «وش ناقص شركتك في رمضان؟».
 - Setup notes: resemblyzer needs torch.load weights_only=False with the current torch; pip also needs praat-parselmouth.
 - 21 Dec 21:45 retry: no account had 15 credits, nothing generated. Tent slot is now 3 Jan (factory reels took 25 Dec); the finishing note in queue.json is corrected to match.
+
+## 22 Dec 2026 15:11 (run B, fired 2 h late) — ramadan-tent-corporate -> scheduled 3 Jan 18:00; ramadan-photo-spot all 5 shots made (prepped)
+- Run A (04:17) left no log, ledger line or Flow project today; treated as not run, so /u/0, /u/1 and /u/3 still had their credits.
+- Tent s3 (the only missing shot): 5 more takes. /u/2 x2 with "fairly high-pitched": 210-212 Hz and speaker similarity to s2/s4 only 0.61-0.64 (a different voice) -> rejected. /u/0 x2 with the s2 voice wording: 203 Hz (sim 0.61) and 208 Hz (sim 0.76) -> rejected for pitch. /u/0 take 5e ("warm, confident, youthful ... cheerful and welcoming as if inviting guests inside"): 221 Hz, sim 0.74-0.76 -> PASS.
+  Lesson: never ask Flow for a "high-pitched" voice (it swaps the speaker); describe the mood (cheerful, welcoming) instead.
+- s3 = take 5e with silent mouth-opening frames 8-16 removed (video and audio by the same 9/24 s, kept frame 7 so the lips open gradually). Words in full on large-v3-turbo and large-v3 (medium writes وظيافة: Najdi ض). phone_sync -40 ms (no b/m in the line). Cut at 4.40 s: lips closed from 3.88 s, blink at 4.50 s.
+- Voice flow-native. Pitch s2 241 / s3 221 / s4 239 / s5 209 Hz (neighbours 8 / 8 / 12.6%; s4-s5 was judged at the limit on 21 Dec, no credits left for a new s5). Speaker similarity across shots 0.74-0.80.
+- Considered putting s4 before s3 (smoother pitch) but s2 and s4 are the same tent interior: that would be a jump cut. Kept the script order.
+- Reel 23.3 s, -13.6 LUFS, first frame not black. Eyes open and lips closed at every cut (measured). Strip every 0.25 s looked at. Final whisper on both large models: all words in order. Endcard re-rendered (endcard.mp4 is gitignored): «غبقة شركتك علينا» / Your company ghabga, set up by us.
+- Same-topic 2-4 Jan: 2 Jan crescent (LinkedIn) + match nights + Dal foam; 3 Jan lantern journey; 4 Jan NRF booths. No tent or ghabga post. 3 Jan already has a LinkedIn post -> no LinkedIn.
+- Metricool 480385591 (IG REEL + TikTok + YT Short, 3 Jan 18:00) and story 480385849 (18:30). Read back: hashtags, isAiGenerated / isAigc / isAiGeneratedContent all true; Metricool media byte-identical to the repo files.
+- ramadan-photo-spot (7 Jan, look G): s2r, s3, s5 take 1 pass; s4 take 1 passes words and phone_sync but is 215 Hz with similarity 0.70-0.73 (retake advised); s5 take 2 rejected (large-v3 hears نصمم ونركب without -ah); two hook takes (B has the flash click at 1.0 s). Details in queue.json.
+- Interceptor: the Flow submit button shows "Not enough credits" right after a successful submit (it seems to fire twice); the job still runs. Check the tiles, not the warning.
+- preview_start reused the first tab; use tabs_create + navigate for each account.
+- Credits left: /u/0, /u/1, /u/2 about 5, /u/3 about 11. /u/4, /u/5 untouched (hook-reel job).
