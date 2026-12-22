@@ -162,7 +162,7 @@
           "sub_en": "Book before 20 January"
         }
       ],
-      "note": "Produced manually 15 Dec. Reel: lama/auto/out/ramadan-lantern-6m/. Metricool 468612480 (IG/TT/YT 21 Dec 20:30) + story 468612499 (20:35); moved from 17 Dec so it does not share a day with the LinkedIn 6 m lantern post. Voice: flow-native. | Calendar rebuilt 16 Dec (Shady): slot 2026-12-21 -> 2026-12-23, 18:00.",
+      "note": "Produced manually 15 Dec. Reel: lama/auto/out/ramadan-lantern-6m/. Metricool 468612480 (IG/TT/YT 21 Dec 20:30) + story 468612499 (20:35); moved from 17 Dec so it does not share a day with the LinkedIn 6 m lantern post. Voice: flow-native. | Calendar rebuilt 16 Dec (Shady): slot 2026-12-21 -> 2026-12-23, 18:00. | 22 Dec: old static style, kept live on purpose (Shady left the decision to Claude; pulling it would leave the evening empty).",
       "slot": "2026-12-23"
     },
     {
@@ -215,7 +215,7 @@
         }
       ],
       "slot": "2026-12-24",
-      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-22 -> 2026-12-24, 18:00. | 19 Dec 04:12 scheduled run: started (look A, slot 24 Dec 18:00). | Scheduled 19 Dec (dawn run). Metricool 475376612 (IG/TT/YT 24 Dec 18:00), story 475376331 (18:30). No LinkedIn (24 Dec already has one). Look A. Shots: s2 s3 s4 (arch u/1), s1 hook take 3 + s5 (info u/0). Reel lama/auto/out/brief-checklist/."
+      "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-22 -> 2026-12-24, 18:00. | 19 Dec 04:12 scheduled run: started (look A, slot 24 Dec 18:00). | Scheduled 19 Dec (dawn run). Metricool 475376612 (IG/TT/YT 24 Dec 18:00), story 475376331 (18:30). No LinkedIn (24 Dec already has one). Look A. Shots: s2 s3 s4 (arch u/1), s1 hook take 3 + s5 (info u/0). Reel lama/auto/out/brief-checklist/. | 22 Dec: old static style, kept live on purpose (Shady left the decision to Claude; pulling it would leave the evening empty)."
     },
     {
       "n": 18,
@@ -840,7 +840,7 @@
         }
       ],
       "slot": "2027-01-17",
-      "note": "Scheduled 16 Dec. Metricool 470904733 (IG/TT/YT 20 Dec 20:30), story 470904871 (20:35). No LinkedIn (Sunday). Shots: s1 s2 s3 (16 Dec dawn run), s4 (take 2) + s5 on shady.y.ksa 16 Dec 13:16. In-points: s1 0, s2 0.7083, s3 1.0416, s4 0.25, s5 0. | Calendar rebuilt 16 Dec (Shady): slot 2026-12-20 -> 2026-12-21, 18:00. | 17 Dec: slot 21 Dec -> 17 Jan 2027 18:00, making room for match-nights (24 Dec already has a furniture post at 10:00)."
+      "note": "Scheduled 16 Dec. Metricool 470904733 (IG/TT/YT 20 Dec 20:30), story 470904871 (20:35). No LinkedIn (Sunday). Shots: s1 s2 s3 (16 Dec dawn run), s4 (take 2) + s5 on shady.y.ksa 16 Dec 13:16. In-points: s1 0, s2 0.7083, s3 1.0416, s4 0.25, s5 0. | Calendar rebuilt 16 Dec (Shady): slot 2026-12-20 -> 2026-12-21, 18:00. | 17 Dec: slot 21 Dec -> 17 Jan 2027 18:00, making room for match-nights (24 Dec already has a furniture post at 10:00). | 22 Dec: old static style (Shady rejected that style on 22 Dec). Keep it scheduled as the fallback for 17 Jan; when credits allow, reshoot in the RUNBOOK 0b style and replace the media of the same Metricool post."
     },
     {
       "n": 21,

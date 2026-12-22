@@ -17,6 +17,20 @@ Reply to him in Egyptian Arabic. No emojis in posts.
   no real client names or logos; no invented numbers (allowed facts: factory in Riyadh, ~4,000 furniture pieces,
   fastest booth 24 h build + 9 h install, a 7-m chair for a mall opening); Lama is a digital host — never present her as a real employee.
 
+## 0a. EVERY DAY ON EVERY PLATFORM (Shady, 22 Dec 2026: «اليوم مايعديش بدون ريلات واستوريهات ونشر على كل المنصات»)
+- Every day must have: an Instagram reel (or at least a post), an Instagram story, TikTok, a YouTube Short, LinkedIn, and X (X is posted by its own
+  scheduled task at 19:30; check calendar/X_LOG.md). Before producing, each run reads Metricool for the next 10 days (getScheduledPosts in 3-day
+  ranges, the full range is too big) and lists the days missing a reel or a YouTube Short. Write the list in LOG.md.
+- Order of work: 1) an idea with status `reshoot`, `in_progress` or `prepped` whose slot is a gap day; 2) the earliest `todo` whose slot is a gap
+  day at least 1 day ahead; 3) the earliest other `todo`. Two reels in one run when credits allow.
+- If a gap day is 2 days away or less and no reel can pass QA in time, fill it the same day with a fallback, never leave it empty: a YouTube Short
+  (and TikTok) of an already approved PRODA video that has not been on that platform, or a finished hook reel (ideas/HOOKS.md) that passed QA.
+- Never pull a scheduled reel without a replacement ready for that evening, unless Shady asks for it or it breaks a hard rule.
+- 22 Dec decision (Shady left it to Claude): the old-style Lama reels of 23 Dec (lantern) and 24 Dec (brief checklist) stay live, because pulling them
+  would leave those evenings empty. furniture-warehouse (17 Jan) stays as a fallback until a new-style version passes, then replace its media.
+  Gap days found on 22 Dec: 31 Dec (18:00 held for Shady's factory footage; if none by 29 Dec, fill it), 3 Jan (tent reshoot), 4 Jan
+  (ramadan-restaurant-facade), and the Lama slots of 6, 8, 10, 11, 12 and 14 Jan.
+
 ## 0b. DIRECTION — shoot it like a TV ad (Shady, 22 Dec 2026, rejected the tent reel: "واقفة طول الفيديو… الكادرات كلها مركزة على لمى مش على المحتوى")
 Standing rule for every Lama reel from now on. It wins over older lines below that assume a static, face-centred talking head.
 - The PRODUCT is the star, Lama is the guide. At least half of the reel's seconds show the thing we sell (the tent, lanterns, booth, sculpture,
