@@ -7,7 +7,7 @@ K = lambda f, i, l, mode, ar, en, a, b, z=None: {'file': f, 'in': i, 'len': l, '
 shots = [
  K('shots/s1.mp4', 8/24, 96/30, 'sfx', None, None, 0, 0, [1.0, 1.10, 0.5, 0.5]),
  K('shots/s2r.mp4', 0.0, 99/30, 'sync', 'خيمة رمضان داخل مقر شركتك', 'A Ramadan tent inside your headquarters', 0.45, 3.20),
- K('shots/s3.mp4', 0.0, 135/30, 'sync', 'جلسات، فوانيس، سجاد، وضيافة', 'Seating, lanterns, carpets and hospitality', 0.45, 4.40),   # s3.mp4 = the PASSING retake; set in/len from its measurements
+ K('shots/s3.mp4', 0.0, 132/30, 'sync', 'جلسات، فوانيس، سجاد، وضيافة', 'Seating, lanterns, carpets and hospitality', 0.30, 3.90),   # s3.mp4 = take 5e (22 Dec) with silent mouth-opening frames 8-16 removed; voice 0.38-3.80 s, lips closed from 3.88 s, blink at 4.50 s -> cut at 4.40 s
  K('shots/s4r.mp4', 0.0, 111/30, 'sync', 'للإفطار، السحور، أو الغبقة', 'For iftar, suhoor or ghabga', 0.45, 3.60),
  K('shots/s5.mp4', 3/24, 135/30, 'sync', 'جاهزة على يومك…', 'Ready on your day,', 0.25, 1.80),
 ]
