@@ -8,9 +8,9 @@ Each run: check at least 3 companies from the list below (rotate, oldest "last c
 
 | Company | Site | What overlaps PRODA | Factory claim | Socials | Last checked |
 |---|---|---|---|---|---|
-| Stage Up | stageup-factory.com | Booths 24-200 m2, activations, World Days corners | Riyadh factory (CNC, wood, metal, acrylic, print, paint) | WhatsApp, email only; Salla store | 2026-12-20 |
-| SCF (Steel Creativity Factory) | scf.sa | Booths, stages, facades, wedding decor | Riyadh steel factory; claims 20+ years, 1,200+ projects | IG steel_creativity_factory, TikTok @scf_sa | 2026-12-20 |
-| Creative Circle | creativecircle-sa.com | Turnkey booths, events, Iftar boards, AI videos | "Our factory in Riyadh" | IG cr_circle, LinkedIn, YouTube @cr_circle | 2026-12-20 |
+| Stage Up | stageup-factory.com | Booths 24-200 m2, activations, World Days corners | Riyadh factory (CNC, wood, metal, acrylic, print, paint) | WhatsApp, email only; Salla store | 2026-12-22 |
+| SCF (Steel Creativity Factory) | scf.sa | Booths, stages, facades, wedding decor | Riyadh steel factory; claims 20+ years, 1,200+ projects | IG steel_creativity_factory, TikTok @scf_sa | 2026-12-22 |
+| Creative Circle | creativecircle-sa.com | Turnkey booths, events, Iftar boards, AI videos | "Our factory in Riyadh" | IG cr_circle, LinkedIn, YouTube @cr_circle | 2026-12-22 |
 | The Concept | the-concept.me | Booths, pavilions, immersive rooms, fit-out | Workshop in Al Hadd, Bahrain; no Saudi branch | none linked | 2026-12-20 |
 | Darb Productions | darbproductions.com | Booths incl. 200 m2+, modular, media production | Own Riyadh workshop (Al Mashael), print house, 3D studio | IG darb.productions, LinkedIn | 2026-12-20 |
 | The Touch | thetouch.sa (Jeddah) | Booths, modular rental stands, exhibition furniture, promoters | "Carpentry and CNC under one roof", 10+ CNC machines | IG thetouchsa, LinkedIn, X @thetouchsaa | 2026-12-20 |
@@ -40,3 +40,7 @@ Each run: check at least 3 companies from the list below (rotate, oldest "last c
 - 2026-12-21: Artistic Formation (new): blog claims 2 to 6 weeks for custom work, a 10-year manufacturing and 5-year weather warranty, repair of fibreglass products and Ramadan discounts up to 25%. General fibreglass, not sculptures.
 - 2026-12-21: Prolines (new): free-consultation form with a reply within 24 hours; storage and dismantling after the event.
 - 2026-12-21: Not readable: Instagram and TikTok pages of Art Creator, TikTok of 3D Ocean Art (nothing shown without login), mentorksa.com and newplann.com (not opened, access not granted). The Wikipedia page on Shamiekh Holding Group shows no booth or sculpture business; it may be a different company.
+- 2026-12-22: Creative Circle (Riyadh): one page per season and audience: mall Ramadan decor Riyadh, office Ramadan decor, corporate iftar, corporate ghabga, Founding Day corporate, annual party, plus a "seasons 2027" PDF. Mall page sells decor AND a 30-night programme (lantern workshops, a Gergaan night on 15 Ramadan, "Ramadan passport" stamped on each visit, a nightly crescent hunt, changeover to Eid decor), 8 mall zones, 3 packages (basic, most requested, landmark), all "price on request". Promises: night installation without disturbing visitors, maintenance all month, dismantling after Eid, a project manager within one working day, first idea and detailed quote usually within 48 hours. Corporate iftar page says "book before the end of December". Claims "our factory in Riyadh" and 50+ brands.
+- 2026-12-22: Stage Up (Riyadh): new home page with a render-vs-built slider for one booth, and a short form (what to make, city, expected date, idea or space) that writes a ready WhatsApp message for the visitor to send. No seasonal offer or prices seen.
+- 2026-12-22: SCF (Riyadh): rebuilt site: since 2007, "1,200+ projects", "2,800+ clients", 6+ Gulf cities; services: commercial facades, steel structures, exhibitions, stages and conferences, wedding setups. No seasonal decor or prices seen.
+- 2026-12-22: search for new seasonal-decor or sculpture competitors in KSA (Arabic): only classified ads and architectural model makers came up; nothing added.
