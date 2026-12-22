@@ -17,6 +17,31 @@ Reply to him in Egyptian Arabic. No emojis in posts.
   no real client names or logos; no invented numbers (allowed facts: factory in Riyadh, ~4,000 furniture pieces,
   fastest booth 24 h build + 9 h install, a 7-m chair for a mall opening); Lama is a digital host — never present her as a real employee.
 
+## 0b. DIRECTION — shoot it like a TV ad (Shady, 22 Dec 2026, rejected the tent reel: "واقفة طول الفيديو… الكادرات كلها مركزة على لمى مش على المحتوى")
+Standing rule for every Lama reel from now on. It wins over older lines below that assume a static, face-centred talking head.
+- The PRODUCT is the star, Lama is the guide. At least half of the reel's seconds show the thing we sell (the tent, lanterns, booth, sculpture,
+  factory, stock, install crew) as the main subject, not as a background behind her face.
+- Vary the framing like a TV commercial: every reel mixes at least one WIDE (the whole space, establishing), one MEDIUM, and two CLOSE/DETAIL
+  shots (hands, materials, lantern cut-work, a dallah being poured, a CNC cutting). Never two shots in a row with the same size and subject.
+  Write the size of each shot (wide / medium / close / detail / insert) in the shot plan before making frames.
+- Lama MOVES: walking into the space toward a slow dolly-back camera, turning to present something with an open hand, walking past the
+  product while the camera tracks, sitting down in the majlis. No more than one shot where she just stands still and talks.
+- Camera moves are allowed and wanted (slow dolly in/out, tracking, gentle crane/orbit, rack focus to the product). "Locked-off tripod" is now
+  only for shots that need it. Keep every move slow and smooth; no whip pans inside a dialogue line.
+- Voice over content: a line may play over product shots (J/L cut): make the Lama talking take, use its audio, and show her face only for
+  part of it, then cut to the detail shots while she keeps talking. The words she says on camera still pass check_speech + phone_sync;
+  lines heard over b-roll still pass the word checks and the pitch/similarity checks.
+- Walking/talking shots: her face may be smaller than 1/6 of the frame (down to about 1/10) when she walks toward camera, but phone_sync must
+  still pass; if lips cannot be judged, use that take only as b-roll and put the line over it as voice over.
+- Before writing prompts for a new reel, read `lama/DIRECTING.md` (lessons from real ads, updated by the ad-study task) and copy at least one
+  technique from it into the shot plan; name it in LOG.md.
+
+## 0c. PRONUNCIATION (Shady, 22 Dec 2026: «شركتك» was said "sharkatak")
+- Write every line with full tashkeel in the prompt (e.g. «شَرِكَتَك» = sharikatak, never sharkatak).
+- After Whisper, run `python3 tools/lama/say_check.py clip.mp4 "<romanized words before>" <correct> <wrong variants>` for every word that has a
+  common wrong form (dropped or added vowels, ك/ق, ض/ظ). The correct variant must have the highest score; otherwise regenerate.
+  Whisper does NOT catch these (it heard شركتك as right).
+
 ## 1. Start frames (images)
 - Idea 1 (ramadan-lantern-6m): the lantern look (laser-cut gold metal, not foam) was shown to Shady on 15 Dec. Its two preview images are in Flow
   /u/0/ project d76dd95e-cc46-4487-ada8-3cb6702ac971 (edit ids ce641774-d949-400d-a846-e69166e1cf93 = mall atrium,
