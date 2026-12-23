@@ -268,7 +268,126 @@
    ],
    "slot": "2027-01-01",
    "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-28 -> 2027-01-01, 18:00.",
-   "look": "B"
+   "look": "B",
+   "director_notes": {
+    "written": "2026-12-23 by the ad-study task (DIRECTING.md lessons of 23 Dec). A suggestion for the production run; spoken lines are unchanged from shots[] and must still pass line_check (RUNBOOK 0d).",
+    "techniques": [
+     "IKEA Inspired by Life: the transformation starts with one small hand action in close-up, then the wide of the changed room; SFX/music changes on that cut",
+     "Lipton Wanasa Mkamela: one repeated product gesture (a hand touching the finished surface) ends every insert and moves the story raw -> finished -> in use",
+     "Golden Chicken: person beat -> product close-up -> person beat; never two Lama shots in a row",
+     "Base rule: list line = one insert per word, cut on the first syllable",
+     "Sciex In Search of The Spark: frame spec (size, lens, height, light, what moves) written per shot and checked on the still before any video credit"
+    ],
+    "look": "B (keep)",
+    "plan": [
+     {
+      "t": "0.0-1.0",
+      "size": "detail",
+      "lama": false,
+      "frame_spec": "100 mm macro look, eye level to a bare wall box, cold work light from left",
+      "shot": "gloved hand of a worker (black PRODA vest visible at the chest edge) clicks a light switch plate onto a raw wall box among exposed conduit; cut on the click",
+      "audio": "dry room tone, loud click"
+     },
+     {
+      "t": "1.0-4.0",
+      "size": "wide",
+      "lama": false,
+      "frame_spec": "24 mm, locked, chest height, same camera position for start and end frame",
+      "shot": "Flow start/end frames: bare concrete room with exposed pipes and cables -> the same room as a finished modern office (wood slat wall, joinery, warm cove light); a light sweep crosses the room as it changes",
+      "audio": "SFX switch to warm ambience and the music bed starts on this cut"
+     },
+     {
+      "t": "4.0-6.0",
+      "size": "medium-wide, walking",
+      "lama": true,
+      "frame_spec": "35 mm, slow dolly back, Lama walks toward camera through a raw site with electrical rough-in",
+      "shot": "Lama walks in and says the first half of line 1 on camera",
+      "line": "من التمديدات…"
+     },
+     {
+      "t": "6.0-7.5",
+      "size": "close",
+      "lama": false,
+      "frame_spec": "85 mm, slow push in, soft side light",
+      "shot": "a hand fits the last brass handle on a finished wood cabinet door, then the palm brushes the surface (the repeated touch gesture)",
+      "line": "…لآخر لمسة (voice over, L-cut from the walk take)"
+     },
+     {
+      "t": "7.5-8.3",
+      "size": "detail",
+      "lama": false,
+      "frame_spec": "macro, slight slide left",
+      "shot": "finishing: a trowel or roller lays the final coat on a wall, hand touches the smooth wall",
+      "line": "تشطيبات (cut on «ta»)"
+     },
+     {
+      "t": "8.3-9.1",
+      "size": "detail",
+      "lama": false,
+      "frame_spec": "macro, CNC bit at frame centre, sparks of dust in backlight",
+      "shot": "decor: CNC router cutting a decorative panel pattern in PRODA's factory",
+      "line": "ديكور (cut on «di»)"
+     },
+     {
+      "t": "9.1-10.0",
+      "size": "close",
+      "lama": false,
+      "frame_spec": "50 mm, top-down tilt to 45 degrees",
+      "shot": "furniture: a carpenter in a black PRODA vest sands a walnut tabletop, hand checks the edge",
+      "line": "وأثاث (cut on «wa»)"
+     },
+     {
+      "t": "10.0-12.5",
+      "size": "medium, tracking",
+      "lama": true,
+      "frame_spec": "35 mm, camera tracks beside her at walking pace, factory carpentry hall, workers in black PRODA vests soft in the background",
+      "shot": "Lama walks past finished custom furniture pieces, turns her head to camera on the last words",
+      "line": "نصنعه بأنفسنا (on camera, phone_sync)"
+     },
+     {
+      "t": "12.5-13.6",
+      "size": "wide",
+      "lama": false,
+      "frame_spec": "24 mm, slow dolly in",
+      "shot": "a finished office in use: people working at the desks made in the factory",
+      "line": "للمكاتب (cut on «lil»)"
+     },
+     {
+      "t": "13.6-14.7",
+      "size": "medium",
+      "lama": false,
+      "frame_spec": "35 mm, slow lateral track",
+      "shot": "a permanent showroom: visitors looking at products on built-in display units",
+      "line": "المعارض الدائمة (cut on «al-ma»)"
+     },
+     {
+      "t": "14.7-15.8",
+      "size": "close",
+      "lama": false,
+      "frame_spec": "85 mm, slight push",
+      "shot": "a shop: a customer's hand rests on a finished counter top (touch gesture), shelving soft behind",
+      "line": "والمحلات (cut on «wal»)"
+     },
+     {
+      "t": "15.8-19.5",
+      "size": "medium close",
+      "lama": true,
+      "frame_spec": "50 mm, gentle orbit 15 degrees, warm showroom light",
+      "shot": "Lama in the finished showroom turns from a joinery wall to camera, open hand toward it",
+      "line": "برودا آركيتكتس… نفس الجودة"
+     },
+     {
+      "t": "19.5-21.5",
+      "size": "wide (bookend)",
+      "lama": false,
+      "frame_spec": "same 24 mm locked position as the 1.0-4.0 shot",
+      "shot": "the hook room again, finished and now in use (people at the desks); hold, then endcard",
+      "line": "no line; music resolves"
+     }
+    ],
+    "budget": "Lama takes: 3 (walk 4-5 s, factory track 5 s, showroom 4 s). Product inserts are 0.8-1.5 s each: make them as free Flow stills and move them with parallax-25d / a slow zoom in the edit where possible; spend video credits on the hook (4 s), the CNC insert and the people-in-use wides. Never two Lama shots back to back.",
+    "rules_check": "Product on screen about 15 of 21.5 s; no two shots in a row share a size; Lama moves in all 3 of her shots; workers in black PRODA vests; no signs, text, client names, numbers or seasonal imagery; always factory, never workshop."
+   }
   },
   {
    "n": 11,
