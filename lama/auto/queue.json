@@ -416,8 +416,46 @@
     }
    ],
    "slot": "2027-01-04",
-   "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-04 -> 2027-01-04, 18:00. | 23 Dec 05:20 run A leftovers (/u/1, 12 cr): hook candidate shots/s1_hook_takeA.mp4 (4 s, Start = plain facade, End = lit facade; frames in IndexedDB lama_frames R04_hook_plain / R04_hook_lit, and in /u/1 project 69361655). Camera locked; LED roof line, three laser-cut brass lanterns and the golden laser-cut arch light up/appear at about 1-2 s; two passers-by on the right. Check: the arch and lanterns appear rather than only switch on (they are not in the plain frame) - judge if that reads as a hook reveal or as a fault; a retake could use a start frame with the decor installed but unlit. Audio is Flow native (clicks + street ambience). Only the hook exists: plan the rest as a TV-ad cut (RUNBOOK 0b) before generating Lama shots; 4 Jan is a gap day (no reel or YT Short).",
-   "look": "G"
+   "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-04 -> 2027-01-04, 18:00. | 23 Dec 05:20 run A leftovers (/u/1, 12 cr): hook candidate shots/s1_hook_takeA.mp4 (4 s, Start = plain facade, End = lit facade; frames in IndexedDB lama_frames R04_hook_plain / R04_hook_lit, and in /u/1 project 69361655). Camera locked; LED roof line, three laser-cut brass lanterns and the golden laser-cut arch light up/appear at about 1-2 s; two passers-by on the right. Check: the arch and lanterns appear rather than only switch on (they are not in the plain frame) - judge if that reads as a hook reveal or as a fault; a retake could use a start frame with the decor installed but unlit. Audio is Flow native (clicks + street ambience). Only the hook exists: plan the rest as a TV-ad cut (RUNBOOK 0b) before generating Lama shots; 4 Jan is a gap day (no reel or YT Short). | 23 Dec 13:50 run B leftovers (/u/2, 35 cr): plan_v2 written (TV-ad cut); all 4 lines pass line_check; frames R04_walka/R04_walkb made (free) and in IndexedDB; R04_walka chosen for s2 (face 1/6, tarha over the head, closed lips).",
+   "look": "G",
+   "plan_v2": {
+    "technique": "cut on the word (list line) + people using the space + L-cut ending (DIRECTING.md)",
+    "shots": [
+     {
+      "n": 1,
+      "size": "wide",
+      "what": "hook: facade lights up (shots/s1_hook_takeA.mp4)"
+     },
+     {
+      "n": 2,
+      "size": "medium, moving",
+      "what": "Lama walks along the sidewalk past the lit facade (golden laser-cut arch, brass lanterns), dolly-back; start frame R04_walka",
+      "line": "الزَّبُون يِقَرِّر مِن الواجْهَة، قَبْل لا يِدْخُل",
+      "heard": "azzaboon yigarrir min alwaajha, gabl la yidkhul"
+     },
+     {
+      "n": 3,
+      "size": "detail inserts cut on each word",
+      "what": "arch laser-cut detail, brass lantern close, warm LED wash; voice = Lama take of line 3",
+      "line": "أقْواس ذَهَبِيَّة، فَوانِيس، وإضاءَة دافْيَة",
+      "heard": "agwaas dhahabiyya, fawaanees, wa idhaa'a daafya"
+     },
+     {
+      "n": 4,
+      "size": "wide",
+      "what": "outdoor suhoor seating in use, guests; voice over",
+      "line": "وجَلْسَة سُحُور بَرّا تْشِدّ النَّاس",
+      "heard": "wa jalsat suhoor barra tshidd annaas"
+     },
+     {
+      "n": 5,
+      "size": "close",
+      "what": "Lama chest-up at the facade, then L-cut to guests entering under the arch",
+      "line": "جَهِّز مَطْعَمَك قَبْل عِشْرِين يَنايِر",
+      "heard": "jahhiz matTamak gabl ishreen yanaayir"
+     }
+    ]
+   }
   },
   {
    "n": 12,
