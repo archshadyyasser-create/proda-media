@@ -56,6 +56,20 @@ Standing rule for every Lama reel from now on. It wins over older lines below th
   common wrong form (dropped or added vowels, ك/ق, ض/ظ). The correct variant must have the highest score; otherwise regenerate.
   Whisper does NOT catch these (it heard شركتك as right).
 
+## 0d. SCRIPT PRE-FLIGHT — no credit before the line is proven (Shady, 23 Dec 2026: «راجع الاسكريبت مليون مرة، بنحرق كريديت كتير باخطاء ملهاش لازمة»)
+Standing rule for every dialogue take (Lama, Dal, any voice made in Flow). It wins over any faster habit below.
+1. The spoken line lives in ONE place (queue.json `line_ar` or the make script). Copy it from there into the prompt; never retype it.
+2. `python3 tools/lama/line_check.py "<exact line with tashkeel>"` must print OK. It blocks banned words (شركتك, ورشة), tanween and
+   formal case endings before attached pronouns (مَقَرِّكُم was spoken maqarrikum on 23 Dec). Write tashkeel for the SPOKEN SAUDI form only.
+3. Write the line romanized as it must be heard (e.g. khaymat ramadaan daakhil maqarrkum) in the queue note before generating, and read the
+   Arabic once more against it, word by word: every shadda, every vowel, nothing formal.
+4. Zoom on the prompt box before pressing Enter and compare the Arabic there with the line from step 1, letter by letter.
+5. After the take: if ANY check (whisper large-v3, turbo, say_check of same-length variants, phone_sync) hears a different word or an extra
+   vowel, the take is rejected. No "close enough".
+6. Never retake the same failure twice without changing its cause (the line, the tashkeel or the prompt). Every new failure goes into
+   line_check.py BANNED or its rules the same day.
+7. Daytime check that costs nothing: when in doubt about a word, rewrite the line with simpler words before spending credits.
+
 ## 1. Start frames (images)
 - Idea 1 (ramadan-lantern-6m): the lantern look (laser-cut gold metal, not foam) was shown to Shady on 15 Dec. Its two preview images are in Flow
   /u/0/ project d76dd95e-cc46-4487-ada8-3cb6702ac971 (edit ids ce641774-d949-400d-a846-e69166e1cf93 = mall atrium,
