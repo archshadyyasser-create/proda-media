@@ -322,17 +322,17 @@
      },
      {
       "t": "8.3-9.1",
-      "size": "detail",
+      "size": "close",
       "lama": false,
-      "frame_spec": "macro, CNC bit at frame centre, sparks of dust in backlight",
+      "frame_spec": "50 mm, CNC head and the panel pattern in frame, dust in backlight",
       "shot": "decor: CNC router cutting a decorative panel pattern in PRODA's factory",
       "line": "ديكور (cut on «di»)"
      },
      {
       "t": "9.1-10.0",
-      "size": "close",
+      "size": "detail",
       "lama": false,
-      "frame_spec": "50 mm, top-down tilt to 45 degrees",
+      "frame_spec": "macro, top-down tilt to 45 degrees",
       "shot": "furniture: a carpenter in a black PRODA vest sands a walnut tabletop, hand checks the edge",
       "line": "وأثاث (cut on «wa»)"
      },
