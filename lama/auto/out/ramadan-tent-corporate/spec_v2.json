@@ -1,0 +1,129 @@
+{
+ "shots": [
+  {
+   "file": "shots/s1.mp4",
+   "in": 0.3333333333333333,
+   "len": 3.2,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": [
+    1.0,
+    1.1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "shots/v2/s2_walkC.mp4",
+   "in": 0.8333333333333334,
+   "len": 3.1,
+   "mode": "vo",
+   "ar": "خيمة رمضان داخل مقرّكم",
+   "en": "A Ramadan tent inside your headquarters",
+   "a": 0.05,
+   "b": 2.25,
+   "zoom": null
+  },
+  {
+   "file": "shots/v2/i1_majlis.mp4",
+   "in": 0.5,
+   "len": 1.0,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/v2/i2_lantern.mp4",
+   "in": 0.0,
+   "len": 1.0,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/v2/i3_carpet.mp4",
+   "in": 0.5,
+   "len": 0.9,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/v2/i4_coffee.mp4",
+   "in": 0.5,
+   "len": 1.1,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/v2/s4_wide.mp4",
+   "in": 0.0,
+   "len": 3.2,
+   "mode": "vo",
+   "ar": "للإفطار، السحور، أو الغبقة",
+   "en": "For iftar, suhoor or ghabga",
+   "a": 0.2,
+   "b": 3.0,
+   "zoom": null
+  },
+  {
+   "file": "shots/s5.mp4",
+   "in": 0.20833333333333334,
+   "len": 1.6666666666666667,
+   "mode": "vo",
+   "ar": "جاهزة على يومك…",
+   "en": "Ready on your day,",
+   "a": 0.25,
+   "b": 1.6,
+   "zoom": null
+  },
+  {
+   "file": "shots/v2/i5_stock.mp4",
+   "in": 0.0,
+   "len": 2.066666666666667,
+   "mode": "vo",
+   "ar": "من مصنعنا ومخزوننا",
+   "en": "from our factory and stock",
+   "a": 0.15,
+   "b": 1.85,
+   "zoom": null
+  }
+ ],
+ "extra": [
+  [
+   0,
+   "وش ناقص شركتك في رمضان؟",
+   "What is your company missing this Ramadan?",
+   0.2,
+   3.1
+  ],
+  [
+   2,
+   "جلسات، فوانيس، سجاد، وضيافة",
+   "Seating, lanterns, carpets and hospitality",
+   0.05,
+   3.7
+  ]
+ ],
+ "dialog": "dialog_v2.wav",
+ "music": "/tmp/mus.wav",
+ "endcard": "endcard.mp4",
+ "endcard_len": 4.4,
+ "loud_shot": 0
+}
