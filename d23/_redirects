@@ -8,5 +8,5 @@
 /ar/architects/* https://architects.proda-sa.com/ 301
 /ar/weddings https://weddings.proda-sa.com/ 301
 /ar/weddings/* https://weddings.proda-sa.com/ 301
-/kiosk /files/PRODA-Ramadan-Kiosk-2027-AR.pdf 302
-/kiosk-en /files/PRODA-Ramadan-Kiosk-2027-EN.pdf 302
+/kiosk /ar/ramadan-kiosk/ 302
+/kiosk-en /ramadan-kiosk/ 302
