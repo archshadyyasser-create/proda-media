@@ -182,3 +182,14 @@
 - Saved to PC: 02_Output\PRODA Lama Daily\ramadan-restaurant-facade\ (mp4 + cover).
 - Download note: on /u/0 one _dl2 timed out but the blob arrived later and was still caught by the interceptor (no Save dialog); check _caught before retrying.
 - Leftovers 05:30 (/u/3, 15 cr): sketch-to-3d (6 Jan, reshoot in look B) got plan_v2 (TV-ad) and its s2 take in look B (b_s2_take1.mp4, PASS: words on both large models, phone_sync -60 ms, 228 Hz, similarity 0.94). Frame K_B_f2 saved in IndexedDB. All accounts now below 12 credits (/u/0 ~5, /u/1 ~2, /u/3 ~8; /u/2 5, refreshes 13:03; /u/4 /u/5 belong to the hook job).
+
+## 24 Dec 2026 13:21 (run B) — sketch-to-3d look-B reshoot (6 Jan): 3 of 4 new clips pass, s5 needs a retake; PC went offline
+- Gap check (Metricool 25 Dec - 8 Jan, 3-day ranges): every day has a reel or a YT Short except 31 Dec (reserved: booth teardown film) and 6 Jan (sketch-to-3d posts 477042561/477042571 are DRAFT until this reshoot passes). Took sketch-to-3d (reshoot, gap day). Same-topic 5-7 Jan: no other booth post (4 Jan NRF and 8 Jan Dal ep3 LinkedIn are 2 days away).
+- Look B. DIRECTING technique: same object twice (Peugeot: sketch -> render on a screen -> the real booth with visitors) + cut on the word (render insert on «tshoofah») + J-cut (line 3a over the real booth wide, cut to Lama on the closed lips of the m of «tasmeem»).
+- Shot sizes: detail hook (sketch -> model) -> medium close Lama at the drafting table -> insert hand + monitor -> close render -> wide real booth with visitors (tracking) -> medium Lama in the booth -> endcard.
+- /u/2 (50 at 13:03): s5 7 s (21), s3 voice 5 s (15), s4 wide 4 s (12) = 48. Frames free (8 new, in IndexedDB lama_frames, names in queue.json).
+- s3 voice PASS (words on large-v3 + turbo, phone_sync -40 ms, 225 Hz, sim 0.87). s4 wide OK by eye.
+- s5 take 1: words on both large models, phone_sync PASS -60 ms, aligner prefers walli over walladhi by 20+ points (check_speech's smaller model writes MSA والذي), no weak word; «ونصنّعه» formants and aligner pattern match the old take, so the aligner cannot prove it is better than the 20 Dec one. Pitch 260 Hz vs 225-227 Hz (+15%) -> retake on /u/4 (no hook-job claim or activity there today; it refreshes before the next hook run). Cut plan if it had passed: in 70/24 (lips closed on the m, eyes open), hold 0.73 s, blinks only inside the shot.
+- /u/4 /u/5: the hook job left no ledger line today and /u/4 shows no generation since 21 Dec; /u/4 has >= 42 credits (settings panel, no warning at 42).
+- Edit prepared: make_b.py + endcard (title «من الرسمة… للواقع»). Inserts are slow push-ins on the stills K_B_ins1 and K_B_render1 (no credits).
+- 13:40 the built-in browser became unreachable (Shady's PC offline). Retried once, then scheduled a retry in 3 h. Idea stays in_progress; nothing scheduled.
