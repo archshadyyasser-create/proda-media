@@ -1,0 +1,112 @@
+{
+ "shots": [
+  {
+   "file": "shots/s1_hook_takeB.mp4",
+   "in": 0.625,
+   "len": 2.9,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": [
+    1.0,
+    1.06,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "file": "shots/s2_walk_take1.mp4",
+   "in": 1.0416666666666667,
+   "len": 2.933333333333333,
+   "mode": "vo",
+   "ar": "الزبون يقرر من الواجهة… قبل لا يدخل",
+   "en": "Guests decide at the facade, before they walk in",
+   "a": 0.0,
+   "b": 2.55,
+   "zoom": [
+    1.1,
+    1.1,
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "file": "shots/i1_arch.mp4",
+   "in": 0.25,
+   "len": 1.5666666666666667,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/i2_lantern.mp4",
+   "in": 0.5,
+   "len": 1.1,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/i3_warm.mp4",
+   "in": 0.0,
+   "len": 1.2666666666666666,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/s4_suhoor.mp4",
+   "in": 0.0,
+   "len": 2.5,
+   "mode": "vo",
+   "ar": "وجلسة سحور برّا تشد الناس",
+   "en": "And an outdoor suhoor corner that draws people in",
+   "a": 0.05,
+   "b": 2.35,
+   "zoom": null
+  },
+  {
+   "file": "shots/s5_close_take2.mp4",
+   "in": 1.0,
+   "len": 2.8,
+   "mode": "vo",
+   "ar": "خلّ مطعمك جاهز قبل ٢٠ يناير",
+   "en": "Get your restaurant ready before 20 January",
+   "a": 0.0,
+   "b": 2.65,
+   "zoom": null
+  }
+ ],
+ "extra": [
+  [
+   0,
+   "ليش الناس وقفت هنا؟",
+   "Why did people stop here?",
+   0.2,
+   2.7
+  ],
+  [
+   2,
+   "أقواس ذهبية، فوانيس، وإضاءة دافية",
+   "Golden arches, lanterns and warm light",
+   0.05,
+   3.78
+  ]
+ ],
+ "dialog": "dialog_v1.wav",
+ "music": "/tmp/mus.wav",
+ "endcard": "endcard.mp4",
+ "endcard_len": 4.4,
+ "loud_shot": 0
+}
