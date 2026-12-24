@@ -491,7 +491,7 @@
    "pillar": "رمضان",
    "title_ar": "واجهة مطعمك في رمضان",
    "title_en": "Your restaurant facade for Ramadan",
-   "status": "in_progress",
+   "status": "scheduled",
    "shots": [
     {
      "sec": 4,
@@ -530,12 +530,12 @@
      "mode": "sync",
      "scene": "medium close shot of Lama at night",
      "action": "Lama smiles and speaks",
-     "line_ar": "جهّز مطعمك قبل ٢٠ يناير",
+     "line_ar": "خلّ مطعمك جاهز قبل ٢٠ يناير",
      "sub_en": "Get your restaurant ready before 20 January"
     }
    ],
    "slot": "2027-01-04",
-   "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-04 -> 2027-01-04, 18:00. | 23 Dec 05:20 run A leftovers (/u/1, 12 cr): hook candidate shots/s1_hook_takeA.mp4 (4 s, Start = plain facade, End = lit facade; frames in IndexedDB lama_frames R04_hook_plain / R04_hook_lit, and in /u/1 project 69361655). Camera locked; LED roof line, three laser-cut brass lanterns and the golden laser-cut arch light up/appear at about 1-2 s; two passers-by on the right. Check: the arch and lanterns appear rather than only switch on (they are not in the plain frame) - judge if that reads as a hook reveal or as a fault; a retake could use a start frame with the decor installed but unlit. Audio is Flow native (clicks + street ambience). Only the hook exists: plan the rest as a TV-ad cut (RUNBOOK 0b) before generating Lama shots; 4 Jan is a gap day (no reel or YT Short). | 23 Dec 13:50 run B leftovers (/u/2, 35 cr): plan_v2 written (TV-ad cut); all 4 lines pass line_check; frames R04_walka/R04_walkb made (free) and in IndexedDB; R04_walka chosen for s2 (face 1/6, tarha over the head, closed lips). | 23 Dec 14:05 run B (/u/2, 30 cr, now 5 left): s2 PASS = shots/s2_walk_take1.mp4 (walk-in on dolly-back past the lit facade, start R04_walka): large-v3 + turbo hear every word (الزبون يقرر من الواجهة قبل لا يدخل); medium writes قبل أن but say_check «la» beats «an» by 8.6 (same length), azzaboon beats azzuboon by 6; phone_sync -60 ms (m closed); 234 Hz. CUT: in 25/24 (lips closed on the b of azzaboon, eyes open; voice starts 0.83 s, so J-cut pre 5/24 over the hook), len 88/30 (lips closed from 3.42, last frame eyes open, blink only at 4.75). Silent mouth opening 0.17-0.79 s and a blink 0.79-0.96 s are cut. WARNING: gold Arabic shop lettering slides in at the right edge of the facade from about 3.0 s (x > 660 of 720): use zoom [1.10,1.10,0.45,0.5] on this shot (checked: frame 95 clean at that crop). s5 CANDIDATE (not yet pass) = shots/s5_close_take1.mp4 (chest-up at the arch, start R04_closea, slow push-in): whisper large-v3 + turbo hear جهز مطعمك قبل 20 يناير; phone_sync -60 ms (both m closed); 227 Hz, similarity to s2 0.82; voice 0.67-2.62 s, lips closed from 2.75 s, eyes open to the end (in about 16/24 after the silent mouth opening 0.08-0.62). DOUBT: say_check on the first word leans jahhaz (-93.3) over jahhiz (-99.2) and jaahiz (جاهز) ties jahhiz (-99.6); on accepted takes the aligner favours a over i by 2-4 points (daakhal +3.4, yidkhal +2.2), so +5.9 is only slightly beyond. Listen-decision for the next run: if retaking, change the cause (RUNBOOK 0d.6): line «خَلّ مَطْعَمَك جاهِز قَبْل عِشْرِين يَنايِر» (passes line_check). Still to make: s3 voice take (list line) + 3 detail inserts (arch, lantern, warm light), s4 wide suhoor seating with guests (b-roll) + its voice take; hook take A to judge (decor appears rather than lights up). Frames R04_walka/b, R04_closea/b in IndexedDB and /u/2 project cbd7eec8. | 24 Dec 04:25 run A: started (finish s3 voice + inserts, s4, s5 retake decision, hook judgement).",
+   "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-04 -> 2027-01-04, 18:00. | 23 Dec 05:20 run A leftovers (/u/1, 12 cr): hook candidate shots/s1_hook_takeA.mp4 (4 s, Start = plain facade, End = lit facade; frames in IndexedDB lama_frames R04_hook_plain / R04_hook_lit, and in /u/1 project 69361655). Camera locked; LED roof line, three laser-cut brass lanterns and the golden laser-cut arch light up/appear at about 1-2 s; two passers-by on the right. Check: the arch and lanterns appear rather than only switch on (they are not in the plain frame) - judge if that reads as a hook reveal or as a fault; a retake could use a start frame with the decor installed but unlit. Audio is Flow native (clicks + street ambience). Only the hook exists: plan the rest as a TV-ad cut (RUNBOOK 0b) before generating Lama shots; 4 Jan is a gap day (no reel or YT Short). | 23 Dec 13:50 run B leftovers (/u/2, 35 cr): plan_v2 written (TV-ad cut); all 4 lines pass line_check; frames R04_walka/R04_walkb made (free) and in IndexedDB; R04_walka chosen for s2 (face 1/6, tarha over the head, closed lips). | 23 Dec 14:05 run B (/u/2, 30 cr, now 5 left): s2 PASS = shots/s2_walk_take1.mp4 (walk-in on dolly-back past the lit facade, start R04_walka): large-v3 + turbo hear every word (الزبون يقرر من الواجهة قبل لا يدخل); medium writes قبل أن but say_check «la» beats «an» by 8.6 (same length), azzaboon beats azzuboon by 6; phone_sync -60 ms (m closed); 234 Hz. CUT: in 25/24 (lips closed on the b of azzaboon, eyes open; voice starts 0.83 s, so J-cut pre 5/24 over the hook), len 88/30 (lips closed from 3.42, last frame eyes open, blink only at 4.75). Silent mouth opening 0.17-0.79 s and a blink 0.79-0.96 s are cut. WARNING: gold Arabic shop lettering slides in at the right edge of the facade from about 3.0 s (x > 660 of 720): use zoom [1.10,1.10,0.45,0.5] on this shot (checked: frame 95 clean at that crop). s5 CANDIDATE (not yet pass) = shots/s5_close_take1.mp4 (chest-up at the arch, start R04_closea, slow push-in): whisper large-v3 + turbo hear جهز مطعمك قبل 20 يناير; phone_sync -60 ms (both m closed); 227 Hz, similarity to s2 0.82; voice 0.67-2.62 s, lips closed from 2.75 s, eyes open to the end (in about 16/24 after the silent mouth opening 0.08-0.62). DOUBT: say_check on the first word leans jahhaz (-93.3) over jahhiz (-99.2) and jaahiz (جاهز) ties jahhiz (-99.6); on accepted takes the aligner favours a over i by 2-4 points (daakhal +3.4, yidkhal +2.2), so +5.9 is only slightly beyond. Listen-decision for the next run: if retaking, change the cause (RUNBOOK 0d.6): line «خَلّ مَطْعَمَك جاهِز قَبْل عِشْرِين يَنايِر» (passes line_check). Still to make: s3 voice take (list line) + 3 detail inserts (arch, lantern, warm light), s4 wide suhoor seating with guests (b-roll) + its voice take; hook take A to judge (decor appears rather than lights up). Frames R04_walka/b, R04_closea/b in IndexedDB and /u/2 project cbd7eec8. | 24 Dec 04:25 run A: started (finish s3 voice + inserts, s4, s5 retake decision, hook judgement). | 24 Dec 05:10 run A: SCHEDULED 4 Jan 18:00 (Metricool 483533484 IG REEL+TikTok+YT Short) + story 483533501 (18:30); no LinkedIn (4 Jan has NRF). Reel lama/auto/out/ramadan-restaurant-facade/PRODA_Lama_ramadan-restaurant-facade.mp4 (19.3 s, -14.0 LUFS), make.py + spec.json. New shots: s1_hook_takeB (Start = unlit facade with the decor installed, End = R04_hook_lit: lights switch on, nothing appears; /u/1), i1_arch / i2_lantern / i3_warm detail inserts (/u/1, frames free from R04_closea ref), s4_suhoor wide in use (/u/3; waiter shirt shows a printed mark after 2.7 s, only 0-2.5 s used), s3_voice_take1/2 + s4_voice_take1 (/u/0, start R04_closea; R04_closeb was BLOCKED once as \"prominent person\"), s5_close_take2 (/u/3) with the simpler line (khall matTamak jaahiz...). Hook text: ليش الناس وقفت هنا؟",
    "look": "G",
    "plan_v2": {
     "technique": "cut on the word (list line) + people using the space + L-cut ending (DIRECTING.md)",
@@ -570,10 +570,15 @@
       "n": 5,
       "size": "close",
       "what": "Lama chest-up at the facade, then L-cut to guests entering under the arch",
-      "line": "جَهِّز مَطْعَمَك قَبْل عِشْرِين يَنايِر",
-      "heard": "jahhiz matTamak gabl ishreen yanaayir"
+      "line": "خَلّ مَطْعَمَك جاهِز قَبْل عِشْرِين يَنايِر",
+      "heard": "khall matTamak jaahiz gabl ishreen yanaayir"
      }
     ]
+   },
+   "metricool": {
+    "reel": 483533484,
+    "story": 483533501,
+    "date": "2027-01-04 18:00 / 18:30"
    }
   },
   {
@@ -626,8 +631,47 @@
     }
    ],
    "slot": "2027-01-06",
-   "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-23 -> 2026-12-25, 18:00. | 19 Dec leftover credits (sh.yasser u/3): s2 and s5 done and passed QA (words 1.0, phone_sync PASS -60 ms both), files lama/auto/out/sketch-to-3d/shots/s2.mp4 (in 16/24, voice 0.74-2.18) and s5.mp4 (in 16/24, voice 0.70-2.62). Look A. Frames in IndexedDB K_f2b (drafting table, chest-up) and K_f5 (inside a finished booth). Still to make: s1 hook, s3, s4. Same-topic: this is a booth reel; 24 Dec brief-checklist caption was kept on event decor (no booth words). | 20 Dec 16:05 Riyadh run (dawn run fired 12 h late): frames K_hook, K_f3 (office + screen with the booth render), K_f4 (in the booth, mid-thigh up) saved in IndexedDB lama_frames. s3 take 1 (u/3 project a9922e66) downloaded = lama/auto/out/sketch-to-3d/shots/s3.mp4: words 0.99 (medium), check_speech FAIL only on corr lag +167 ms, phone_sync NOT RUN YET; looked at frames: faces camera, lips closed after the line. Generated but NOT downloaded: hook s1 (u/2 project 233c679c-dd2f-4194-af84-10e414fa8bc2, 4 s) and s4 take 1 (u/3 project a9922e66-8a3e-44c6-a5b2-7fcc50844b3e, 5 s). Download them without spending credits. BLOCKED ~16:30: the built-in browser got signed out of ALL Google accounts (Flow 401, accounts.google.com lists no account). Credits left: u/2 2, u/3 20, u/0 2, u/1 2. | 20 Dec 17:05 (Shady re-signed the accounts): hook s1 (u/2) and s4 take 1 (u/3) downloaded (SHA OK). Words: s3, s4 heard in full by large-v3-turbo; s1 no speech. phone_sync PASS s3 (-80 ms), s4 (-60 ms). In-points s2 16/24, s3 0, s4 12/24 (pre-speech mouth 0-0.5 s trimmed), s5 16/24. Pitch medians 230/232/241/231 Hz. Final reel 19.9 s, -13.2 LUFS, all 22 words in order on large-v3 and turbo. SAME-TOPIC: 26 Dec Dal ep3 is a booth episode, so the reel moved from 25 Dec to 6 Jan 18:00 (5-7 Jan have no booth post; 6 Jan already has LinkedIn -> none). Metricool 477033100 (IG/TT/YT 6 Jan 18:00), story 477033121 (18:30); media byte-identical to the repo files. | 20 Dec 17:15 Shady: Lama always wears the same outfit (look A) - the approved looks never reached a reel. RESHOOT s2-s5 in look B (camel) before 5 Jan from leftover credits (hook s1 has no Lama and stays). The 6 Jan post 477033100/477033121 stays with the look-A version as a fallback; when the look-B reel passes QA, replace its media and cover with updateScheduledPost and read it back. | 20 Dec 17:13 Shady: cuts look snatched and odd, «ونصنّعه لك» pronounced wrong. Found: cuts landed on blinks (end of s2, start and end of s5), s4 wide -> s5 close in the same booth is a jump cut, s2/s5 only 2.3 s. Both Metricool posts set to DRAFT (ids now 477042561 reel, 477042571 story); they will not publish. Reshoot in look B: s2, s3, and ONE continuous 8 s booth take with both lines (s4+s5), s5 line with tashkeel «صَمِّمْ مَعَنا، وِنْصَنِّعَه لَك»; then replace the drafts' media and set draft false only after the new edit QA (runbook 3b).",
-   "look": "B"
+   "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-23 -> 2026-12-25, 18:00. | 19 Dec leftover credits (sh.yasser u/3): s2 and s5 done and passed QA (words 1.0, phone_sync PASS -60 ms both), files lama/auto/out/sketch-to-3d/shots/s2.mp4 (in 16/24, voice 0.74-2.18) and s5.mp4 (in 16/24, voice 0.70-2.62). Look A. Frames in IndexedDB K_f2b (drafting table, chest-up) and K_f5 (inside a finished booth). Still to make: s1 hook, s3, s4. Same-topic: this is a booth reel; 24 Dec brief-checklist caption was kept on event decor (no booth words). | 20 Dec 16:05 Riyadh run (dawn run fired 12 h late): frames K_hook, K_f3 (office + screen with the booth render), K_f4 (in the booth, mid-thigh up) saved in IndexedDB lama_frames. s3 take 1 (u/3 project a9922e66) downloaded = lama/auto/out/sketch-to-3d/shots/s3.mp4: words 0.99 (medium), check_speech FAIL only on corr lag +167 ms, phone_sync NOT RUN YET; looked at frames: faces camera, lips closed after the line. Generated but NOT downloaded: hook s1 (u/2 project 233c679c-dd2f-4194-af84-10e414fa8bc2, 4 s) and s4 take 1 (u/3 project a9922e66-8a3e-44c6-a5b2-7fcc50844b3e, 5 s). Download them without spending credits. BLOCKED ~16:30: the built-in browser got signed out of ALL Google accounts (Flow 401, accounts.google.com lists no account). Credits left: u/2 2, u/3 20, u/0 2, u/1 2. | 20 Dec 17:05 (Shady re-signed the accounts): hook s1 (u/2) and s4 take 1 (u/3) downloaded (SHA OK). Words: s3, s4 heard in full by large-v3-turbo; s1 no speech. phone_sync PASS s3 (-80 ms), s4 (-60 ms). In-points s2 16/24, s3 0, s4 12/24 (pre-speech mouth 0-0.5 s trimmed), s5 16/24. Pitch medians 230/232/241/231 Hz. Final reel 19.9 s, -13.2 LUFS, all 22 words in order on large-v3 and turbo. SAME-TOPIC: 26 Dec Dal ep3 is a booth episode, so the reel moved from 25 Dec to 6 Jan 18:00 (5-7 Jan have no booth post; 6 Jan already has LinkedIn -> none). Metricool 477033100 (IG/TT/YT 6 Jan 18:00), story 477033121 (18:30); media byte-identical to the repo files. | 20 Dec 17:15 Shady: Lama always wears the same outfit (look A) - the approved looks never reached a reel. RESHOOT s2-s5 in look B (camel) before 5 Jan from leftover credits (hook s1 has no Lama and stays). The 6 Jan post 477033100/477033121 stays with the look-A version as a fallback; when the look-B reel passes QA, replace its media and cover with updateScheduledPost and read it back. | 20 Dec 17:13 Shady: cuts look snatched and odd, «ونصنّعه لك» pronounced wrong. Found: cuts landed on blinks (end of s2, start and end of s5), s4 wide -> s5 close in the same booth is a jump cut, s2/s5 only 2.3 s. Both Metricool posts set to DRAFT (ids now 477042561 reel, 477042571 story); they will not publish. Reshoot in look B: s2, s3, and ONE continuous 8 s booth take with both lines (s4+s5), s5 line with tashkeel «صَمِّمْ مَعَنا، وِنْصَنِّعَه لَك»; then replace the drafts' media and set draft false only after the new edit QA (runbook 3b). | 24 Dec 05:30 run A leftovers (/u/3, 15 cr): plan_v2 written (TV-ad). New look-B frame K_B_f2 (camel, drafting table, face 1/5) made free. b_s2_take1.mp4 PASS: large-v3 + turbo hear كل مشروع يبدأ برسمة (0.98-1.00); phone_sync PASS -60 ms (m b b m closed); aligner yibda = yabda (tie, inside the a-bias); 228 Hz, similarity 0.94 to the look-A s2. Silent mouth opening 0.21-0.83 s -> cut in at 24/24 on the closed lips of the m, \"kull\" 4/24 J-cut; voice ends 2.50 s, lips closed and eyes open to 4.9 s. Still to make: s3 voice + 2 inserts, s4 real-booth wide, s5 8 s booth take (both lines). Posts 477042561/477042571 stay DRAFT.",
+   "look": "B",
+   "plan_v2": {
+    "technique": "cut on the word + same object twice (Peugeot: sketch -> 3D -> real booth) + J-cuts (DIRECTING.md)",
+    "look": "B (camel), frame K_B_f2 in IndexedDB lama_frames and /u/3 project cffdeb33",
+    "shots": [
+     {
+      "n": 1,
+      "size": "detail/wide",
+      "what": "hook: pencil sketch lifts into a glowing 3D booth model (existing shots/s1.mp4, no Lama)"
+     },
+     {
+      "n": 2,
+      "size": "medium close, slow dolly-in",
+      "what": "Lama behind the drafting table taps the booth sketch (DONE: shots/b_s2_take1.mp4, in 24/24, J-cut 4/24)",
+      "line": "كُلّ مَشْروع يِبْدَأ بِرَسْمَة",
+      "heard": "kull mashroo yibda birasma"
+     },
+     {
+      "n": 3,
+      "size": "detail inserts cut on the words",
+      "what": "designer hand rotating the 3D booth on a screen (on «tasmeem»), close of the render turning (on «tshoofah»); voice = a Lama take of the line (VO)",
+      "line": "نْحَوِّلْها تَصْمِيم ثُلاثِي الأَبْعاد تْشُوفَه قَبْل التَّنْفِيذ",
+      "heard": "nhawwilha tasmeem thulaathi al-ab3aad tshoofah gabl at-tanfeedh"
+     },
+     {
+      "n": 4,
+      "size": "wide",
+      "what": "the real finished booth matching the render, visitors walking in (same object as the render: Peugeot proof); workers in black PRODA vests if any",
+      "line": "(VO of 5a)"
+     },
+     {
+      "n": 5,
+      "size": "medium, Lama inside the booth, one continuous 8 s take (no jump cut)",
+      "what": "Lama walks a step into the real booth and turns to camera",
+      "line": "وِاللِّي تْشُوفَه فِي التَّصْمِيم، تِلْقاه فِي الواقِع… صَمِّمْ مَعَنا، وِنْصَنِّعَه لَك",
+      "heard": "willi tshoofah fit-tasmeem, tilgaah fil-waaqi3... sammim ma3ana, winsanni3ah lak"
+     }
+    ],
+    "line_check": "all 4 lines OK on 24 Dec"
+   }
   },
   {
    "n": 14,
