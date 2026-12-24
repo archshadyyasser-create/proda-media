@@ -193,3 +193,4 @@
 - /u/4 /u/5: the hook job left no ledger line today and /u/4 shows no generation since 21 Dec; /u/4 has >= 42 credits (settings panel, no warning at 42).
 - Edit prepared: make_b.py + endcard (title «من الرسمة… للواقع»). Inserts are slow push-ins on the stills K_B_ins1 and K_B_render1 (no credits).
 - 13:40 the built-in browser became unreachable (Shady's PC offline). Retried once, then scheduled a retry in 3 h. Idea stays in_progress; nothing scheduled.
+- 16:46 retry 1: PC still offline (bridge unreachable twice). Retry 2 set for 20:10 (after Flow's ~17:00-20:00 free-generation block; 3 h would have landed inside it).
