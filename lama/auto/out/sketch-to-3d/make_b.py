@@ -6,13 +6,13 @@
 # Inserts are slow push-ins made here from the Flow stills K_B_ins1 / K_B_render1 (shots/i1_screen.jpg, shots/i2_render.jpg).
 import json, subprocess, numpy as np, wave, os, sys
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
-S5 = sys.argv[1] if len(sys.argv) > 1 else 'shots/b_s5_take1.mp4'
-S5_IN = float(sys.argv[2]) if len(sys.argv) > 2 else 70/24      # first frame of Lama on camera (lips closed, eyes open)
-S5_VOICE = float(sys.argv[3]) if len(sys.argv) > 3 else 1.70    # first syllable of "willi" in the s5 take
+S5 = sys.argv[1] if len(sys.argv) > 1 else 'shots/b_s5_take3.mp4'
+S5_IN = float(sys.argv[2]) if len(sys.argv) > 2 else 41/24      # first frame of Lama on camera (lips closed, eyes open)
+S5_VOICE = float(sys.argv[3]) if len(sys.argv) > 3 else 0.52    # first syllable of "willi" in the s5 take
 M = '/tmp/mus.wav'
 if not os.path.exists(M):
     subprocess.check_call(['ffmpeg','-v','error','-y','-i','../../../../tools/lama/music/PRODA_Andalus_03_Calm_VO_Full.mp3','-t','30','-af','volume=4.8dB',M])
-for jpg, mp4, sec, z in (('shots/i1_screen.jpg','shots/i1_screen.mp4',2.6,(1.00,1.08)), ('shots/i2_render.jpg','shots/i2_render.mp4',2.2,(1.04,1.12))):
+for jpg, mp4, sec, z in (('shots/i1_screen.jpg','shots/i1_screen.mp4',2.6,(1.00,1.08)), ('shots/i2_render.jpg','shots/i2_render.mp4',2.2,(1.00,1.06))):
     if not os.path.exists(mp4):
         N = int(sec*30)
         subprocess.check_call(['ffmpeg','-v','error','-y','-loop','1','-i',jpg,'-t',str(sec),'-vf',
@@ -27,14 +27,14 @@ shots = [
  K('shots/i1_screen.mp4', 0.0, 59/30, 'vo', 'نحولها تصميم ثلاثي الأبعاد', 'We turn it into a 3D design', 0.10, 1.93),
  K('shots/i2_render.mp4', 0.0, 57/30, 'vo', 'تشوفه قبل التنفيذ', 'that you see before we build', 0.00, 1.80),
  K('shots/b_s4_wide_take1.mp4', 0.30, WIDE_LEN, 'vo', 'واللي تشوفه في التصميم', 'What you see in the design', 0.0, 0.0),
- K(S5, S5_IN, 122/30, 'vo', 'تلقاه في الواقع', 'is what you get in real life', 0.05, 1.25),
+ K(S5, S5_IN, 129/30, 'vo', 'تلقاه في الواقع', 'is what you get in real life', 0.30, 1.35),
 ]
 st = np.cumsum([0] + [s['len'] for s in shots]).tolist()
 # line 3a is heard over the wide: subtitle from its first syllable to the cut
 v_on = WIDE_LEN - (S5_IN - S5_VOICE)
 shots[4]['a'] = round(v_on, 3); shots[4]['b'] = round(WIDE_LEN - 0.02, 3)
 extra = [[0, 'من الرسمة… للواقع', 'From sketch to reality', 0.25, 3.30],
-         [5, 'صمّم معنا… ونصنّعه لك', 'Design it with us, we build it for you', 1.45, 3.45]]   # s5 take 1: sammim 4.45, lak ends 6.2
+         [5, 'صمّم معنا… ونصنّعه لك', 'Design it with us, we build it for you', 1.72, 3.60]]   # s5 take 3: tilgaah 2.07, sammim 3.49, lak ends 5.15, lips closed 5.375
 S2_PRE = 4/24
 voice = [('shots/b_s2_take1.mp4', 24/24 - S2_PRE, shots[1]['len'] + S2_PRE, st[1] - S2_PRE),
          ('shots/b_s3_voice_take1.mp4', S3_IN, 3.75 - S3_IN, st[2]),

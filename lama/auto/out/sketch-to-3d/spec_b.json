@@ -1,0 +1,91 @@
+{
+ "shots": [
+  {
+   "file": "shots/s1.mp4",
+   "in": 0.3,
+   "len": 3.4,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/b_s2_take1.mp4",
+   "in": 1.0,
+   "len": 2.8,
+   "mode": "vo",
+   "ar": "كل مشروع يبدأ برسمة",
+   "en": "Every project starts with a sketch",
+   "a": 0.0,
+   "b": 1.55,
+   "zoom": null
+  },
+  {
+   "file": "shots/i1_screen.mp4",
+   "in": 0.0,
+   "len": 1.9666666666666666,
+   "mode": "vo",
+   "ar": "نحولها تصميم ثلاثي الأبعاد",
+   "en": "We turn it into a 3D design",
+   "a": 0.1,
+   "b": 1.93,
+   "zoom": null
+  },
+  {
+   "file": "shots/i2_render.mp4",
+   "in": 0.0,
+   "len": 1.9,
+   "mode": "vo",
+   "ar": "تشوفه قبل التنفيذ",
+   "en": "that you see before we build",
+   "a": 0.0,
+   "b": 1.8,
+   "zoom": null
+  },
+  {
+   "file": "shots/b_s4_wide_take1.mp4",
+   "in": 0.3,
+   "len": 2.4,
+   "mode": "vo",
+   "ar": "واللي تشوفه في التصميم",
+   "en": "What you see in the design",
+   "a": 1.212,
+   "b": 2.38,
+   "zoom": null
+  },
+  {
+   "file": "shots/b_s5_take3.mp4",
+   "in": 1.7083333333333333,
+   "len": 4.3,
+   "mode": "vo",
+   "ar": "تلقاه في الواقع",
+   "en": "is what you get in real life",
+   "a": 0.3,
+   "b": 1.35,
+   "zoom": null
+  }
+ ],
+ "extra": [
+  [
+   0,
+   "من الرسمة… للواقع",
+   "From sketch to reality",
+   0.25,
+   3.3
+  ],
+  [
+   5,
+   "صمّم معنا… ونصنّعه لك",
+   "Design it with us, we build it for you",
+   1.72,
+   3.6
+  ]
+ ],
+ "dialog": "dialog_b.wav",
+ "music": "/tmp/mus.wav",
+ "endcard": "endcard.mp4",
+ "endcard_len": 4.4,
+ "loud_shot": 0
+}
