@@ -16,3 +16,4 @@
 - 2026-12-23 04:30 | Lama run A: ramadan-tent-corporate RESHOT (scheduled 3 Jan) + ramadan-restaurant-facade hook | /u/0, /u/1, /u/3 | 141 | done 05:25 (left: /u/0 2, /u/1 2, /u/3 5; /u/2 not touched)
 - 2026-12-23 13:25 | Lama run B: ramadan-tent-corporate s2 retake (maqarrkum fix), then leftovers on ramadan-restaurant-facade | /u/2 shady.y.ksa | 45 | done 14:10 (tent s2 15, restaurant s2 15 + s5 15; /u/2 has 5 left)
 - 2026-12-24 04:25 | Lama run A: ramadan-restaurant-facade (slot 4 Jan): s3 voice + inserts, s4, s5 | /u/0, /u/1, /u/3 | ~110 | done 05:35 (/u/0 45, /u/1 48, /u/3 42 incl. sketch-to-3d s2; left /u/0 ~5, /u/1 ~2, /u/3 ~8; /u/2 /u/4 /u/5 not touched)
+- 2026-12-24 13:25 | Lama run B: sketch-to-3d (slot 6 Jan, look B) s3 voice, s5 8 s booth take, inserts + s4 wide | /u/2 shady.y.ksa (+ /u/4 /u/5 only if the hook job left >= 12 and its line says done) | ~50 | planned
