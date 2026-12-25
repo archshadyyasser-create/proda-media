@@ -49,3 +49,16 @@ Batch 2 failed: the crate was slammed to the ground, the vest logo was wrong ("P
 - Logo: put PRODA LARGE ACROSS THE BACK of the vest and shoot from behind the workers. Chest logos came out with a white D; back logos held the gold D in every frame of the video.
 - Frames mode with an approved Start and End image kept the crate and lantern size steady. Describe the action as one simple forward motion ("hinged panel swings open like a door and never closes again"); a two-man lift made the panel close again mid-shot.
 - Foam hot-wire reveal without people fails: Omni bulges the carving out of the flat block and throws the slabs. Next try needs a worker (back logo) lifting the last offcut away by hand, or a real factory clip.
+
+## Research 25 Dec 2026 (Shady: research deeper, stronger hooks)
+- Reels: the hook must land in 1.0-1.5 s; first frame = the hook; text readable in 1.5 s; visual + text + sound together. Pattern-interrupt and curiosity hooks hold best at 3 s.
+- 2026 audiences reject polished AI; "real/raw" process content wins; AI is fine only when nobody is fooled and nothing human-object complex is asked of it (our bear/mall/measure passed, crate/foam failed).
+- Formats to use: render vs reality (design -> real), process reveal ("The process" trend), photo-inside-photo endless zoom (Dec 2026), FOOH giant object in real place (only with a message).
+- Built: PRODA_Recap_12_Projects.mp4 (photo-inside-photo zoom through 12 REAL website projects + 2027 end card, loops). Waiting Shady's OK; proposed slot 2 Jan 21:00. Hook does NOT say 2026 (G20/FII are older projects).
+
+## Shady's TikTok reference 25 Dec: @djarnovanderhoff art process (15 s, 108K likes, 7.5K saves, 3K shares)
+- Cover/frame 1: maker holding the finished textured foam panel (result first, then process).
+- 0-6 s raw phone close-ups: hot knife carving foam scallops, hand pulling chunks out (tactile, real sound, no text).
+- ~7 s pattern interrupt: cracks an EGG into the mixing cup ("why an egg?") -> comments.
+- 10-15 s gloved hand smearing the mix into the cavities; ends mid-process with no reveal = part 1 of a series, caption promises the final look.
+- PRODA version: raw factory clips, no burned text, one odd step that makes people ask (e.g. foam dust like snow, coffee in the paint, a giant hand on a small table), cut before the final reveal, "part 2 tomorrow". Needs RAW clips from PRODA Studio\01_Input on Shady's PC (the edited factory reels have text burned in).
