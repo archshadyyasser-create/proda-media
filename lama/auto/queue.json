@@ -1240,7 +1240,139 @@
    ],
    "slot": "2027-01-11",
    "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-09 -> 2027-01-11, 18:00.",
-   "look": "F"
+   "look": "F",
+   "director_notes": {
+    "written": "2026-12-25 by the ad-study task (DIRECTING.md lessons 6-10 of 25 Dec, plus base rules). Suggested shot plan for the production run; spoken lines are unchanged from shots[] and every take still goes through RUNBOOK 0d.",
+    "title_fix": "title_ar says «بطول ٣ أمتار» but 3 m is not in the allowed facts (RUNBOOK 0). Keep it off the cover, the on-screen text and the caption unless Shady confirms it; suggested cover/caption: «الخيل العربية… مجسم لاحتفال يوم التأسيس».",
+    "line_tashkeel": [
+     "الخَيْل العَرَبِيَّة… مِن رُمُوز يَوْم التَّأْسِيس",
+     "نِنْحَتْها بِالحَجْم اللّي تِبِيه ونْشَطِّبْها في مَصْنَعْنا",
+     "وتْصِير نُقْطَة التَّصْوِير في احْتِفالَك",
+     "احْجِز قَبْل واحِد وثَلاثِين يَنايِر"
+    ],
+    "line_romanized": [
+     "al-khayl al-'arabiyya… min rumooz yawm at-ta'sees",
+     "ninhat-ha bil-hajm illi tibeeh w-nshattib-ha fi masna'na",
+     "w-tseer nuqtat at-tasweer fi ihtifaalak",
+     "ihjiz gabl waahid w-thalaatheen yanaayir"
+    ],
+    "line_note": "All four tashkeel lines printed OK on line_check.py (25 Dec). Line 4: write the date as words in the prompt (subtitle still shows 31 January); say_check «tibeeh» vs «tabeeh» and «nshattib-ha» vs «nshatib-ha».",
+    "techniques": [
+     "Ministry of Tourism A Living History: the hook is a transformation in one locked Flow start/end shot: a living Arabian horse rears and freezes into the gold sculpture",
+     "Hornbach Just A Board: the same horse (live, foam, painted, installed) is in every single shot, Lama's included",
+     "King Salman Park: process stages in the same pose and framing (raw foam -> carved -> gold) before the finished reveal",
+     "Mercedes Art of Craftsmanship: one museum shot of the finished horse (dark bay, single top light, slow orbit), Lama walks in as guide",
+     "stc Founding Day sound: hoof SFX alone on the hook, percussion enters on the first factory insert, full bed only on the plaza reveal",
+     "Base rules: list line one insert per word cut on the first syllable; J-cut into line 1 and line 3; L-cut ending over the product"
+    ],
+    "look": "F (keep)",
+    "plan": [
+     {
+      "t": "0.0-0.8",
+      "size": "detail",
+      "lama": false,
+      "frame_spec": "macro, 120 fps feel, golden hour backlight, ground level",
+      "shot": "a horse's hoof strikes sand in a heritage plaza, a puff of dust; SFX hoof thud alone, no music"
+     },
+     {
+      "t": "0.8-3.0",
+      "size": "wide, low angle",
+      "lama": false,
+      "frame_spec": "24 mm, LOCKED camera, chest-low; Flow start frame = real Arabian horse mid-rear, end frame = the same pose as a gold sculpture on a plinth, Najdi mud-brick walls behind",
+      "shot": "the horse rears and freezes into the gold sculpture in a burst of dust; one low drum hit on the freeze"
+     },
+     {
+      "t": "3.0-4.2",
+      "size": "close",
+      "lama": false,
+      "frame_spec": "85 mm, rack focus from dust to the gold mane",
+      "shot": "the gold head and mane as the dust settles",
+      "line": "الخيل العربية… (J-cut: voice starts at 2.7 over the freeze, voice over)"
+     },
+     {
+      "t": "4.2-6.4",
+      "size": "medium, tracking",
+      "lama": true,
+      "frame_spec": "35 mm, lateral track; MATCH CUT: same rearing pose and screen position as the previous shot",
+      "shot": "PRODA factory: the same horse in raw white foam; Lama (look F) walks past it toward camera and turns to camera, her hand resting on its base",
+      "line": "من رموز يوم التأسيس (on camera)"
+     },
+     {
+      "t": "6.4-7.4",
+      "size": "detail",
+      "lama": false,
+      "frame_spec": "macro, side light; percussion enters on this cut",
+      "shot": "a CNC router bit carves the foam mane, white chips fly",
+      "line": "ننحتها (cut on «nin»)"
+     },
+     {
+      "t": "7.4-8.8",
+      "size": "medium-wide, rack focus",
+      "lama": false,
+      "frame_spec": "50 mm, rack focus foreground -> background, slow push",
+      "shot": "a small desk maquette of the same horse on a workbench in front, focus pulls to the full-size foam horse behind with a worker in a black PRODA vest beside it for scale (Peugeot proof of 'any size', no numbers)",
+      "line": "بالحجم اللي تبيه"
+     },
+     {
+      "t": "8.8-10.2",
+      "size": "close",
+      "lama": false,
+      "frame_spec": "50 mm, paint booth, soft top light",
+      "shot": "a gloved hand passes a spray gun over the sanded neck, the white surface turns gold in one pass",
+      "line": "ونشطبها (cut on «wa»)"
+     },
+     {
+      "t": "10.2-12.2",
+      "size": "medium, slow orbit",
+      "lama": true,
+      "frame_spec": "35 mm, slow 20-degree orbit, dark factory bay, single top spotlight (museum look)",
+      "shot": "the finished gold horse on a plinth; Lama steps into the light beside it and presents it with an open hand",
+      "line": "في مصنعنا (on camera)"
+     },
+     {
+      "t": "12.2-13.4",
+      "size": "medium, crane up",
+      "lama": false,
+      "frame_spec": "35 mm, crane up with the load, night work lights",
+      "shot": "crew in black PRODA vests guide the horse as a crane lowers it onto the plaza plinth",
+      "line": "وتصير (J-cut: line 3 voice starts here, voice over)"
+     },
+     {
+      "t": "13.4-14.8",
+      "size": "wide",
+      "lama": false,
+      "frame_spec": "24 mm, slow dolly in; full music bed starts on this cut",
+      "shot": "daytime plaza: families gather around the gold horse, a child points up at it",
+      "line": "نقطة التصوير (cut on «nug»)"
+     },
+     {
+      "t": "14.8-15.8",
+      "size": "close, over the shoulder",
+      "lama": false,
+      "frame_spec": "50 mm, shallow focus",
+      "shot": "a hand holds a phone framing a family in front of the horse, the thumb taps and the screen flashes white (no app UI, no text, no logos)",
+      "line": "في احتفالك (cut on the tap)"
+     },
+     {
+      "t": "15.8-18.0",
+      "size": "medium close",
+      "lama": true,
+      "frame_spec": "50 mm, slow push in, the horse soft behind her",
+      "shot": "Lama in the plaza takes one step into frame and speaks to camera",
+      "line": "احجز قبل ٣١ يناير (on camera; prompt the date in words)"
+     },
+     {
+      "t": "18.0-21.0",
+      "size": "wide (bookend)",
+      "lama": false,
+      "frame_spec": "24 mm, low angle, same camera position as the hook",
+      "shot": "the gold horse at golden hour with visitors around it; hold, then endcard",
+      "line": "(L-cut: music resolves, no new line)"
+     }
+    ],
+    "budget": "Per RUNBOOK 0e every insert is a real 3 s Omni Flash clip from a free Nano Banana start frame (no still push-ins): inserts at 0.0, 3.0, 6.4, 7.4, 8.8, 12.2, 13.4, 14.8, 18.0 = 9 clips. Hook 0.8 = one Flow start/end-frame clip. Lama takes: 4 (factory walk line 1, line 2 take used as VO with only «في مصنعنا» on camera in the dark bay, a plaza take for line 3 used as VO only, plaza medium close line 4). Spend credits first on the hook and the gold-spray close. Note: the budget lines in n=5 and n=3 still say 'free stills + parallax-25d'; RUNBOOK 0e overrides them.",
+    "rules_check": "Product (the horse) on screen in all 13 shots, as main subject in 10 of them; no two shots in a row share a size; Lama walks or steps in all 3 of her on-camera shots and is never the only subject; workers in black PRODA vests (Nano Banana garbles the logo: keep chests soft or show backs, RUNBOOK 25 Dec note); factory always «مصنع»; no Christmas/winter imagery, no signs, client names, logos or invented numbers (the 3 m in the title is held back, see title_fix)."
+   }
   },
   {
    "n": 17,

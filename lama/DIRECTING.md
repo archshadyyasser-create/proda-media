@@ -44,3 +44,31 @@ Link: https://thesweetshop.tv/notes/why-ikea-was-inspired-by-life-in-its-latest-
 Link: https://www.thedrum.com/awards-case-study/135-shots-across-five-environments-started-with-a-gopro-and-hand-drawn-scamps (video: https://player.vimeo.com/video/1212341101)
 - Process (as stated): hand-drawn storyboard for every shot; each shot then got a "highly refined still image" (style frame) fixing lens, perspective, angle, lighting and environment, paired with GoPro body-cam reference footage; 135 finished shots in five environments; the client's real equipment was added as an unbranded 3D model and branded only in compositing; every shot reviewed and art-directed by hand.
 - Use for Lama: before any Flow video, write a one-line frame spec per shot (size, lens mm, camera height, light direction, what moves) and approve the still start frame against it. Keep signs, text and other logos out of generated frames and add the PRODA wordmark in the edit (the black PRODA vests on workers stay, RUNBOOK 0).
+
+### 25 Dec 2026 study (angle: Saudi Founding Day films and campaigns, craft and making films, product-as-sculpture)
+Note: none of these pages gives a full shot-by-shot list or the first 1.5 s. Only what the pages state is written here; where a page is silent it says so.
+
+**6. Saudi Ministry of Tourism — "A Living History" (page slug "a-living-past"), Founding Day film, Feb 2026.** Agency Takkah, CD Anwar Ramadan; director not listed.
+Link: https://www.adsoftheworld.com/campaigns/a-living-past (film file on the page: https://video.adsoftheworld.com/1lya5p6iwxoye5ray3g6y3p9cutc.mp4)
+- Story (as stated): a young boy visits a museum on Founding Day; "What begins as a family outing turns into a journey across time. Paintings expand. Maps move. Walls breathe." He reaches Diriyah and walks the mud walls through Turaif. Stated aim: the past "is lived as a memory still in motion", not rebuilt as a spectacle. A child is the viewpoint. Shot sizes, cut rhythm, opening and ending not stated.
+- Use for Lama: the transition IS the hook. Use one Flow start/end-frame shot where a still thing comes alive or a living thing turns into the product (a real horse freezing into the gold sculpture, a drawing turning into the foam piece), camera locked so only the subject changes.
+
+**7. King Salman Park — Founding Day campaign, Feb 2026.** Agencies Webedia, Edelman and Nuss; artist Mohammed Alajlan. CampaignME, 9 Mar 2026.
+Link: https://campaignme.com/king-salman-parks-saudi-founding-day-campaign-gains-28-8-million-impressions/ (BTS film: https://youtu.be/Bc7aZ752ryk)
+- What it did (as stated): a 75 m hoarding in Riyadh; Arabic letters drawn into "flowing, life-like movements"; a five-day teaser of posts going from "blank canvas to completed masterpiece"; reveal live at 12 am on 22 Feb. The page reports a 42% average video view-through rate, and above 70% for the behind-the-scenes films. Film shots not described.
+- Use for Lama: process beats the finished piece for watch time. Show the same object at three stages in the same framing (raw block -> carved -> painted), each stage 1 s, before the finished reveal.
+
+**8. stc — "Founding Day", 2026 (sound by WithFeeling, Dubai).** LBB lists only the music credit; agency and director not named.
+Link: https://lbbonline.com/work/176082 (the same studio's NDF Saudi National Day score, for the build structure: https://lbbonline.com/work/176079)
+- Sound (as stated): original music and sound design, "traditional Saudi musical instincts, layered with cinematic strings and warm percussion", meant to feel "proud, dignified and unmistakably rooted in place". The NDF score "begins small, intimate and reflective" and layers build to a crescendo. Picture not described.
+- Use for Lama: build the sound bed in three steps that follow the story: one natural SFX alone on the hook (a hoof, a click), percussion enters on the first factory insert, full bed only on the final reveal of the product in use. Original or library music only (tools/lama/music), never a copyrighted track.
+
+**9. Hornbach — "Just A Board", 2026.** Agency HeimatTBWA/Berlin, director Ian Pons Jewell, ANORAK Film; editor Yorgos Lamprinos. shots, 11 May 2026.
+Link: https://shots.net/news/view/how-ian-pons-jewell-made-hornbachs-timber-limber
+- What it does (as stated): a montage of "the life of this one piece of wood"; "The board is within every single moment." A man walking home passes a discarded board, which brings back memories of woodworking; the camera goes "up close to a tooth being picked, behind the strings of a guitar". About half storyboarded, half improvised, shot "in a more raw, honest way"; the director voiced the VO himself. Shot sizes and ending not stated.
+- Use for Lama: one hero object in every single shot of the reel, even Lama's shots (in frame behind her, or her hand on it). Each shot is a different moment of that object's life, so the cut tells its story without explaining it.
+
+**10. Mercedes-Benz — "The Art of Craftsmanship" (MANUFAKTUR), 2025, 60 s, with Roger Federer.** Agency Antoni Garage, director OG Kids, LE BERG, DP Xiaolong Liu. LBB, 19 May 2025.
+Link: https://lbbonline.com/news/behind-mercedes-benz-the-art-of-craftsmanship-with-the-director-and-executive-producer
+- What it does (as stated): set in a museum where the craft pieces are shown as art; "The steering wheel, the leather wall, the big plates, all of it real and was done on set"; the car is presented "as a sculpture of detailed engineering"; the presenter narrates throughout; shot on 35 mm film; epic strings with an "evolving rhythm". Shot sizes and cut pace not stated.
+- Use for Lama: give the finished piece one "museum" shot: dark space, one top light, slow orbit around it, and Lama walks in as the guide, not the subject. Prompt it as a gallery piece ("on a plinth, single spotlight, dark background"), not as stock in a factory.
