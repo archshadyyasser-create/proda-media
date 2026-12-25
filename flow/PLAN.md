@@ -31,7 +31,6 @@ Never leave credits on an account whose refresh comes before the next run. Never
 | 04:00 | one-off jobs Shady is waiting for. 21 Dec: PRODA Family Night last 3 shots (scheduled task, up to 45 credits) | /u/1 |
 | 04:17 | Lama run A: the reel with the nearest slot, then the next idea | /u/0, /u/3, and /u/1 only after the 04:00 job's ledger line says done |
 | 12:05 | hook reels (scheduled task «Next PRODA hook reels in Flow») | /u/4, /u/5 |
-| 12:25, Sat 26 Dec only | BOOTH TEARDOWN FILM (one-off, Shady 23 Dec): 3 transition clips | /u/4, /u/5 on 26 Dec (90 credits); Lama and hook runs leave these two alone that day |
 | 13:17 | Lama run B: finish and prep | /u/2 (on 21 Dec only if Family Night did not claim it), then leftovers on /u/4, /u/5 after the hook job is done |
 | 20:05 | leftovers only (after the 17:00-20:00 block) | any account with >= 12 credits that refreshes before the next run |
 Scheduled tasks that cannot read this file keep to their own accounts above; the Lama runs adapt around them.
