@@ -8,7 +8,7 @@ Each run: check at least 3 companies from the list below (rotate, oldest "last c
 
 | Company | Site | What overlaps PRODA | Factory claim | Socials | Last checked |
 |---|---|---|---|---|---|
-| Stage Up | stageup-factory.com | Booths 24-200 m2, activations, World Days corners | Riyadh factory (CNC, wood, metal, acrylic, print, paint) | WhatsApp, email only; Salla store | 2026-12-22 |
+| Stage Up | stageup-factory.com | Booths 24-200 m2, activations, World Days corners | Riyadh factory (CNC, wood, metal, acrylic, print, paint) | WhatsApp, email only; Salla store | 2026-12-25 |
 | SCF (Steel Creativity Factory) | scf.sa | Booths, stages, facades, wedding decor | Riyadh steel factory; claims 20+ years, 1,200+ projects | IG steel_creativity_factory, TikTok @scf_sa | 2026-12-22 |
 | Creative Circle | creativecircle-sa.com | Turnkey booths, events, Iftar boards, AI videos | "Our factory in Riyadh" | IG cr_circle, LinkedIn, YouTube @cr_circle | 2026-12-22 |
 | The Concept | the-concept.me | Booths, pavilions, immersive rooms, fit-out | Workshop in Al Hadd, Bahrain; no Saudi branch | none linked | 2026-12-24 |
@@ -18,14 +18,16 @@ Each run: check at least 3 companies from the list below (rotate, oldest "last c
 | 3D Ocean Art | 3doceanart.com | Sculptures, light structures, fibreglass (GRP/GRC), creative decor | "Factory in Riyadh", large sculptures | IG 3doceanart, TikTok @3doceanart, Snapchat | 2026-12-24 |
 | Art Creator (مبدع الفن) | artcreator.sa | Sculptures, character and cartoon figures, kiosks, games | Factory in Qatif, Eastern Province, since 2015 | IG/X/TikTok/YouTube artcreator_sa, LinkedIn | 2026-12-24 |
 | CMT | cmtworlds.com | Booths, sculptures and giant product replicas (foam, fibreglass, steel) | "1,800 m2 factory in Riyadh" (Al Manakh); Dubai head office, Amman | LinkedIn cmtworlds, IG cmt_llc_production | 2026-12-24 |
-| Artistic Formation (التشكيل الفني) | artisticf.com | Fibreglass planters, fountains, custom statues | "Factory", city not stated | none seen | 2026-12-21 |
-| Prolines | prolines.sa | Booths, kiosks, pavilions, furniture and AV rental; mostly a web and branding agency | "We are the factory directly" (image text), no address | IG prolines_ksa, LinkedIn, X | 2026-12-21 |
+| Artistic Formation (التشكيل الفني) | artisticf.com | Fibreglass planters, fountains, custom statues | "Factory", city not stated | none seen | 2026-12-25 |
+| Prolines | prolines.sa | Booths, kiosks, pavilions, furniture and AV rental; mostly a web and branding agency | "We are the factory directly" (image text), no address | IG prolines_ksa, LinkedIn, X | 2026-12-25 |
 | Mentor | mentorksa.com | Booths, events, fit-out, "fast-track construction" | no factory claim | phone only | 2026-12-23 |
 | New Plann (الخطة الحديثة) | newplann.com | Booths (custom, double-deck, aluminium systems), conference stages, CNC work, large-format print | "We own the factory and the print house", Riyadh; "100% local manufacturing" | not seen | 2026-12-24 |
 | Stand Maker Global | standmakerglobal.com | Mall and retail kiosks, stands, portable booths | "full in-house production", location not stated; Riyadh office, Dubai | | 2026-12-23 |
 | The Bang | thebangco.com | Mall kiosks, retail booths, stands, events | "kiosk manufacturer in Saudi Arabia", no facility named (Riyadh, An Noor) | | 2026-12-23 |
 | Lazulite | lazulite.ae | Mall activations (games, AI photobooths, pop-up kiosks, projection) in KSA malls | none in KSA: "our Dubai workshop" | | 2026-12-23 |
 | Team Visual Solutions | teamvisualsolutions.com | Visual merchandising, Ramadan retail displays, kiosks, shop fit-out | Dubai manufacturer, "now open in Riyadh" | | 2026-12-23 |
+| Pico (Pico Play) | blooloop.com article | Themed attractions, theming pieces, showroom and staging | "4,000-square-metre production facility" in Al-Kharj; Riyadh regional HQ | | 2026-12-25 |
+| Arabexpo | (profile in Asia Business Outlook, March 2024 issue) | Exhibition stands, design to dismantling, storage | Claims "80,000 square-foot manufacturing facility in KSA"; offices Dubai and Riyadh | | 2026-12-25 |
 
 ## What they do that PRODA does not (20 Dec 2026)
 - Speed promises: The Touch "realistic range within 24 hours", stands in 3 to 5 weeks; Creative Circle concept in 48 hours and a reply within one working day; Darb quote in three working days, booths 4 to 8 weeks; The Concept 3 to 5 working days, 4 to 6 weeks.
@@ -62,4 +64,9 @@ Each run: check at least 3 companies from the list below (rotate, oldest "last c
 - 2026-12-24: 3D Ocean Art: home page now lists "تنظيم الفعاليات (قريبًا)" (event organising, coming soon) and interactive game experiences; says it works with government entities. No prices.
 - 2026-12-24: Art Creator: clients listed by type: event companies, municipalities (البلديات والأمانات), big companies, airports and malls, contractors, design offices; also horror and escape rooms, fibreglass lighting poles; newsletter sign-up. No prices or seasonal offer.
 - 2026-12-24: search for new competitors (government pavilions, municipality sculptures, KSA): only classified ads and foreign stand builders came up besides New Plann; nothing added.
-
+- 2026-12-25: Stage Up: home page now opens with "تشغيل الفيلم" (a brand film), a capabilities page, project pages by category (outdoor exhibition stands), and "for projects outside Riyadh we discuss the city, date, transport and installation". Same WhatsApp-message form. No prices or seasonal offer.
+- 2026-12-25: Prolines: home page headings now carry "2027" ("Exhibition Booth Design and Build Services in Saudi Arabia 2027"); "Fast 1-4 Week Delivery" (for its digital work), free consultation with a reply within 24 hours, booths with storage, dismantling and post-event support. Mostly a web agency.
+- 2026-12-25: Artistic Formation: Salla store (planters, fountains, garden products, custom projects); home page lists clients and places it supplied by name. No sculptures, prices or seasonal offer on the home page.
+- 2026-12-25 (new): Pico Play opened a showroom and staging facility at its Al-Kharj production site (4,000 m2) in February 2026, where clients see theming pieces "integrated with lights, sound and video"; Riyadh regional HQ, "over 200 local staff", 10 projects in the region (blooloop, 13 Apr 2026). Giga-project theming, not mall decor, but it sets the bar for client visits.
+- 2026-12-25 (new): Arabexpo: stand builder with offices in Dubai and Riyadh, claims an 80,000 sq ft (about 7,400 m2) manufacturing facility in KSA and 50,000 sq ft in the UAE; storage, dismantling and return of stands (Asia Business Outlook vendor profile, likely March 2024; self-reported).
+- 2026-12-25: search for new competitors (Arabic, fibreglass and Ramadan decor makers in Riyadh): only classified ads and Ramadan shopping guides; nothing added.
