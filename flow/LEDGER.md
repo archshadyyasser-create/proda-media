@@ -18,3 +18,4 @@
 - 2026-12-24 04:25 | Lama run A: ramadan-restaurant-facade (slot 4 Jan): s3 voice + inserts, s4, s5 | /u/0, /u/1, /u/3 | ~110 | done 05:35 (/u/0 45, /u/1 48, /u/3 42 incl. sketch-to-3d s2; left /u/0 ~5, /u/1 ~2, /u/3 ~8; /u/2 /u/4 /u/5 not touched)
 - 2026-12-24 13:25 | Lama run B: sketch-to-3d (slot 6 Jan, look B) s5 7 s, s3 voice, s4 wide | /u/2 shady.y.ksa | 48 | done 13:35 (/u/2 about 2 left)
 - 2026-12-24 13:35 | Lama run B: sketch-to-3d s5 retake (no hook-job claim or activity on /u/4 today; it refreshes ~11:56 before the next hook run) | /u/4 proda.smedia | 42 | done 20:30 (2 takes; /u/4 about 8 left). /u/5 not touched today (no hook-job activity seen): run A at 04:17 may use it, it refreshes ~11:57
+- 2026-12-25 14:50 | Lama run B (fired 11:44 UTC): ramadan-photo-spot (slot 7 Jan) TV-ad finish: walk b-roll, family close, install crew, s4 voice retake | /u/2, then /u/0 /u/1 /u/3 if they still hold credits (no run A today) | ~60 | planned
