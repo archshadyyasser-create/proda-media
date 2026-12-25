@@ -53,6 +53,15 @@ Standing rule for every Lama reel from now on. It wins over older lines below th
 - Before writing prompts for a new reel, read `lama/DIRECTING.md` (lessons from real ads, updated by the ad-study task) and copy at least one
   technique from it into the shot plan; name it in LOG.md.
 
+## 0e. REAL MOTION, NO STILL PUSH-INS (Shady, 25 Dec 2026: «ليه كل اللقطات صور… كنت اتمنى يكون فيه حركات مش بس صور»)
+- Every shot in a Lama reel is a real generated video clip with visible motion (hands working, machine cutting, people walking, camera
+  dolly/orbit/crane, lights switching on). Never a still image with a slow zoom (no zoompan "push-in" inserts), even for 1 s inserts.
+- Inserts are 3 s Omni Flash clips (9 credits) made from a free Nano Banana start frame; write one clear physical action per insert.
+  Use only the best 1-1.5 s in the edit. Budget per reel: ~10 inserts (~90 credits) + Lama takes (~45) = 3 accounts; so one new reel
+  per day plus retakes, and spend leftovers on the next reel's inserts.
+- Already scheduled reels with still inserts (proda-architects 1 Jan, ramadan-photo-spot 7 Jan): reshoot their inserts as clips
+  first, rebuild, and replace the media in the same Metricool posts (updateScheduledPost), then read back.
+
 ## 0c. PRONUNCIATION (Shady, 22 Dec 2026: «شركتك» was said "sharkatak")
 - Write every line with full tashkeel in the prompt (e.g. «شَرِكَتَك» = sharikatak, never sharkatak).
 - After Whisper, run `python3 tools/lama/say_check.py clip.mp4 "<romanized words before>" <correct> <wrong variants>` for every word that has a
