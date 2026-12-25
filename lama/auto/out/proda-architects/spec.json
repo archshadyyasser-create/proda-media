@@ -1,0 +1,160 @@
+{
+ "shots": [
+  {
+   "file": "shots/i_switch.mp4",
+   "in": 0.0,
+   "len": 0.8,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/a_s1_hook_take1.mp4",
+   "in": 0.3,
+   "len": 3.2,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/i_handle.mp4",
+   "in": 0.0,
+   "len": 1.2333333333333334,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/i_cnc.mp4",
+   "in": 0.0,
+   "len": 0.7666666666666667,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/i_sand.mp4",
+   "in": 0.0,
+   "len": 1.1,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/a_s3_take1.mp4",
+   "in": 3.25,
+   "len": 1.3666666666666667,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/i_office.mp4",
+   "in": 0.0,
+   "len": 1.2666666666666666,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/i_showroom.mp4",
+   "in": 0.0,
+   "len": 1.6666666666666667,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/i_shop.mp4",
+   "in": 0.0,
+   "len": 1.1,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/a_s1_hook_take1.mp4",
+   "in": 2.43,
+   "len": 1.5666666666666667,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/a_s5_take1.mp4",
+   "in": 2.0,
+   "len": 2.4,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  }
+ ],
+ "extra": [
+  [
+   0,
+   "من التمديدات… لآخر لمسة",
+   "From rough-in to the final touch",
+   1.0,
+   3.85
+  ],
+  [
+   0,
+   "تشطيبات، ديكور، وأثاث نصنعه بأنفسنا",
+   "Finishing, decor and furniture we make ourselves",
+   4.3,
+   8.3
+  ],
+  [
+   0,
+   "للمكاتب، المعارض الدائمة، والمحلات",
+   "For offices, showrooms and shops",
+   8.7,
+   12.3
+  ],
+  [
+   0,
+   "برودا آركيتكتس… نفس الجودة",
+   "PRODA Architects, the same quality",
+   12.8,
+   16.3
+  ]
+ ],
+ "dialog": "dialog.wav",
+ "music": "/tmp/mus.wav",
+ "endcard": "endcard.mp4",
+ "endcard_len": 4.4,
+ "loud_shot": null
+}
