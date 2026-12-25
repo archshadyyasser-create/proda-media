@@ -47,6 +47,9 @@ Standing rule for every Lama reel from now on. It wins over older lines below th
   lines heard over b-roll still pass the word checks and the pitch/similarity checks.
 - Walking/talking shots: her face may be smaller than 1/6 of the frame (down to about 1/10) when she walks toward camera, but phone_sync must
   still pass; if lips cannot be judged, use that take only as b-roll and put the line over it as voice over.
+- DIRECTOR NOTES (Shady, 25 Dec 2026: «المهم انك تستغل اللي اتعلمته»): if the idea in queue.json has `director_notes`, that is the shot plan.
+  Follow its shot order, sizes, moves and line placement; change a shot only to pass QA or a hard rule, and write the change and why in LOG.md.
+  If it has `line_fix`, use the fixed line (still run line_check and the rest of 0d). Name the techniques you used in LOG.md.
 - Before writing prompts for a new reel, read `lama/DIRECTING.md` (lessons from real ads, updated by the ad-study task) and copy at least one
   technique from it into the shot plan; name it in LOG.md.
 

@@ -724,7 +724,115 @@
    ],
    "slot": "2027-01-07",
    "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-25 -> 2026-12-27, 18:00. | 21 Dec 04:45: look G frames made (free) and looked at full size, saved in IndexedDB as P27_hook, P27_f2, P27_f3, P27_f4, P27_f5 and in u/2 project cbd7eec8-58db-4882-a0e3-343b8b3fbf47. Hook: teal and gold arch in a mall, family on the bench, three phones in front (a dark shopfront at the far left edge has a blurred letter fragment: zoom in 3-4% or keep it out of the crop). f2 waist-up at the arch, f3 gold crescent in a hotel lobby, f4 cafe entrance with a wooden arch, f5 same arch from the side. No clips yet. Preview: lama/auto/out/ramadan-photo-spot/shots/frames_preview.jpg. | 21 Dec: slot 2026-12-27 -> 2027-01-07, 18:00, because Shady approved real-footage factory reels on 25, 27, 28, 30, 31 Dec. | 22 Dec run B (15:15-15:45, /u/1 project 38e24df6, /u/2 cbd7eec8, /u/3 cffdeb33): ALL 5 SHOTS MADE, in lama/auto/out/ramadan-photo-spot/shots/. s2r.mp4 PASS (s2_take1 with video frames 10-16 and audio frames 10-17 removed: silent mouth opening; phone_sync -100 -> -40 ms; words 1.0 on medium, turbo, large-v3; pitch 242 Hz). s3_take1.mp4 PASS (words 1.0 on 3 models, phone_sync -60 ms, b/m closed, 243 Hz; mouth opens about 0.3 s before the voice: trim like s2r). s5_take1.mp4 PASS on words (نصممه/ونركبه with -ah on turbo + large-v3) and phone_sync -80 ms, 245 Hz; needs the same pre-speech trim. s5_take2 REJECTED (large-v3 hears نصمم ونركب without the ending). s4_take1: words right on 3 models (أو 0.64 on large-v3), phone_sync -80 ms, check_speech fails only on corr; BUT 215 Hz and speaker similarity 0.70-0.73 (others 0.75-0.82): a retake on fresh credits is better (prompt in u/1 project, cafe frame P27_f4). Hook: s1_takeA and s1_takeB (4 s, Start = P27_hook): camera locked, left phone flash at about 1.0 s, phone screens flicker dark once; B has an audible click at 1.0 s, A none. Pick B unless a retake gives three clicks. Speaker similarity s2r/s3/s5 0.75-0.82. TO FINISH: s4 retake (optional but advised), trims, make.py, endcard, cover, QA, schedule 7 Jan 18:00. Note: the left shopfronts in s2 show a tiny blurred sign fragment: zoom 3-4% or check the cue frames. | 22 Dec 21:45: these shots are all static, face-centred talking heads, the style Shady rejected the same evening (RUNBOOK 0b). Re-plan the reel as a TV-ad cut (wide of the arch with families, close-ups of phones and the lantern arch, Lama walking) and use s2r/s3/s5 audio or faces only where they fit the new plan.",
-   "look": "G"
+   "look": "G",
+   "director_notes": {
+    "written": "2026-12-25 by the ad-study session (DIRECTING.md lessons of 23 Dec). Suggested shot plan for the production run; every line still goes through RUNBOOK 0d.",
+    "techniques": [
+     "IKEA Inspired by Life: a small hand action in close-up (thumb on the shutter) opens the reel, cut on the click to the wide",
+     "Lipton: one repeated beat; here a 2-frame white phone-flash on every cut of the list line",
+     "Golden Chicken: person beat -> product close-up -> person beat",
+     "Base rule: list line = one insert per word, cut on the first syllable; L-cut ending over the product"
+    ],
+    "reuse": "Keep the passed audio: s2r (line 1), s3 (line 2), s5 (line 4). Use s2r and s3 as VOICE OVER only (they are static face shots). Lama is on camera only in s5. Line 3 (s4) plays over inserts, so only a voice retake is needed; keep s4_take1 if its pitch/similarity pass, otherwise retake.",
+    "plan": [
+     {
+      "t": "0.0-0.8",
+      "size": "detail",
+      "lama": false,
+      "frame_spec": "100 mm macro look, phone at frame centre, warm mall light from behind",
+      "shot": "a thumb presses the shutter on a phone held up; the lantern arch is soft in the background; cut on the click"
+     },
+     {
+      "t": "0.8-3.3",
+      "size": "wide",
+      "lama": false,
+      "frame_spec": "existing take, camera locked; music starts on this cut",
+      "shot": "hook s1_takeB: the lantern-arch photo spot in the mall, families posing, phone flashes"
+     },
+     {
+      "t": "3.3-4.6",
+      "size": "close",
+      "lama": false,
+      "frame_spec": "85 mm, slight push in",
+      "shot": "a mother and two children pose under the arch, a phone soft in the foreground",
+      "line": "كل صورة هنا… (s2r audio, J-cut: the voice starts at 3.0 over the hook)"
+     },
+     {
+      "t": "4.6-6.0",
+      "size": "detail",
+      "lama": false,
+      "frame_spec": "macro, top-down, screen glow on the fingers",
+      "shot": "the phone screen shows that photo of the arch; a thumb sends it (no readable UI text, no logos)",
+      "line": "…إعلان مجاني لمكانك"
+     },
+     {
+      "t": "6.0-9.0",
+      "size": "medium-wide, tracking",
+      "lama": true,
+      "frame_spec": "35 mm, tracking at walking pace, NEW take (b-roll, 4 s)",
+      "shot": "Lama (look G) walks along the arch past posing visitors, the camera tracks beside her; she glances at the lanterns; no lip-sync needed",
+      "line": "ركن تصوير رمضاني… (s3 audio as voice over)"
+     },
+     {
+      "t": "9.0-10.4",
+      "size": "close",
+      "lama": false,
+      "frame_spec": "85 mm, rack focus",
+      "shot": "laser-cut brass lantern on the arch, its cut pattern in the venue's own colours, rack focus from the pattern to families behind",
+      "line": "…بهوية مكانك"
+     },
+     {
+      "t": "10.4-11.4",
+      "size": "wide",
+      "lama": false,
+      "frame_spec": "24 mm, slow dolly in; 2-frame flash on the cut",
+      "shot": "the arch in a mall atrium, crowds",
+      "line": "للمول (cut on «lil»)"
+     },
+     {
+      "t": "11.4-12.4",
+      "size": "medium",
+      "lama": false,
+      "frame_spec": "35 mm, slight lateral slide; flash on the cut",
+      "shot": "a small lantern photo corner at a restaurant entrance, a couple takes a selfie",
+      "line": "المطعم (cut on «al-ma»)"
+     },
+     {
+      "t": "12.4-13.4",
+      "size": "close",
+      "lama": false,
+      "frame_spec": "50 mm, slight push; flash on the cut",
+      "shot": "a crescent photo frame at a shop door, a child poses inside it",
+      "line": "أو المحل (cut on «aw»)"
+     },
+     {
+      "t": "13.4-15.0",
+      "size": "medium close",
+      "lama": true,
+      "frame_spec": "50 mm, slow push in; s5 face only for the first word",
+      "shot": "Lama in front of the arch, turns to camera with an open hand toward it",
+      "line": "نصممه… (s5, on camera)"
+     },
+     {
+      "t": "15.0-16.6",
+      "size": "medium",
+      "lama": false,
+      "frame_spec": "35 mm, slow crane up following the frame",
+      "shot": "night install in the mall: crew in black PRODA vests lift and fix the arch frame",
+      "line": "…ونركّبه (s5 audio continues, L-cut)"
+     },
+     {
+      "t": "16.6-19.5",
+      "size": "wide (bookend)",
+      "lama": false,
+      "frame_spec": "same locked position as s1_takeB",
+      "shot": "the hook's arch again, full of families, one last flash; hold, then endcard",
+      "line": "…قبل رمضان (s5 audio ends here)"
+     }
+    ],
+    "budget": "New video: Lama walk b-roll (4 s), family close (4 s), install crew (4 s). Shutter detail, phone screen, lantern close and the three list inserts can be free Flow stills moved with parallax-25d or a slow zoom.",
+    "rules_check": "Product or product-in-use on screen about 16 of 19.5 s; no two shots in a row share a size; Lama walks in one shot and is static on camera only once; crew in black PRODA vests; no signs, readable screen text, logos, client names or invented numbers."
+   }
   },
   {
    "n": 5,
@@ -777,7 +885,139 @@
    ],
    "slot": "2027-01-08",
    "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-08 -> 2027-01-08, 18:00.",
-   "look": "G"
+   "look": "G",
+   "director_notes": {
+    "written": "2026-12-25 by the ad-study session (DIRECTING.md lessons of 23 Dec). Suggested shot plan for the production run; every line still goes through RUNBOOK 0d.",
+    "line_fix": "Line 3 «لمول، فندق، أو مقر شركتك» fails line_check (شركتك banned). Suggested: «لِمول، فُنْدُق، أو مَقَرّكُم» (passes line_check on 25 Dec; heard as li-mool, funduq, aw maqarrkum). Subtitle: For a mall, a hotel or your HQ.",
+    "techniques": [
+     "IKEA: small hand action (a switch on the install control box) -> wide of the crescent lighting up",
+     "Peugeot: prove 'any size' physically: two crescents of very different sizes side by side in the factory, no numbers",
+     "Lipton: repeated beat = a hand running along the glowing crescent edge on each factory insert",
+     "Base rule: list line one insert per word; J-cut into line 1 over a family; L-cut ending over the product"
+    ],
+    "plan": [
+     {
+      "t": "0.0-0.8",
+      "size": "detail",
+      "lama": false,
+      "frame_spec": "macro, cool dusk light, a little dust in the air",
+      "shot": "a gloved hand (black PRODA vest cuff) pushes up a switch on an outdoor install control box at dusk; cut on the click"
+     },
+     {
+      "t": "0.8-3.8",
+      "size": "wide, low angle",
+      "lama": false,
+      "frame_spec": "24 mm, low angle, very slow crane up; SFX: electric hum then music",
+      "shot": "mall entrance plaza at dusk: the giant golden crescent above the entrance lights up section by section; visitors stop and look up"
+     },
+     {
+      "t": "3.8-5.0",
+      "size": "medium",
+      "lama": false,
+      "frame_spec": "35 mm, slow dolly back in front of them",
+      "shot": "a family walks toward the entrance, the child looks up and points",
+      "line": "أول شي يشوفه زوارك… (J-cut: the voice starts at 3.5 over the hook)"
+     },
+     {
+      "t": "5.0-6.4",
+      "size": "medium-wide, walking",
+      "lama": true,
+      "frame_spec": "35 mm, dolly back",
+      "shot": "Lama (look G) walks out of the entrance toward camera under the crescent, looks up then to camera",
+      "line": "…في رمضان (on camera)"
+     },
+     {
+      "t": "6.4-7.6",
+      "size": "close, low angle",
+      "lama": false,
+      "frame_spec": "85 mm, rack focus",
+      "shot": "the crescent's glowing edge against the dusk sky, rack focus",
+      "line": "…الهلال (cut on «al-hi»)"
+     },
+     {
+      "t": "7.6-8.6",
+      "size": "detail",
+      "lama": false,
+      "frame_spec": "macro",
+      "shot": "PRODA factory: a CNC/laser cuts the crescent profile, sparks",
+      "line": "نصنعه"
+     },
+     {
+      "t": "8.6-9.8",
+      "size": "wide",
+      "lama": false,
+      "frame_spec": "24 mm, slow lateral track",
+      "shot": "factory hall: a very large crescent frame and a small one side by side, workers in black PRODA vests between them for scale",
+      "line": "بأي مقاس"
+     },
+     {
+      "t": "9.8-10.8",
+      "size": "close",
+      "lama": false,
+      "frame_spec": "50 mm, slight push",
+      "shot": "a worker in a black PRODA vest presses an LED strip into the crescent channel, the hand runs along it as it glows",
+      "line": "وتصميم"
+     },
+     {
+      "t": "10.8-12.6",
+      "size": "medium, tracking",
+      "lama": true,
+      "frame_spec": "35 mm, tracking",
+      "shot": "Lama walks past a crescent frame in the factory, turns to camera on the last word",
+      "line": "في مصنعنا (on camera)"
+     },
+     {
+      "t": "12.6-13.6",
+      "size": "wide",
+      "lama": false,
+      "frame_spec": "24 mm, slow dolly in",
+      "shot": "the mall entrance crescent with visitors (reuse the hook end frame)",
+      "line": "لِمول (cut on «li»)"
+     },
+     {
+      "t": "13.6-14.6",
+      "size": "medium",
+      "lama": false,
+      "frame_spec": "35 mm, slight slide",
+      "shot": "a hotel lobby: a crescent hangs over the reception, guests arriving",
+      "line": "فُنْدُق (cut on «fun»)"
+     },
+     {
+      "t": "14.6-15.6",
+      "size": "close",
+      "lama": false,
+      "frame_spec": "50 mm, slight push",
+      "shot": "a corporate HQ entrance: the crescent's light falls on employees walking in",
+      "line": "أو مَقَرّكُم (cut on «aw»)"
+     },
+     {
+      "t": "15.6-16.6",
+      "size": "medium",
+      "lama": false,
+      "frame_spec": "35 mm, crane up with the lift",
+      "shot": "night install: crew in black PRODA vests on a lift fix the crescent",
+      "line": "نركّبه (voice over)"
+     },
+     {
+      "t": "16.6-18.2",
+      "size": "medium close",
+      "lama": true,
+      "frame_spec": "50 mm",
+      "shot": "Lama at night, crescent bokeh behind, slow push in",
+      "line": "قبل رمضان (on camera)"
+     },
+     {
+      "t": "18.2-21.0",
+      "size": "wide (bookend)",
+      "lama": false,
+      "frame_spec": "24 mm, locked, same position as the hook",
+      "shot": "the entrance at night, crescent glowing, visitors walking in; hold, then endcard",
+      "line": "ونفكّه بعد العيد (L-cut, voice over)"
+     }
+    ],
+    "budget": "New Lama takes: 3 (walk-out 5 s, factory track 5 s, night medium close 4 s). Hook 4 s video. Factory inserts and list inserts can be free stills + parallax-25d; spend video credits on the hook, the LED-strip close and the install crew.",
+    "rules_check": "Product on screen about 15 of 21 s; no two shots in a row share a size; Lama walks in 2 of her 3 shots; workers in black PRODA vests; no signs, text, client names or numbers."
+   }
   },
   {
    "n": 3,
@@ -830,7 +1070,124 @@
    ],
    "slot": "2027-01-10",
    "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-07 -> 2027-01-10, 18:00.",
-   "look": "F"
+   "look": "F",
+   "director_notes": {
+    "written": "2026-12-25 by the ad-study session (DIRECTING.md lessons of 23 Dec). Suggested shot plan for the production run; every line still goes through RUNBOOK 0d.",
+    "line_fix": "Line 2 «نحوّل مقر شركتك لسوق شعبي يعيشه موظفينك» fails line_check (شركتك banned). Suggested: «نْحَوِّل مَقَرّكُم لِسوق شَعْبي يعيشه مُوَظَّفينكُم» (passes line_check on 25 Dec; heard as nhawwil maqarrkum li-sooq sha'bi ya'eesheh muwazzafeenkum). Subtitle unchanged.",
+    "techniques": [
+     "IKEA: a small hand action (opening the carved dukkan doors) starts the lobby transformation; music changes on the cut",
+     "Peugeot: same object twice: the carved dukkan door is seen being finished in the factory, then in use in the lobby",
+     "Golden Chicken: people beats (staff browsing, gahwa poured) between product close-ups",
+     "Lipton: repeated beat = a hand touching carved wood or sadu on each insert",
+     "Base rule: list line one insert per word; L-cut ending over the souq full of staff"
+    ],
+    "plan": [
+     {
+      "t": "0.0-0.8",
+      "size": "detail",
+      "lama": false,
+      "frame_spec": "85 mm, warm light spilling through the gap",
+      "shot": "hands of a worker in a black PRODA vest swing open two carved wooden dukkan doors; cut on the creak"
+     },
+     {
+      "t": "0.8-3.8",
+      "size": "wide",
+      "lama": false,
+      "frame_spec": "24 mm, locked, chest height; music switches to heritage percussion on this cut (no copyrighted music)",
+      "shot": "Flow start/end frames, same locked camera: a plain modern office lobby -> the same lobby as a heritage souq (wooden stalls, lanterns, sadu fabrics), warm light sweep"
+     },
+     {
+      "t": "3.8-5.6",
+      "size": "medium-wide, walking",
+      "lama": true,
+      "frame_spec": "35 mm, dolly back",
+      "shot": "Lama (look F) walks into the souq lobby toward camera",
+      "line": "يوم التأسيس هالسنة… (on camera)"
+     },
+     {
+      "t": "5.6-7.0",
+      "size": "close",
+      "lama": false,
+      "frame_spec": "85 mm, rack focus lantern -> sadu",
+      "shot": "a lantern hangs beside a sadu-pattern cloth and carved wood: both occasions in one frame",
+      "line": "…يوافق ١٥ رمضان (voice over)"
+     },
+     {
+      "t": "7.0-8.2",
+      "size": "medium",
+      "lama": false,
+      "frame_spec": "35 mm, slight push",
+      "shot": "employees in office wear step out of the elevator into the souq and smile",
+      "line": "نحوّل مقرّكم"
+     },
+     {
+      "t": "8.2-9.6",
+      "size": "wide",
+      "lama": false,
+      "frame_spec": "24 mm, slow crane up",
+      "shot": "high angle over the stalls, staff browsing",
+      "line": "لسوق شعبي"
+     },
+     {
+      "t": "9.6-11.0",
+      "size": "close",
+      "lama": false,
+      "frame_spec": "85 mm, slow push",
+      "shot": "an employee pours gahwa from a dallah into a finjan for a colleague",
+      "line": "يعيشه موظفينكم"
+     },
+     {
+      "t": "11.0-11.9",
+      "size": "medium",
+      "lama": false,
+      "frame_spec": "35 mm",
+      "shot": "a carved wooden dukkan with goods, a staff member steps in",
+      "line": "دكاكين (cut on «da»)"
+     },
+     {
+      "t": "11.9-12.8",
+      "size": "close",
+      "lama": false,
+      "frame_spec": "50 mm, top-down tilt",
+      "shot": "a basta table of dates and crafts, a hand picks one up",
+      "line": "وبسطات (cut on «wa»)"
+     },
+     {
+      "t": "12.8-13.9",
+      "size": "detail",
+      "lama": false,
+      "frame_spec": "macro, slide",
+      "shot": "a hand brushes over sadu fabric and carved wood",
+      "line": "وتفاصيل تراثية (cut on «wa»)"
+     },
+     {
+      "t": "13.9-16.0",
+      "size": "medium, tracking",
+      "lama": true,
+      "frame_spec": "35 mm, tracking",
+      "shot": "PRODA factory: Lama walks past the same carved dukkan door being finished by workers in black PRODA vests, turns to camera",
+      "line": "…من مصنعنا (on camera)"
+     },
+     {
+      "t": "16.0-18.4",
+      "size": "medium close",
+      "lama": true,
+      "frame_spec": "50 mm, 15-degree orbit",
+      "shot": "Lama in the souq lobby, slight orbit, lanterns behind",
+      "line": "احجز باقتك… (on camera)"
+     },
+     {
+      "t": "18.4-21.0",
+      "size": "wide (bookend)",
+      "lama": false,
+      "frame_spec": "same locked 24 mm position as the hook",
+      "shot": "the hook lobby again, now full of staff in the souq; hold, then endcard",
+      "line": "…قبل ٣١ يناير (L-cut, voice over)"
+     }
+    ],
+    "budget": "New Lama takes: 3 (walk-in, factory track, souq medium close). Hook = start/end frames, 4 s video. List inserts and the sadu detail can be free stills + parallax-25d; spend video credits on the gahwa pour and the staff stepping out of the elevator.",
+    "rules_check": "Product or product-in-use on screen about 14 of 21 s; no two shots in a row share a size; Lama walks in 2 of her 3 shots; workers in black PRODA vests; no signs, text, client names; only the allowed dates (15 Ramadan, 31 Jan)."
+   }
   },
   {
    "n": 9,
