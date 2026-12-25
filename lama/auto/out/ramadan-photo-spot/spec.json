@@ -1,0 +1,178 @@
+{
+ "shots": [
+  {
+   "file": "shots/i_shut0.mp4",
+   "in": 0.0,
+   "len": 0.8,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/s1_takeB.mp4",
+   "in": 0.0,
+   "len": 2.4,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/fam_take1.mp4",
+   "in": 0.0,
+   "len": 1.1333333333333333,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/i_photo0.mp4",
+   "in": 0.0,
+   "len": 1.6666666666666667,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/walk_take1.mp4",
+   "in": 0.0,
+   "len": 1.9333333333333333,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/i_lant0.mp4",
+   "in": 0.0,
+   "len": 1.4666666666666666,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/i_atr0.mp4",
+   "in": 0.0,
+   "len": 1.3666666666666667,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/i_rest1.mp4",
+   "in": 0.0,
+   "len": 1.0333333333333334,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/i_cres1.mp4",
+   "in": 0.0,
+   "len": 0.9333333333333333,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/s5_take3.mp4",
+   "in": 0.0,
+   "len": 1.4666666666666666,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/arch_take1.mp4",
+   "in": 1.5,
+   "len": 1.7,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/s1_takeB.mp4",
+   "in": 0.6,
+   "len": 2.5,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  }
+ ],
+ "extra": [
+  [
+   0,
+   "ليش الكل يتصوّر هنا؟",
+   "Why is everyone taking photos here?",
+   0.25,
+   2.95
+  ],
+  [
+   0,
+   "كل صورة هنا… إعلان مجاني لمكانك",
+   "Every photo here is free advertising for you",
+   3.0,
+   6.0
+  ],
+  [
+   0,
+   "ركن تصوير رمضاني بهوية مكانك",
+   "A Ramadan photo spot in your own identity",
+   6.45,
+   9.25
+  ],
+  [
+   0,
+   "للمول، المطعم، أو المحل",
+   "For malls, restaurants or shops",
+   9.55,
+   12.6
+  ],
+  [
+   0,
+   "نصممه ونركّبه قبل رمضان",
+   "Designed and installed before Ramadan",
+   12.75,
+   15.85
+  ]
+ ],
+ "dialog": "dialog.wav",
+ "music": "/tmp/mus.wav",
+ "endcard": "endcard.mp4",
+ "endcard_len": 4.4,
+ "loud_shot": null
+}
