@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face { font-family:"Plex Arabic"; src:url("assets/fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2") format("woff2"); font-weight:500; }
+@font-face { font-family:"Plex Arabic"; src:url("assets/fonts/ibm-plex-sans-arabic-arabic-300-normal.woff2") format("woff2"); font-weight:300; }
+:root { --ground:#0D0D0C; --ink:#F4F1EC; --gold:#C9AB6E; --mute:#A59F94; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html,body { width:1080px; height:1920px; overflow:hidden; background:var(--ground); }
+#root { position:relative; width:1080px; height:1920px; overflow:hidden; font-family:Inter,sans-serif; color:var(--ink); background:var(--ground); }
+.full { position:absolute; left:0; top:0; width:1080px; height:1920px; }
+.fullv, .fill { position:absolute; left:0; top:0; width:100%; height:100%; object-fit:cover; }
+.shade { position:absolute; inset:0; background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.55) 30%,rgba(0,0,0,.55) 55%,rgba(0,0,0,.2) 100%); }
+.shade2 { position:absolute; inset:0; background:rgba(8,8,7,.62); }
+.shade3 { position:absolute; inset:0; background:rgba(8,8,7,.58); }
+.topgrad { position:absolute; left:0; top:0; width:1080px; height:720px; background:linear-gradient(180deg,rgba(0,0,0,.88) 0%,rgba(0,0,0,.6) 45%,rgba(0,0,0,0)); }
+.botgrad { position:absolute; left:0; top:1380px; width:1080px; height:540px; background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.92) 45%,#000); }
+.big { position:absolute; left:0; right:0; text-align:center; font-family:"Plex Arabic"; font-weight:500; font-size:200px; line-height:1; direction:rtl; text-shadow:0 6px 40px rgba(0,0,0,.6); }
+.big2 { position:absolute; left:0; right:0; text-align:center; font-family:"Plex Arabic"; font-weight:500; font-size:96px; color:var(--gold); direction:rtl; text-shadow:0 6px 30px rgba(0,0,0,.7); }
+.big3 { position:absolute; left:0; right:0; text-align:center; font-family:"Plex Arabic"; font-weight:500; font-size:120px; direction:rtl; }
+.big4 { position:absolute; left:0; right:0; text-align:center; font-family:"Plex Arabic"; font-weight:500; font-size:76px; color:var(--gold); direction:rtl; }
+.chips { position:absolute; left:0; right:0; display:flex; justify-content:center; gap:26px; direction:rtl; }
+.chips span { display:inline-block; font-family:"Plex Arabic"; font-weight:500; font-size:46px; padding:12px 34px; border:2px solid var(--gold); border-radius:60px; color:var(--ink); background:rgba(0,0,0,.35); }
+#tlogo { position:absolute; left:290px; top:340px; width:500px; height:102px; }
+#tlogo svg, #elogo svg { position:static; width:100%; height:100%; }
+.pill { position:absolute; left:50%; margin-left:-170px; width:340px; text-align:center; font-family:"Plex Arabic"; font-weight:500; font-size:46px; padding:10px 0 14px; border:2px solid var(--gold); border-radius:60px; color:var(--gold); direction:rtl; }
+#tree { position:absolute; left:0; top:0; }
+#tree path { fill:none; stroke:var(--gold); stroke-width:4; stroke-dasharray:600; stroke-dashoffset:600; }
+.tcard { position:absolute; top:810px; width:300px; height:430px; border-radius:26px; overflow:hidden; border:2px solid rgba(201,171,110,.8); background:#111; z-index:28; opacity:0; }
+.tgrad { position:absolute; left:0; bottom:0; width:100%; height:190px; background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.9)); }
+.ten { position:absolute; left:0; right:0; bottom:76px; text-align:center; font-family:Inter; font-weight:600; font-size:26px; letter-spacing:.28em; color:var(--gold); }
+.tar { position:absolute; left:0; right:0; bottom:22px; text-align:center; font-family:"Plex Arabic"; font-weight:500; font-size:38px; direction:rtl; }
+.hdr { position:absolute; left:0; right:0; top:300px; text-align:center; }
+.hen { font-family:Inter; font-weight:600; font-size:30px; letter-spacing:.42em; color:var(--gold); padding-left:.42em; }
+.har { font-family:"Plex Arabic"; font-weight:500; font-size:58px; direction:rtl; margin-top:6px; text-shadow:0 4px 24px rgba(0,0,0,.6); }
+.cap { position:absolute; left:80px; right:80px; top:1110px; text-align:center; direction:rtl; }
+.cap span { display:inline-block; font-family:"Plex Arabic"; font-weight:500; font-size:60px; line-height:1.3; padding:10px 34px 16px; background:rgba(10,10,9,.72); border-radius:18px; }
+.card { position:absolute; left:70px; width:940px; }
+.fan { position:absolute; top:500px; width:400px; height:600px; transform-origin:50% 100%; }
+.card img, .fan img { border-radius:24px; border:3px solid rgba(201,171,110,.9); box-shadow:0 30px 80px rgba(0,0,0,.6); }
+.edge { position:absolute; left:0; top:0; width:10px; height:1920px; background:var(--gold); box-shadow:0 0 40px rgba(201,171,110,.9); }
+#wipe { position:absolute; left:0; top:0; width:1080px; height:1920px; background:var(--gold); z-index:90; }
+.layer { position:absolute; left:0; right:0; text-align:center; }
+.en { font-family:Inter; font-weight:500; letter-spacing:.32em; text-transform:uppercase; }
+.ar { font-family:"Plex Arabic"; font-weight:500; direction:rtl; }
+#elogo { position:absolute; left:160px; top:700px; width:760px; height:154px; }
+#erule { position:absolute; left:390px; top:900px; width:300px; height:2px; background:var(--gold); }
+#esl { top:930px; font-size:58px; }
+#eslen { top:1030px; font-size:28px; color:var(--ink); }
+#esub { top:1100px; font-size:26px; color:var(--gold); }
+#eurl { top:1190px; font-size:26px; color:var(--mute); letter-spacing:.2em; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="28.0" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+<div id="w1" class="full" style="z-index:1;transform-origin:50% 50%"><video id="v2" class="clip fullv" src="assets/v/kosha.mp4" muted playsinline data-start="0.0" data-duration="0.44" data-media-start="0.4" data-playback-rate="1.0" data-track-index="1"></video></div>
+<div id="w3" class="full" style="z-index:1;transform-origin:50% 50%"><video id="v4" class="clip fullv" src="assets/v/sculpt.mp4" muted playsinline data-start="0.44" data-duration="0.44" data-media-start="0.3" data-playback-rate="1.0" data-track-index="1"></video></div>
+<div id="w5" class="full" style="z-index:1;transform-origin:50% 0%"><video id="v6" class="clip fullv" src="assets/v/booth.mp4" muted playsinline data-start="0.88" data-duration="0.44" data-media-start="0.9" data-playback-rate="1.0" data-track-index="1"></video></div>
+<div id="w7" class="full" style="z-index:1;transform-origin:50% 50%"><video id="v8" class="clip fullv" src="assets/v/cnc.mp4" muted playsinline data-start="1.32" data-duration="0.44" data-media-start="0.2" data-playback-rate="1.0" data-track-index="1"></video></div>
+<div id="w9" class="full" style="z-index:1;transform-origin:50% 50%"><video id="v10" class="clip fullv" src="assets/v/walk.mp4" muted playsinline data-start="1.76" data-duration="0.44" data-media-start="0.1" data-playback-rate="1.0" data-track-index="1"></video></div>
+<div id="b11" class="clip full" data-start="0" data-duration="2.2" data-track-index="3" style="z-index:20;"><div class="shade"></div></div>
+<div id="b12" class="clip full" data-start="0" data-duration="2.2" data-track-index="3" style="z-index:30;top:600px"><div class="big" id="hk1">برودا</div></div>
+<div id="b13" class="clip full" data-start="0.95" data-duration="1.25" data-track-index="3" style="z-index:30;top:860px"><div class="big2" id="hk2">مو شركة وحدة</div></div>
+<div id="b14" class="clip full" data-start="2.2" data-duration="3.5" data-track-index="3" style="z-index:30;"><div id="tlogo"><svg id="logo" viewBox="0 0 255.3 51.55" xmlns="http://www.w3.org/2000/svg"><path id="lgP" fill="#F4F1EC" d="M15.81,23.27c1.76,0,3.08-.35,3.96-1.07.88-.72,1.34-1.94,1.34-3.65v-5.94c0-1.71-.43-2.94-1.34-3.65-.86-.72-2.19-1.08-3.96-1.08h-5.08v15.4h5.08M0,.72h15.81c5.34,0,9.35,1.05,12.02,3.15,2.67,2.1,4.01,5.17,4.01,9.23v4.95c0,4.06-1.34,7.13-4.01,9.25-2.67,2.1-6.68,3.15-12.02,3.15h-5.08v20.4H0V.72"/><path id="lgR" fill="#F4F1EC" d="M68.77,22.2c2.15,0,3.77-.4,4.84-1.22,1.07-.8,1.62-2.17,1.62-4.09v-3.86c0-1.8-.43-3.11-1.34-3.93-.86-.8-2.24-1.22-4.15-1.22h-4.89v14.33h3.91M54.13.72h15.93c5.53,0,9.56.94,12.09,2.83,2.53,1.87,3.82,4.77,3.82,8.69v3.08c0,5.21-2.34,8.5-7.04,9.89v.14c2.6.56,4.44,1.73,5.51,3.51,1.07,1.75,1.62,4.11,1.62,7.08v8.81c0,1.43.05,2.59.19,3.48.14.87.45,1.73.98,2.6h-10.92c-.38-.8-.64-1.57-.79-2.29-.12-.72-.19-2.01-.19-3.86v-9.18c0-2.27-.5-3.88-1.53-4.79-1-.91-2.74-1.36-5.22-1.36h-3.72v21.48h-10.73V.72"/><path id="lgO" fill="#F4F1EC" d="M125.44,44.38c3.72,0,5.58-1.64,5.58-4.93V12.1c0-3.29-1.86-4.95-5.58-4.95s-5.56,1.64-5.56,4.95v27.36c0,3.29,1.84,4.93,5.56,4.93M125.44,51.55c-5.27,0-9.3-1.08-12.12-3.29-2.79-2.2-4.2-5.3-4.2-9.32V12.6c0-4,1.38-7.1,4.2-9.3,2.79-2.2,6.82-3.3,12.12-3.3s9.3,1.1,12.12,3.3c2.79,2.19,4.2,5.28,4.2,9.3v26.34c0,4-1.38,7.11-4.2,9.32-2.79,2.19-6.82,3.29-12.12,3.29"/><path id="lgD" fill="#C9AB6E" d="M181.63,43.67c1.74,0,3.08-.37,4.03-1.14.95-.77,1.43-2.01,1.43-3.72V12.74c0-1.71-.48-2.95-1.43-3.72-.93-.77-2.27-1.15-4.03-1.15h-5.49v35.8h5.49M165.42.72h16.41c5.34,0,9.35,1.05,12.02,3.15,2.67,2.1,4.01,5.17,4.01,9.23v25.35c0,4.06-1.34,7.15-4.01,9.25-2.67,2.1-6.68,3.15-12.02,3.15h-16.41V.72"/><path id="lgA" fill="#F4F1EC" d="M241.35,34.23l-4.79-24.77h-.19l-4.7,24.77h9.68M229.61.72h14.55l11.14,50.12h-10.73l-1.96-9.95v.14h-12.21l-1.96,9.81h-9.97L229.61.72"/></svg></div></div>
+<div id="b15" class="clip full" data-start="2.95" data-duration="2.75" data-track-index="3" style="z-index:30;top:520px"><div class="pill" id="mom">الشركة الأم</div></div>
+<div id="b16" class="clip full" data-start="3.7" data-duration="2.0" data-track-index="3" style="z-index:25;"><svg id="tree" width="1080" height="1920" viewBox="0 0 1080 1920"><path id="br0" d="M540 640 L540 730"/><path id="br1" d="M540 730 L880 730 L880 800"/><path id="br2" d="M540 730 L540 800"/><path id="br3" d="M540 730 L200 730 L200 800"/></svg></div>
+<div id="tcE" class="tcard" style="left:730px"><video id="v17" class="clip fill" src="assets/v/walk.mp4" muted playsinline data-start="4.3" data-duration="1.4000000000000004" data-media-start="0" data-playback-rate="1" data-track-index="2"></video><div class="tgrad"></div><div class="ten">EVENTS</div><div class="tar">برودا إيفنتس</div></div>
+<div id="tcW" class="tcard" style="left:390px"><video id="v18" class="clip fill" src="assets/v/kosha.mp4" muted playsinline data-start="4.3" data-duration="1.4000000000000004" data-media-start="0" data-playback-rate="1" data-track-index="2"></video><div class="tgrad"></div><div class="ten">WEDDINGS</div><div class="tar">برودا للأفراح</div></div>
+<div id="tcA" class="tcard" style="left:50px"><video id="v19" class="clip fill" src="assets/v/sculpt.mp4" muted playsinline data-start="4.3" data-duration="1.4000000000000004" data-media-start="0" data-playback-rate="1" data-track-index="2"></video><div class="tgrad"></div><div class="ten">ART</div><div class="tar">برودا آرت</div></div>
+<div id="w20" class="full" style="z-index:1;transform-origin:50% 0%"><video id="v21" class="clip fullv" src="assets/v/booth.mp4" muted playsinline data-start="5.7" data-duration="1.7" data-media-start="0.0" data-playback-rate="1.0" data-track-index="1"></video></div>
+<div id="w22" class="full" style="z-index:1;transform-origin:50% 50%"><video id="v23" class="clip fullv" src="assets/v/walk.mp4" muted playsinline data-start="7.4" data-duration="1.1" data-media-start="0.0" data-playback-rate="1.0" data-track-index="1"></video></div>
+<div id="w24" class="full" style="z-index:1;transform-origin:50% 50%"><video id="v25" class="clip fullv" src="assets/v/beams.mp4" muted playsinline data-start="8.5" data-duration="2.3499999999999996" data-media-start="0.0" data-playback-rate="0.6" data-track-index="1"></video></div>
+<div id="b26" class="clip full" data-start="8.5" data-duration="2.3499999999999996" data-track-index="3" style="z-index:3;"><div class="shade2"></div></div>
+<div id="w27" class="card" style="z-index:6;top:520px;height:560px"><img id="i28" class="clip fill" src="assets/p/runway-1.jpg" data-start="8.5" data-duration="0.8" data-track-index="2"/></div>
+<div id="w29" class="card" style="z-index:7;top:520px;height:560px"><img id="i30" class="clip fill" src="assets/p/misk-1.jpg" data-start="9.3" data-duration="0.78" data-track-index="2"/></div>
+<div id="w31" class="card" style="z-index:8;top:520px;height:560px"><img id="i32" class="clip fill" src="assets/p/factory-4.jpg" data-start="10.08" data-duration="0.7699999999999996" data-track-index="2"/></div>
+<div id="b33" class="clip full" data-start="5.7" data-duration="5.1499999999999995" data-track-index="3" style="z-index:30;"><div class="botgrad"></div></div>
+<div id="b35" class="clip full" data-start="5.7" data-duration="5.1499999999999995" data-track-index="3" style="z-index:35;"><div class="topgrad"></div><div class="hdr" id="h34"><div class="hen">PRODA EVENTS</div><div class="har">برودا إيفنتس</div></div></div>
+<div id="b37" class="clip full" data-start="6.66" data-duration="1.7899999999999991" data-track-index="3" style="z-index:40;"><div class="cap"><span id="c36">أجنحة المعارض والفعاليات</span></div></div>
+<div id="b39" class="clip full" data-start="8.48" data-duration="2.3199999999999985" data-track-index="3" style="z-index:40;"><div class="cap"><span id="c38">من أول رسمة لين يوم الافتتاح</span></div></div>
+<div id="w40" class="full" style="z-index:1;transform-origin:50% 50%"><video id="v41" class="clip fullv" src="assets/v/kosha.mp4" muted playsinline data-start="10.85" data-duration="2.1" data-media-start="0.0" data-playback-rate="1.0" data-track-index="1"></video></div>
+<div id="w42" class="full" style="z-index:1;transform-origin:50% 50%"><img id="i43" class="clip fill" src="assets/p/m-royal.jpg" data-start="12.95" data-duration="1.85" data-track-index="2"/></div>
+<div id="b44" class="clip full" data-start="12.95" data-duration="1.85" data-track-index="3" style="z-index:3;"><div class="shade2"></div></div>
+<div id="w45" class="card" style="z-index:6;top:520px;height:560px"><img id="i46" class="clip fill" src="assets/p/lights.jpg" data-start="12.95" data-duration="0.62" data-track-index="2"/></div>
+<div id="w47" class="card" style="z-index:7;top:520px;height:560px"><img id="i48" class="clip fill" src="assets/p/led.jpg" data-start="13.57" data-duration="0.62" data-track-index="2"/></div>
+<div id="w49" class="card" style="z-index:8;top:520px;height:560px"><img id="i50" class="clip fill" src="assets/p/sound.jpg" data-start="14.19" data-duration="0.6100000000000012" data-track-index="2"/></div>
+<div id="w51" class="full" style="z-index:1;transform-origin:50% 60%"><img id="i52" class="clip fill" src="assets/p/m-hall-empty.jpg" data-start="14.8" data-duration="2.9499999999999993" data-track-index="2"/></div>
+<div id="w53" class="full" style="z-index:2;transform-origin:50% 60%"><img id="i54" class="clip fill" src="assets/p/m-setup.jpg" data-start="16.05" data-duration="1.6999999999999993" data-track-index="2"/></div>
+<div id="w55" class="full" style="z-index:3;transform-origin:50% 40%"><img id="i56" class="clip fill" src="assets/p/m-final.jpg" data-start="16.6" data-duration="1.1499999999999986" data-track-index="2"/></div>
+<div id="b57" class="clip full" data-start="16.05" data-duration="0.36" data-track-index="3" style="z-index:4;"><div class="edge" id="edge1"></div></div>
+<div id="b58" class="clip full" data-start="16.6" data-duration="0.41" data-track-index="3" style="z-index:4;"><div class="edge" id="edge2"></div></div>
+<div id="b59" class="clip full" data-start="10.85" data-duration="6.9" data-track-index="3" style="z-index:30;"><div class="botgrad"></div></div>
+<div id="b61" class="clip full" data-start="10.85" data-duration="6.9" data-track-index="3" style="z-index:35;"><div class="topgrad"></div><div class="hdr" id="h60"><div class="hen">PRODA WEDDINGS</div><div class="har">برودا للأفراح</div></div></div>
+<div id="b63" class="clip full" data-start="12.12" data-duration="2.66" data-track-index="3" style="z-index:40;"><div class="cap"><span id="c62">الكوشة والديكور والإضاءة والصوت</span></div></div>
+<div id="b65" class="clip full" data-start="14.82" data-duration="1.25" data-track-index="3" style="z-index:40;"><div class="cap"><span id="c64">نستلم القاعة فاضية</span></div></div>
+<div id="b67" class="clip full" data-start="16.09" data-duration="1.6099999999999994" data-track-index="3" style="z-index:40;"><div class="cap"><span id="c66">ونسلّمك ليلة العمر</span></div></div>
+<div id="w68" class="full" style="z-index:1;transform-origin:50% 50%"><video id="v69" class="clip fullv" src="assets/v/sculpt.mp4" muted playsinline data-start="17.75" data-duration="1.55" data-media-start="0.2" data-playback-rate="1.0" data-track-index="1"></video></div>
+<div id="w70" class="full" style="z-index:1;transform-origin:50% 50%"><video id="v71" class="clip fullv" src="assets/v/beams.mp4" muted playsinline data-start="19.3" data-duration="0.9" data-media-start="0.5" data-playback-rate="1.0" data-track-index="1"></video></div>
+<div id="b72" class="clip full" data-start="19.3" data-duration="0.9" data-track-index="3" style="z-index:3;"><div class="shade2"></div></div>
+<div id="w73" class="fan" style="z-index:6;left:600px"><img id="i74" class="clip fill" src="assets/p/wonder-1.jpg" data-start="19.3" data-duration="0.9" data-track-index="2"/></div>
+<div id="w75" class="fan" style="z-index:7;left:330px"><img id="i76" class="clip fill" src="assets/p/wonder-3.jpg" data-start="19.44" data-duration="0.76" data-track-index="2"/></div>
+<div id="w77" class="fan" style="z-index:8;left:60px"><img id="i78" class="clip fill" src="assets/p/trees-2.jpg" data-start="19.58" data-duration="0.62" data-track-index="2"/></div>
+<div id="w79" class="full" style="z-index:1;transform-origin:50% 50%"><video id="v80" class="clip fullv" src="assets/v/cnc.mp4" muted playsinline data-start="20.2" data-duration="1.9499999999999993" data-media-start="0.0" data-playback-rate="1.0" data-track-index="1"></video></div>
+<div id="b81" class="clip full" data-start="17.75" data-duration="4.399999999999999" data-track-index="3" style="z-index:30;"><div class="botgrad"></div></div>
+<div id="b83" class="clip full" data-start="17.75" data-duration="4.399999999999999" data-track-index="3" style="z-index:35;"><div class="topgrad"></div><div class="hdr" id="h82"><div class="hen">PRODA ART</div><div class="har">برودا آرت</div></div></div>
+<div id="b85" class="clip full" data-start="18.8" data-duration="1.370000000000001" data-track-index="3" style="z-index:40;"><div class="cap"><span id="c84">مجسمات ومنحوتات</span></div></div>
+<div id="b87" class="clip full" data-start="20.2" data-duration="1.8999999999999986" data-track-index="3" style="z-index:40;"><div class="cap"><span id="c86">تنصنع بإيدينا في مصنعنا</span></div></div>
+<div id="w88" class="full" style="z-index:1;transform-origin:50% 50%"><video id="v89" class="clip fullv" src="assets/v/crane.mp4" muted playsinline data-start="22.15" data-duration="2.700000000000003" data-media-start="0.0" data-playback-rate="0.85" data-track-index="1"></video></div>
+<div id="b90" class="clip full" data-start="22.15" data-duration="2.700000000000003" data-track-index="3" style="z-index:3;"><div class="shade3"></div></div>
+<div id="b91" class="clip full" data-start="22.22" data-duration="2.6300000000000026" data-track-index="3" style="z-index:30;top:560px"><div class="big3" id="s6a">ثلاث شركات</div></div>
+<div id="b92" class="clip full" data-start="22.4" data-duration="2.450000000000003" data-track-index="3" style="z-index:30;top:760px"><div class="chips"><span id="ch1">إيفنتس</span><span id="ch2">للأفراح</span><span id="ch3">آرت</span></div></div>
+<div id="b93" class="clip full" data-start="23.3" data-duration="1.5500000000000007" data-track-index="3" style="z-index:30;top:930px"><div class="big4" id="s6b">ومصنع واحد في الرياض</div></div>
+<div id="b94" class="clip full" data-start="24.85" data-duration="3.1499999999999986" data-track-index="3" style="z-index:30;"><div id="elogo"><svg id="logo" viewBox="0 0 255.3 51.55" xmlns="http://www.w3.org/2000/svg"><path id="lgP" fill="#F4F1EC" d="M15.81,23.27c1.76,0,3.08-.35,3.96-1.07.88-.72,1.34-1.94,1.34-3.65v-5.94c0-1.71-.43-2.94-1.34-3.65-.86-.72-2.19-1.08-3.96-1.08h-5.08v15.4h5.08M0,.72h15.81c5.34,0,9.35,1.05,12.02,3.15,2.67,2.1,4.01,5.17,4.01,9.23v4.95c0,4.06-1.34,7.13-4.01,9.25-2.67,2.1-6.68,3.15-12.02,3.15h-5.08v20.4H0V.72"/><path id="lgR" fill="#F4F1EC" d="M68.77,22.2c2.15,0,3.77-.4,4.84-1.22,1.07-.8,1.62-2.17,1.62-4.09v-3.86c0-1.8-.43-3.11-1.34-3.93-.86-.8-2.24-1.22-4.15-1.22h-4.89v14.33h3.91M54.13.72h15.93c5.53,0,9.56.94,12.09,2.83,2.53,1.87,3.82,4.77,3.82,8.69v3.08c0,5.21-2.34,8.5-7.04,9.89v.14c2.6.56,4.44,1.73,5.51,3.51,1.07,1.75,1.62,4.11,1.62,7.08v8.81c0,1.43.05,2.59.19,3.48.14.87.45,1.73.98,2.6h-10.92c-.38-.8-.64-1.57-.79-2.29-.12-.72-.19-2.01-.19-3.86v-9.18c0-2.27-.5-3.88-1.53-4.79-1-.91-2.74-1.36-5.22-1.36h-3.72v21.48h-10.73V.72"/><path id="lgO" fill="#F4F1EC" d="M125.44,44.38c3.72,0,5.58-1.64,5.58-4.93V12.1c0-3.29-1.86-4.95-5.58-4.95s-5.56,1.64-5.56,4.95v27.36c0,3.29,1.84,4.93,5.56,4.93M125.44,51.55c-5.27,0-9.3-1.08-12.12-3.29-2.79-2.2-4.2-5.3-4.2-9.32V12.6c0-4,1.38-7.1,4.2-9.3,2.79-2.2,6.82-3.3,12.12-3.3s9.3,1.1,12.12,3.3c2.79,2.19,4.2,5.28,4.2,9.3v26.34c0,4-1.38,7.11-4.2,9.32-2.79,2.19-6.82,3.29-12.12,3.29"/><path id="lgD" fill="#C9AB6E" d="M181.63,43.67c1.74,0,3.08-.37,4.03-1.14.95-.77,1.43-2.01,1.43-3.72V12.74c0-1.71-.48-2.95-1.43-3.72-.93-.77-2.27-1.15-4.03-1.15h-5.49v35.8h5.49M165.42.72h16.41c5.34,0,9.35,1.05,12.02,3.15,2.67,2.1,4.01,5.17,4.01,9.23v25.35c0,4.06-1.34,7.15-4.01,9.25-2.67,2.1-6.68,3.15-12.02,3.15h-16.41V.72"/><path id="lgA" fill="#F4F1EC" d="M241.35,34.23l-4.79-24.77h-.19l-4.7,24.77h9.68M229.61.72h14.55l11.14,50.12h-10.73l-1.96-9.95v.14h-12.21l-1.96,9.81h-9.97L229.61.72"/></svg></div><div id="erule"></div><div class="layer ar" id="esl">من الفكرة للتجربة</div><div class="layer en" id="eslen">From idea to experience</div><div class="layer en" id="esub">Events · Weddings · Art</div><div class="layer en" id="eurl">proda-sa.com · 0594440909</div></div>
+<div id="wipe"></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.set("#wipe",{x:1100},0);
+tl.fromTo("#w1",{scale:1.16},{scale:1.02,duration:0.44,ease:"none"},0.0);
+tl.fromTo("#w3",{scale:1.16},{scale:1.02,duration:0.44,ease:"none"},0.44);
+tl.fromTo("#w5",{scale:1.508},{scale:1.326,duration:0.44,ease:"none"},0.88);
+tl.fromTo("#w7",{scale:1.16},{scale:1.02,duration:0.44,ease:"none"},1.32);
+tl.fromTo("#w9",{scale:1.16},{scale:1.02,duration:0.44,ease:"none"},1.76);
+tl.fromTo("#hk1",{scale:1.0},{scale:1.08,duration:2.2,ease:"none"},0);
+tl.fromTo("#hk2",{opacity:0,y:40},{opacity:1,y:0,duration:0.35,ease:"expo.out"},0.95);
+tl.fromTo("#wipe",{x:1100},{x:0,duration:0.16,ease:"power2.in"},2.04);
+tl.to("#wipe",{x:-1100,duration:0.2,ease:"power2.out"},2.2);
+tl.fromTo("#tlogo",{opacity:0,y:-30,scale:0.9},{opacity:1,y:0,scale:1,duration:0.55,ease:"expo.out"},2.25);
+tl.fromTo("#mom",{opacity:0,scale:0.7},{opacity:1,scale:1,duration:0.4,ease:"back.out(2)"},2.95);
+tl.fromTo("#br0",{strokeDashoffset:600},{strokeDashoffset:0,duration:0.45,ease:"power2.inOut"},3.72);
+tl.fromTo("#br1",{strokeDashoffset:600},{strokeDashoffset:0,duration:0.45,ease:"power2.inOut"},3.97);
+tl.fromTo("#br2",{strokeDashoffset:600},{strokeDashoffset:0,duration:0.45,ease:"power2.inOut"},3.97);
+tl.fromTo("#br3",{strokeDashoffset:600},{strokeDashoffset:0,duration:0.45,ease:"power2.inOut"},3.97);
+tl.fromTo("#tcE",{opacity:0,y:80,scale:0.85},{opacity:1,y:0,scale:1,duration:0.5,ease:"back.out(1.6)"},4.42);
+tl.to("#tcE",{opacity:0,duration:0.01},5.7);
+tl.fromTo("#tcW",{opacity:0,y:80,scale:0.85},{opacity:1,y:0,scale:1,duration:0.5,ease:"back.out(1.6)"},4.58);
+tl.to("#tcW",{opacity:0,duration:0.01},5.7);
+tl.fromTo("#tcA",{opacity:0,y:80,scale:0.85},{opacity:1,y:0,scale:1,duration:0.5,ease:"back.out(1.6)"},4.74);
+tl.to("#tcA",{opacity:0,duration:0.01},5.7);
+tl.to("#tcE",{scale:1.08,duration:0.3,ease:"power2.out"},5.38);
+tl.to(["#tcW","#tcA"],{opacity:0.35,duration:0.3},5.38);
+tl.fromTo("#wipe",{x:1100},{x:0,duration:0.16,ease:"power2.in"},5.54);
+tl.to("#wipe",{x:-1100,duration:0.2,ease:"power2.out"},5.7);
+tl.fromTo("#w20",{scale:1.3},{scale:1.4,duration:1.7,ease:"none"},5.7);
+tl.fromTo("#w22",{scale:1.08},{scale:1.0,duration:1.1,ease:"none"},7.4);
+tl.fromTo("#w24",{scale:1.0},{scale:1.1,duration:2.3499999999999996,ease:"none"},8.5);
+tl.fromTo("#w27",{x:1100,rotation:-6},{x:0,rotation:0,duration:0.38,ease:"expo.out"},8.5);
+tl.fromTo("#w27",{scale:1},{scale:1.05,duration:0.8,ease:"none"},8.5);
+tl.fromTo("#w29",{x:1100,rotation:6},{x:0,rotation:0,duration:0.38,ease:"expo.out"},9.3);
+tl.fromTo("#w29",{scale:1},{scale:1.05,duration:0.78,ease:"none"},9.3);
+tl.fromTo("#w31",{x:1100,rotation:-6},{x:0,rotation:0,duration:0.38,ease:"expo.out"},10.08);
+tl.fromTo("#w31",{scale:1},{scale:1.05,duration:0.7699999999999996,ease:"none"},10.08);
+tl.fromTo("#h34 .hen",{opacity:0,scale:1.25},{opacity:1,scale:1,duration:0.6,ease:"expo.out"},5.75);
+tl.fromTo("#h34 .har",{opacity:0,y:20},{opacity:1,y:0,duration:0.45,ease:"expo.out"},5.82);
+tl.fromTo("#c36",{opacity:0,y:26},{opacity:1,y:0,duration:0.32,ease:"expo.out"},6.66);
+tl.fromTo("#c38",{opacity:0,y:26},{opacity:1,y:0,duration:0.32,ease:"expo.out"},8.48);
+tl.fromTo("#wipe",{x:1100},{x:0,duration:0.16,ease:"power2.in"},10.69);
+tl.to("#wipe",{x:-1100,duration:0.2,ease:"power2.out"},10.85);
+tl.fromTo("#w40",{scale:1.0},{scale:1.12,duration:2.1,ease:"none"},10.85);
+tl.fromTo("#w42",{scale:1.15},{scale:1.0,duration:1.85,ease:"none"},12.95);
+tl.fromTo("#w45",{x:1100,rotation:-6},{x:0,rotation:0,duration:0.38,ease:"expo.out"},12.95);
+tl.fromTo("#w45",{scale:1},{scale:1.05,duration:0.62,ease:"none"},12.95);
+tl.fromTo("#w47",{x:1100,rotation:6},{x:0,rotation:0,duration:0.38,ease:"expo.out"},13.57);
+tl.fromTo("#w47",{scale:1},{scale:1.05,duration:0.62,ease:"none"},13.57);
+tl.fromTo("#w49",{x:1100,rotation:-6},{x:0,rotation:0,duration:0.38,ease:"expo.out"},14.19);
+tl.fromTo("#w49",{scale:1},{scale:1.05,duration:0.6100000000000012,ease:"none"},14.19);
+tl.fromTo("#w51",{scale:1.0},{scale:1.1,duration:2.9499999999999993,ease:"none"},14.8);
+tl.fromTo("#w53",{clipPath:"inset(0% 0% 0% 100%)"},{clipPath:"inset(0% 0% 0% 0%)",duration:0.35,ease:"power3.inOut"},16.05);
+tl.fromTo("#w55",{clipPath:"inset(0% 0% 0% 100%)"},{clipPath:"inset(0% 0% 0% 0%)",duration:0.4,ease:"power3.inOut"},16.6);
+tl.fromTo("#w55",{scale:1.12},{scale:1.0,duration:1.1499999999999986,ease:"power2.out"},16.6);
+tl.fromTo("#edge1",{x:1080},{x:0,duration:0.35,ease:"power3.inOut"},16.05);
+tl.fromTo("#edge2",{x:1080},{x:0,duration:0.4,ease:"power3.inOut"},16.6);
+tl.fromTo("#h60 .hen",{opacity:0,scale:1.25},{opacity:1,scale:1,duration:0.6,ease:"expo.out"},10.9);
+tl.fromTo("#h60 .har",{opacity:0,y:20},{opacity:1,y:0,duration:0.45,ease:"expo.out"},10.969999999999999);
+tl.fromTo("#c62",{opacity:0,y:26},{opacity:1,y:0,duration:0.32,ease:"expo.out"},12.12);
+tl.fromTo("#c64",{opacity:0,y:26},{opacity:1,y:0,duration:0.32,ease:"expo.out"},14.82);
+tl.fromTo("#c66",{opacity:0,y:26},{opacity:1,y:0,duration:0.32,ease:"expo.out"},16.09);
+tl.fromTo("#wipe",{x:1100},{x:0,duration:0.16,ease:"power2.in"},17.59);
+tl.to("#wipe",{x:-1100,duration:0.2,ease:"power2.out"},17.75);
+tl.fromTo("#w68",{scale:1.0},{scale:1.1,duration:1.55,ease:"none"},17.75);
+tl.fromTo("#w70",{scale:1.1},{scale:1.0,duration:0.9,ease:"none"},19.3);
+tl.fromTo("#w73",{y:900,rotation:-24},{y:0,rotation:-8,duration:0.4,ease:"expo.out"},19.3);
+tl.fromTo("#w75",{y:900,rotation:0},{y:0,rotation:0,duration:0.4,ease:"expo.out"},19.44);
+tl.fromTo("#w77",{y:900,rotation:24},{y:0,rotation:8,duration:0.4,ease:"expo.out"},19.580000000000002);
+tl.fromTo("#w79",{scale:1.15},{scale:1.0,duration:1.9499999999999993,ease:"none"},20.2);
+tl.fromTo("#h82 .hen",{opacity:0,scale:1.25},{opacity:1,scale:1,duration:0.6,ease:"expo.out"},17.8);
+tl.fromTo("#h82 .har",{opacity:0,y:20},{opacity:1,y:0,duration:0.45,ease:"expo.out"},17.87);
+tl.fromTo("#c84",{opacity:0,y:26},{opacity:1,y:0,duration:0.32,ease:"expo.out"},18.8);
+tl.fromTo("#c86",{opacity:0,y:26},{opacity:1,y:0,duration:0.32,ease:"expo.out"},20.2);
+tl.fromTo("#wipe",{x:1100},{x:0,duration:0.16,ease:"power2.in"},21.99);
+tl.to("#wipe",{x:-1100,duration:0.2,ease:"power2.out"},22.15);
+tl.fromTo("#w88",{scale:1.0},{scale:1.1,duration:2.700000000000003,ease:"none"},22.15);
+tl.fromTo("#s6a",{opacity:0,scale:1.2},{opacity:1,scale:1,duration:0.4,ease:"expo.out"},22.22);
+tl.fromTo("#ch1",{opacity:0,y:30},{opacity:1,y:0,duration:0.35,ease:"back.out(2)"},22.4);
+tl.fromTo("#ch2",{opacity:0,y:30},{opacity:1,y:0,duration:0.35,ease:"back.out(2)"},22.549999999999997);
+tl.fromTo("#ch3",{opacity:0,y:30},{opacity:1,y:0,duration:0.35,ease:"back.out(2)"},22.7);
+tl.fromTo("#s6b",{opacity:0,y:30},{opacity:1,y:0,duration:0.4,ease:"expo.out"},23.3);
+tl.to(["#s6a","#s6b",".chips span"],{opacity:0,duration:0.2},24.62);
+tl.fromTo("#elogo",{opacity:0,scale:1.12},{opacity:1,scale:1,duration:0.7,ease:"expo.out"},24.87);
+tl.fromTo("#erule",{scaleX:0},{scaleX:1,duration:0.6,ease:"power3.inOut"},25.25);
+tl.fromTo("#esl",{opacity:0,y:16},{opacity:1,y:0,duration:0.5,ease:"expo.out"},25.150000000000002);
+tl.fromTo("#eslen",{opacity:0,y:16},{opacity:1,y:0,duration:0.5,ease:"expo.out"},25.450000000000003);
+tl.fromTo("#esub",{opacity:0},{opacity:1,duration:0.5},25.75);
+tl.fromTo("#eurl",{opacity:0},{opacity:1,duration:0.5},26.05);
+tl.to({},{duration:0.01},27.99);
+window.__timelines["main"] = tl;
+tl.seek(0);
+</script>
+</body>
+</html>

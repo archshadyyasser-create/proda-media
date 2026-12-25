@@ -223,7 +223,7 @@
    "pillar": "تشطيبات",
    "title_ar": "من التمديدات… لآخر لمسة",
    "title_en": "From rough-in to the final touch",
-   "status": "scheduled",
+   "status": "reshoot",
    "shots": [
     {
      "sec": 4,
@@ -267,7 +267,7 @@
     }
    ],
    "slot": "2027-01-01",
-   "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-28 -> 2027-01-01, 18:00. | 25 Dec run B leftovers (look B, director_notes): clips in lama/auto/out/proda-architects/shots/. a_s1_hook_take1 (/u/1 project 9dc6d55a, start bare room -> end finished office, light-sweep wipe, 4 s) OK by eye. a_s2_take1 line 1 walk-in on the raw site (/u/3 project f1e9fa4a): words right on large-v3 + turbo, but face too small during the dolly (75 frames without face) -> phone_sync cannot judge: VOICE-OVER ONLY or retake closer; 256 Hz. a_s3_take1 line 2 factory tracking: words on both large models (large-v3 writes نصنعها = Najdi -ah), phone_sync PASS -60 ms, 234 Hz. a_s4_vo_take1 line 3 (VO, frame P27_f5, /u/1): words on both, phone_sync PASS -60 ms, 245 Hz. a_s5_take1 line 4 showroom: phone_sync PASS -80 ms, 230 Hz, but large-v3 writes برودة أركيتكتس (turbo برودا أركيتكتز): run say_check brooda vs barooda before use. Speaker similarity 0.73-0.90 (line 1 lowest). Tashkeel used: «مِن التَّمْدِيدات… لِآخِر لَمْسَة», «تَشْطِيبات، دِيكُور، وأَثاث نِصْنَعَه بِأَنْفُسْنا», «لِلْمَكاتِب، المَعارِض الدّايْمَة، والمَحَلّات», «بْرُودا آرْكِيتِكْتْس… نَفْس الجَوْدَة». Still to make: detail/close inserts (switch plate click, brass handle touch, trowel, CNC panel, walnut sanding with black PRODA vest, office/showroom/shop in use, bookend) as free stills; vest logos garble in Nano Banana (25 Dec), so keep workers' chests out of frame or out of focus. | 25 Dec 16:45 (Shady: «كمل وجدول وانشر»): EDITED + SCHEDULED 1 Jan 18:00, Metricool reel 485551115 (IG REEL + TikTok + YT Short) + story 485551125 18:30. Line 1 used as voice over only (over the room transformation hook); Lama on camera in the factory (cut in at frame 78, the closed lips of the b of «bianfusna») and in the showroom (cut in at frame 48, closed lips in the pause before «nafs»). say_check line 4: brooda -33.2 vs barooda -41.9 (PASS). Inserts are free Nano Banana stills (switch, handle, CNC, sanding hands, office/showroom/shop in use); the trowel still failed («unusual activity») and was dropped.",
+   "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-28 -> 2027-01-01, 18:00. | 25 Dec run B leftovers (look B, director_notes): clips in lama/auto/out/proda-architects/shots/. a_s1_hook_take1 (/u/1 project 9dc6d55a, start bare room -> end finished office, light-sweep wipe, 4 s) OK by eye. a_s2_take1 line 1 walk-in on the raw site (/u/3 project f1e9fa4a): words right on large-v3 + turbo, but face too small during the dolly (75 frames without face) -> phone_sync cannot judge: VOICE-OVER ONLY or retake closer; 256 Hz. a_s3_take1 line 2 factory tracking: words on both large models (large-v3 writes نصنعها = Najdi -ah), phone_sync PASS -60 ms, 234 Hz. a_s4_vo_take1 line 3 (VO, frame P27_f5, /u/1): words on both, phone_sync PASS -60 ms, 245 Hz. a_s5_take1 line 4 showroom: phone_sync PASS -80 ms, 230 Hz, but large-v3 writes برودة أركيتكتس (turbo برودا أركيتكتز): run say_check brooda vs barooda before use. Speaker similarity 0.73-0.90 (line 1 lowest). Tashkeel used: «مِن التَّمْدِيدات… لِآخِر لَمْسَة», «تَشْطِيبات، دِيكُور، وأَثاث نِصْنَعَه بِأَنْفُسْنا», «لِلْمَكاتِب، المَعارِض الدّايْمَة، والمَحَلّات», «بْرُودا آرْكِيتِكْتْس… نَفْس الجَوْدَة». Still to make: detail/close inserts (switch plate click, brass handle touch, trowel, CNC panel, walnut sanding with black PRODA vest, office/showroom/shop in use, bookend) as free stills; vest logos garble in Nano Banana (25 Dec), so keep workers' chests out of frame or out of focus. | 25 Dec 16:45 (Shady: «كمل وجدول وانشر»): EDITED + SCHEDULED 1 Jan 18:00, Metricool reel 485551115 (IG REEL + TikTok + YT Short) + story 485551125 18:30. Line 1 used as voice over only (over the room transformation hook); Lama on camera in the factory (cut in at frame 78, the closed lips of the b of «bianfusna») and in the showroom (cut in at frame 48, closed lips in the pause before «nafs»). say_check line 4: brooda -33.2 vs barooda -41.9 (PASS). Inserts are free Nano Banana stills (switch, handle, CNC, sanding hands, office/showroom/shop in use); the trowel still failed («unusual activity») and was dropped. | 25 Dec 21:50 Shady: «ليه كل اللقطات صور؟ كنت اتمنى يكون فيه حركات». RESHOOT = INSERTS ONLY (RUNBOOK 0e): keep every Lama take and the cut frames as they are; replace each still insert (f_*.jpg) with a 3 s Omni Flash clip made from that same still as start frame, with one clear physical action; rebuild with the same make.py timings, re-run the final whisper + loudness checks, then updateScheduledPost the reel (same posts, same time) with the new media and read back. Set status back to scheduled when done.",
    "look": "B",
    "director_notes": {
     "written": "2026-12-23 by the ad-study task (DIRECTING.md lessons of 23 Dec). A suggestion for the production run; spoken lines are unchanged from shots[] and must still pass line_check (RUNBOOK 0d).",
@@ -679,7 +679,7 @@
    "pillar": "رمضان",
    "title_ar": "ركن تصوير = إعلان مجاني",
    "title_en": "A photo spot is free advertising",
-   "status": "scheduled",
+   "status": "reshoot",
    "shots": [
     {
      "sec": 4,
@@ -723,7 +723,7 @@
     }
    ],
    "slot": "2027-01-07",
-   "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-25 -> 2026-12-27, 18:00. | 21 Dec 04:45: look G frames made (free) and looked at full size, saved in IndexedDB as P27_hook, P27_f2, P27_f3, P27_f4, P27_f5 and in u/2 project cbd7eec8-58db-4882-a0e3-343b8b3fbf47. Hook: teal and gold arch in a mall, family on the bench, three phones in front (a dark shopfront at the far left edge has a blurred letter fragment: zoom in 3-4% or keep it out of the crop). f2 waist-up at the arch, f3 gold crescent in a hotel lobby, f4 cafe entrance with a wooden arch, f5 same arch from the side. No clips yet. Preview: lama/auto/out/ramadan-photo-spot/shots/frames_preview.jpg. | 21 Dec: slot 2026-12-27 -> 2027-01-07, 18:00, because Shady approved real-footage factory reels on 25, 27, 28, 30, 31 Dec. | 22 Dec run B (15:15-15:45, /u/1 project 38e24df6, /u/2 cbd7eec8, /u/3 cffdeb33): ALL 5 SHOTS MADE, in lama/auto/out/ramadan-photo-spot/shots/. s2r.mp4 PASS (s2_take1 with video frames 10-16 and audio frames 10-17 removed: silent mouth opening; phone_sync -100 -> -40 ms; words 1.0 on medium, turbo, large-v3; pitch 242 Hz). s3_take1.mp4 PASS (words 1.0 on 3 models, phone_sync -60 ms, b/m closed, 243 Hz; mouth opens about 0.3 s before the voice: trim like s2r). s5_take1.mp4 PASS on words (نصممه/ونركبه with -ah on turbo + large-v3) and phone_sync -80 ms, 245 Hz; needs the same pre-speech trim. s5_take2 REJECTED (large-v3 hears نصمم ونركب without the ending). s4_take1: words right on 3 models (أو 0.64 on large-v3), phone_sync -80 ms, check_speech fails only on corr; BUT 215 Hz and speaker similarity 0.70-0.73 (others 0.75-0.82): a retake on fresh credits is better (prompt in u/1 project, cafe frame P27_f4). Hook: s1_takeA and s1_takeB (4 s, Start = P27_hook): camera locked, left phone flash at about 1.0 s, phone screens flicker dark once; B has an audible click at 1.0 s, A none. Pick B unless a retake gives three clicks. Speaker similarity s2r/s3/s5 0.75-0.82. TO FINISH: s4 retake (optional but advised), trims, make.py, endcard, cover, QA, schedule 7 Jan 18:00. Note: the left shopfronts in s2 show a tiny blurred sign fragment: zoom 3-4% or check the cue frames. | 22 Dec 21:45: these shots are all static, face-centred talking heads, the style Shady rejected the same evening (RUNBOOK 0b). Re-plan the reel as a TV-ad cut (wide of the arch with families, close-ups of phones and the lantern arch, Lama walking) and use s2r/s3/s5 audio or faces only where they fit the new plan. | 25 Dec run B: TV-ad cut per director_notes, SCHEDULED 7 Jan 18:00 reel Metricool 485489285 (IG REEL + TikTok + YT Short, cover set) + story 485489455 18:30. Kept s2r/s3 audio (VO). New: s4_take2 (line 3 VO, /u/0, words on large-v3+turbo, phone_sync -80 ms, 225 Hz), s5_take3 (line 4 on camera, /u/2; s5_take1 REJECTED: large-v3 heard نصمم ونركب without -ah), fam_take1, walk_take1 (/u/0), arch_take1 night light-up (/u/2, replaces the crew shot: vest logos came out garbled in both crew frames), stills shut0/photo0/lant0/atr0/rest1/cres1 (IndexedDB PS_*). s4_take3 (/u/2, from P27_f2) not used (sim 0.64-0.74). Backup s5 take on /u/1 project 9dc6d55a not downloaded.",
+   "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-25 -> 2026-12-27, 18:00. | 21 Dec 04:45: look G frames made (free) and looked at full size, saved in IndexedDB as P27_hook, P27_f2, P27_f3, P27_f4, P27_f5 and in u/2 project cbd7eec8-58db-4882-a0e3-343b8b3fbf47. Hook: teal and gold arch in a mall, family on the bench, three phones in front (a dark shopfront at the far left edge has a blurred letter fragment: zoom in 3-4% or keep it out of the crop). f2 waist-up at the arch, f3 gold crescent in a hotel lobby, f4 cafe entrance with a wooden arch, f5 same arch from the side. No clips yet. Preview: lama/auto/out/ramadan-photo-spot/shots/frames_preview.jpg. | 21 Dec: slot 2026-12-27 -> 2027-01-07, 18:00, because Shady approved real-footage factory reels on 25, 27, 28, 30, 31 Dec. | 22 Dec run B (15:15-15:45, /u/1 project 38e24df6, /u/2 cbd7eec8, /u/3 cffdeb33): ALL 5 SHOTS MADE, in lama/auto/out/ramadan-photo-spot/shots/. s2r.mp4 PASS (s2_take1 with video frames 10-16 and audio frames 10-17 removed: silent mouth opening; phone_sync -100 -> -40 ms; words 1.0 on medium, turbo, large-v3; pitch 242 Hz). s3_take1.mp4 PASS (words 1.0 on 3 models, phone_sync -60 ms, b/m closed, 243 Hz; mouth opens about 0.3 s before the voice: trim like s2r). s5_take1.mp4 PASS on words (نصممه/ونركبه with -ah on turbo + large-v3) and phone_sync -80 ms, 245 Hz; needs the same pre-speech trim. s5_take2 REJECTED (large-v3 hears نصمم ونركب without the ending). s4_take1: words right on 3 models (أو 0.64 on large-v3), phone_sync -80 ms, check_speech fails only on corr; BUT 215 Hz and speaker similarity 0.70-0.73 (others 0.75-0.82): a retake on fresh credits is better (prompt in u/1 project, cafe frame P27_f4). Hook: s1_takeA and s1_takeB (4 s, Start = P27_hook): camera locked, left phone flash at about 1.0 s, phone screens flicker dark once; B has an audible click at 1.0 s, A none. Pick B unless a retake gives three clicks. Speaker similarity s2r/s3/s5 0.75-0.82. TO FINISH: s4 retake (optional but advised), trims, make.py, endcard, cover, QA, schedule 7 Jan 18:00. Note: the left shopfronts in s2 show a tiny blurred sign fragment: zoom 3-4% or check the cue frames. | 22 Dec 21:45: these shots are all static, face-centred talking heads, the style Shady rejected the same evening (RUNBOOK 0b). Re-plan the reel as a TV-ad cut (wide of the arch with families, close-ups of phones and the lantern arch, Lama walking) and use s2r/s3/s5 audio or faces only where they fit the new plan. | 25 Dec run B: TV-ad cut per director_notes, SCHEDULED 7 Jan 18:00 reel Metricool 485489285 (IG REEL + TikTok + YT Short, cover set) + story 485489455 18:30. Kept s2r/s3 audio (VO). New: s4_take2 (line 3 VO, /u/0, words on large-v3+turbo, phone_sync -80 ms, 225 Hz), s5_take3 (line 4 on camera, /u/2; s5_take1 REJECTED: large-v3 heard نصمم ونركب without -ah), fam_take1, walk_take1 (/u/0), arch_take1 night light-up (/u/2, replaces the crew shot: vest logos came out garbled in both crew frames), stills shut0/photo0/lant0/atr0/rest1/cres1 (IndexedDB PS_*). s4_take3 (/u/2, from P27_f2) not used (sim 0.64-0.74). Backup s5 take on /u/1 project 9dc6d55a not downloaded. | 25 Dec 21:50 Shady: «ليه كل اللقطات صور؟ كنت اتمنى يكون فيه حركات». RESHOOT = INSERTS ONLY (RUNBOOK 0e): keep every Lama take and the cut frames as they are; replace each still insert (f_*.jpg) with a 3 s Omni Flash clip made from that same still as start frame, with one clear physical action; rebuild with the same make.py timings, re-run the final whisper + loudness checks, then updateScheduledPost the reel (same posts, same time) with the new media and read back. Set status back to scheduled when done.",
    "look": "G",
    "director_notes": {
     "written": "2026-12-25 by the ad-study session (DIRECTING.md lessons of 23 Dec). Suggested shot plan for the production run; every line still goes through RUNBOOK 0d.",
@@ -1717,6 +1717,129 @@
    "slot": "2027-01-29",
    "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-27 -> 2026-12-31, 18:00. | 21 Dec: slot 2026-12-31 -> 2027-01-29, 18:00, because Shady approved real-footage factory reels on 25, 27, 28, 30, 31 Dec.",
    "look": "A"
+  },
+  {
+   "n": 22,
+   "slug": "proda-weddings-empty-hall",
+   "pillar": "أفراح",
+   "title_ar": "نستلم القاعة فاضية… ونسلّمك ليلة العمر",
+   "title_en": "We take the hall empty, we hand you the night of your life",
+   "status": "todo",
+   "look": "D",
+   "slot": "2027-01-23",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "an empty white wedding hall in daylight, bare stage and walkway, truss with moving-head lights overhead",
+     "action": "the empty hall transforms into a finished wedding night: white floral kosha, mirror walkway, chandeliers, warm light",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama walks down the bare walkway of the empty hall",
+     "action": "Lama speaks to camera while walking",
+     "line_ar": "نِسْتَلِم القاعة فاضية…",
+     "sub_en": "We take the hall empty"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama in the PRODA factory beside a white kosha frame being finished, lighting and speaker cases behind",
+     "action": "Lama speaks",
+     "line_ar": "الكوشة من مصنعنا، والإضاءة والصوت من مُعِدّاتنا",
+     "sub_en": "The kosha from our factory, light and sound from our own kit"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama in the hall during the zaffa rehearsal: house lights dim, low fog on the walkway, one spotlight on the entrance",
+     "action": "Lama speaks",
+     "line_ar": "ونسوّي بروفة للزفّة قبل يوصلون الضيوف",
+     "sub_en": "And we rehearse the zaffa before the guests arrive"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close of Lama beside the finished kosha at night",
+     "action": "Lama smiles and speaks",
+     "line_ar": "برودا للأفراح… ونسلّمك ليلة العمر",
+     "sub_en": "PRODA Weddings: the night of your life"
+    }
+   ],
+   "director_notes": {
+    "written": "2026-12-25 by the live session (Shady: «اعمل حاجة بنفس المستوى للافراح» and «ليه كل اللقطات صور… كنت اتمنى يكون فيه حركات»). RUNBOOK 0e applies: every insert is a real Flow clip with motion, no still push-ins.",
+    "facts_source": "weddings.proda-sa.com (read 25 Dec): كوش · ديكور · أثاث · إضاءة · شاشات · صوت; الكوشة من مصنعنا والإضاءة والشاشات والصوت من معداتنا; نسوي بروفة إضاءة وصوت للزفة قبل يجون الضيوف; دخان أرضي وشرارات باردة آمنة; نسّق واحد من أول اجتماع لين الفك. No numbers on the site for weddings: use none.",
+    "rules": [
+     "no faces of a real bride or guests in close-up; a hall without guests or guests seen from behind",
+     "no Christmas or winter imagery: white flowers and crystal only, no snow, no pine, no red-green",
+     "workers wear the black PRODA vest (RUNBOOK 0, reject garbled logos)",
+     "never two Lama shots in a row; an insert between every line",
+     "Lama is a digital host"
+    ],
+    "plan": [
+     {
+      "t": "0.0-1.0",
+      "lama": false,
+      "shot": "detail: a gloved hand clicks the last crystal strand onto the kosha arch; cut on the click",
+      "credits": 9
+     },
+     {
+      "t": "1.0-4.0",
+      "lama": false,
+      "shot": "Flow start/end frames, locked 24 mm, same camera: empty white hall -> the same hall as the finished wedding night; a light sweep crosses as it changes",
+      "credits": 12
+     },
+     {
+      "t": "4.0-6.5",
+      "lama": true,
+      "line": 1
+     },
+     {
+      "t": "6.5-7.5",
+      "lama": false,
+      "shot": "factory: two workers in black PRODA vests lift a white carved kosha panel onto a frame, camera slides left",
+      "credits": 9
+     },
+     {
+      "t": "7.5-10.5",
+      "lama": true,
+      "line": 2
+     },
+     {
+      "t": "10.5-11.5",
+      "lama": false,
+      "shot": "a moving-head light tilts and fires a beam through haze; then a hand slides a fader up on a mixing desk",
+      "credits": 9
+     },
+     {
+      "t": "11.5-14.5",
+      "lama": true,
+      "line": 3
+     },
+     {
+      "t": "14.5-15.5",
+      "lama": false,
+      "shot": "rehearsal: low fog rolls along the mirror walkway, cold sparklers fire on both sides of the kosha (no people)",
+      "credits": 9
+     },
+     {
+      "t": "15.5-16.5",
+      "lama": false,
+      "shot": "slow crane up from the walkway candles to the full kosha and chandeliers",
+      "credits": 9
+     },
+     {
+      "t": "16.5-19.5",
+      "lama": true,
+      "line": 4
+     }
+    ],
+    "budget": "inserts ~66 credits + Lama takes ~60 (with one retake each) = about 2.5 accounts"
+   },
+   "note": "Written 25 Dec by the live session. Lines passed line_check 25 Dec. Slot 23 Jan 18:00 (CALENDAR: free evening). Produce after the insert reshoots of proda-architects and ramadan-photo-spot."
   }
  ]
 }

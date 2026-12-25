@@ -59,8 +59,9 @@ Standing rule for every Lama reel from now on. It wins over older lines below th
 - Inserts are 3 s Omni Flash clips (9 credits) made from a free Nano Banana start frame; write one clear physical action per insert.
   Use only the best 1-1.5 s in the edit. Budget per reel: ~10 inserts (~90 credits) + Lama takes (~45) = 3 accounts; so one new reel
   per day plus retakes, and spend leftovers on the next reel's inserts.
-- Already scheduled reels with still inserts (proda-architects 1 Jan, ramadan-photo-spot 7 Jan): reshoot their inserts as clips
-  first, rebuild, and replace the media in the same Metricool posts (updateScheduledPost), then read back.
+- Already scheduled reels with still inserts (proda-architects 1 Jan, ramadan-photo-spot 7 Jan) have status `reshoot` in queue.json: they are
+  the FIRST job of the next runs, before any new reel (1 Jan first). Inserts only: keep the Lama takes; rebuild, and replace the media in the same
+  Metricool posts (updateScheduledPost with the full original content), then read back and set the status back to `scheduled`.
 
 ## 0c. PRONUNCIATION (Shady, 22 Dec 2026: «شركتك» was said "sharkatak")
 - Write every line with full tashkeel in the prompt (e.g. «شَرِكَتَك» = sharikatak, never sharkatak).
