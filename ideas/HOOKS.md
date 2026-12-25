@@ -1,4 +1,4 @@
-# STOPPED 21 Dec 2026: Shady said the AI-made hook reels feel too fake; idea dropped. Do not generate hook reels in Flow. He may send real ready videos to cut hooks from instead.
+# 21 Dec Shady stopped the AI hooks (crate felt fake). 25 Dec he asked to publish bear/measure/mall and to keep working on NEW, stronger hooks. Bar: must not feel fake.
 
 # Hook playbook for PRODA reels (research 20 Dec 2026)
 
