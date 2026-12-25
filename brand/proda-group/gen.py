@@ -2,7 +2,7 @@
 import os
 D = os.path.dirname(os.path.abspath(__file__))
 LOGO = open(os.path.join(D, 'logo.svg.txt')).read()
-TOTAL = 28.0
+TOTAL = 32.5
 els, js = [], []
 n = [0]
 
@@ -54,10 +54,10 @@ def card(src, s, d, z, y, h, rot_in, x_in=1100):
     return w
 
 # ---------- S1 hook 0-2.2 : fast cuts of all three worlds, line on screen from frame 0
-cuts = [('kosha', 0.4), ('sculpt', 0.3), ('booth', 0.9), ('cnc', 0.2), ('walk', 0.1)]
+cuts = [('kosha', 0.4), ('sculpt', 0.3), ('booth', 0.9), ('cnc', 0.2), ('archhook', 3.2), ('walk', 0.1)]
 t = 0.0
 for k, (src, ms) in enumerate(cuts):
-    d = 0.44 if k < 4 else 2.2 - t
+    d = 0.37 if k < 5 else 2.2 - t
     video(src, round(t, 2), round(d, 2), ms, push=(1.16, 1.02), base=1.3 if src == 'booth' else 1.0,
           origin='50% 0%' if src == 'booth' else '50% 50%')
     t += d
@@ -76,23 +76,24 @@ block('<div class="pill" id="mom">الشركة الأم</div>', 2.95, E2 - 2.95,
 js.append('tl.fromTo("#mom",{opacity:0,scale:0.7},{opacity:1,scale:1,duration:0.4,ease:"back.out(2)"},2.95);')
 block('<svg id="tree" width="1080" height="1920" viewBox="0 0 1080 1920">'
       '<path id="br0" d="M540 640 L540 730"/>'
-      '<path id="br1" d="M540 730 L880 730 L880 800"/>'
-      '<path id="br2" d="M540 730 L540 800"/>'
-      '<path id="br3" d="M540 730 L200 730 L200 800"/></svg>', 3.7, E2 - 3.7, 25)
-for k, p in enumerate(['br0', 'br1', 'br2', 'br3']):
+      '<path id="br1" d="M540 730 L915 730 L915 800"/>'
+      '<path id="br2" d="M540 730 L665 730 L665 800"/>'
+      '<path id="br3" d="M540 730 L415 730 L415 800"/>'
+      '<path id="br4" d="M540 730 L165 730 L165 800"/></svg>', 3.7, E2 - 3.7, 25)
+for k, p in enumerate(['br0', 'br1', 'br2', 'br3', 'br4']):
     js.append(f'tl.fromTo("#{p}",{{strokeDashoffset:600}},{{strokeDashoffset:0,duration:0.45,ease:"power2.inOut"}},{3.72 + (0 if k == 0 else 0.25)});')
 # cards: Events right (read first in Arabic), Weddings centre, Art left
-for k, (src, en, ar, x) in enumerate([('walk', 'EVENTS', 'برودا إيفنتس', 730), ('kosha', 'WEDDINGS', 'برودا للأفراح', 390),
-                                    ('sculpt', 'ART', 'برودا آرت', 50)]):
-    c, v = ['tcE', 'tcW', 'tcA'][k], nid('v')
+for k, (src, en, ar, x, ms) in enumerate([('walk', 'EVENTS', 'برودا إيفنتس', 800, 0), ('kosha', 'WEDDINGS', 'برودا للأفراح', 550, 0),
+                                    ('sculpt', 'ART', 'برودا آرت', 300, 0), ('archhook', 'ARCHITECTS', 'برودا آركيتكتس', 50, 2.6)]):
+    c, v = ['tcE', 'tcW', 'tcA', 'tcR'][k], nid('v')
     els.append(f'<div id="{c}" class="tcard" style="left:{x}px">'
                f'<video id="{v}" class="clip fill" src="assets/v/{src}.mp4" muted playsinline data-start="4.3" '
-               f'data-duration="{E2-4.3}" data-media-start="0" data-playback-rate="1" data-track-index="2"></video>'
+               f'data-duration="{E2-4.3}" data-media-start="{ms}" data-playback-rate="1" data-track-index="2"></video>'
                f'<div class="tgrad"></div><div class="ten">{en}</div><div class="tar">{ar}</div></div>')
-    js.append(f'tl.fromTo("#{c}",{{opacity:0,y:80,scale:0.85}},{{opacity:1,y:0,scale:1,duration:0.5,ease:"back.out(1.6)"}},{4.42 + 0.16*k});')
+    js.append(f'tl.fromTo("#{c}",{{opacity:0,y:80,scale:0.85}},{{opacity:1,y:0,scale:1,duration:0.5,ease:"back.out(1.6)"}},{4.40 + 0.13*k});')
     js.append(f'tl.to("#{c}",{{opacity:0,duration:0.01}},{E2});')
 js.append('tl.to("#tcE",{scale:1.08,duration:0.3,ease:"power2.out"},5.38);')
-js.append('tl.to(["#tcW","#tcA"],{opacity:0.35,duration:0.3},5.38);')
+js.append('tl.to(["#tcW","#tcA","#tcR"],{opacity:0.35,duration:0.3},5.38);')
 wipe(E2)
 
 # ---------- S3 PRODA Events 5.7-10.85
@@ -139,7 +140,7 @@ caption('ونسلّمك ليلة العمر', 16.09, E4 - 0.05 - 16.09)
 wipe(E4)
 
 # ---------- S5 PRODA Art 17.75-22.15
-S5, E5 = 17.75, 22.15
+S5, E5 = 17.75, 22.05
 video('sculpt', S5, 1.55, 0.2, push=(1.0, 1.1), z=1)
 video('beams', 19.3, 0.9, 0.5, push=(1.1, 1.0), z=1)
 block('<div class="shade2"></div>', 19.3, 0.9, 3)
@@ -153,33 +154,48 @@ caption('مجسمات ومنحوتات', 18.8, 20.17 - 18.8)
 caption('تنصنع بإيدينا في مصنعنا', 20.2, E5 - 0.05 - 20.2)
 wipe(E5)
 
-# ---------- S6 one factory 22.15-24.85
-S6, E6 = 22.15, 24.85
-video('crane', S6, E6 - S6, 0.0, rate=0.85, push=(1.0, 1.1), z=1)
-block('<div class="shade3"></div>', S6, E6 - S6, 3)
-block('<div class="big3" id="s6a">ثلاث شركات</div>', 22.22, E6 - 22.22, 30, style='top:560px')
-js.append('tl.fromTo("#s6a",{opacity:0,scale:1.2},{opacity:1,scale:1,duration:0.4,ease:"expo.out"},22.22);')
-block('<div class="chips"><span id="ch1">إيفنتس</span><span id="ch2">للأفراح</span><span id="ch3">آرت</span></div>',
-      22.4, E6 - 22.4, 30, style='top:760px')
-for k in range(3):
-    js.append(f'tl.fromTo("#ch{k+1}",{{opacity:0,y:30}},{{opacity:1,y:0,duration:0.35,ease:"back.out(2)"}},{22.4 + 0.15*k});')
-block('<div class="big4" id="s6b">ومصنع واحد في الرياض</div>', 23.3, E6 - 23.3, 30, style='top:930px')
-js.append('tl.fromTo("#s6b",{opacity:0,y:30},{opacity:1,y:0,duration:0.4,ease:"expo.out"},23.3);')
-js.append('tl.to(["#s6a","#s6b",".chips span"],{opacity:0,duration:0.2},24.62);')
+# ---------- S6 PRODA Architects 22.05-26.9
+S6, E6 = 22.05, 26.9
+video('archhook', S6, 2.85, 0.6, rate=1.2, push=(1.0, 1.08), z=1)
+wf = image('arch-factory', 24.9, E6 - 24.9, 'full', 1, 'transform-origin:50% 50%')
+js.append(f'tl.fromTo("#{wf}",{{scale:1.15}},{{scale:1.0,duration:{E6-24.9},ease:"none"}},24.9);')
+block('<div class="shade2"></div>', 24.9, E6 - 24.9, 3)
+card('arch-kitchen', 24.9, 0.65, 6, 520, 560, -6)
+card('arch-majlis-classic', 25.55, 0.65, 7, 520, 560, 6)
+card('arch-living-modern', 26.2, E6 - 26.2, 8, 520, 560, -6)
+block('<div class="botgrad"></div>', S6, E6 - S6, 30)
+header('PRODA ARCHITECTS', 'برودا آركيتكتس', S6, E6 - S6)
+caption('تشطيبات وديكور وأثاث', 23.3, 25.08 - 23.3)
+caption('من العظم لين المفتاح', 25.12, E6 - 0.05 - 25.12)
+wipe(E6)
 
-# ---------- S7 end card 24.85-28.0
-S7 = 24.85
+# ---------- S7 one factory 26.9-29.45
+S7, E7 = 26.9, 29.45
+video('crane', S7, E7 - S7, 0.0, rate=0.9, push=(1.0, 1.1), z=1)
+block('<div class="shade3"></div>', S7, E7 - S7, 3)
+block('<div class="big3" id="s6a">أربع شركات</div>', 26.94, E7 - 26.94, 30, style='top:560px')
+js.append('tl.fromTo("#s6a",{opacity:0,scale:1.2},{opacity:1,scale:1,duration:0.4,ease:"expo.out"},26.94);')
+block('<div class="chips"><span id="ch1">إيفنتس</span><span id="ch2">للأفراح</span><span id="ch3">آرت</span><span id="ch4">آركيتكتس</span></div>',
+      27.05, E7 - 27.05, 30, style='top:760px')
+for k in range(4):
+    js.append(f'tl.fromTo("#ch{k+1}",{{opacity:0,y:30}},{{opacity:1,y:0,duration:0.35,ease:"back.out(2)"}},{27.05 + 0.12*k});')
+block('<div class="big4" id="s6b">ومصنع واحد في الرياض</div>', 27.89, E7 - 27.89, 30, style='top:930px')
+js.append('tl.fromTo("#s6b",{opacity:0,y:30},{opacity:1,y:0,duration:0.4,ease:"expo.out"},27.89);')
+js.append(f'tl.to(["#s6a","#s6b",".chips span"],{{opacity:0,duration:0.2}},{E7-0.23});')
+
+# ---------- S8 end card 29.45-32.5
+S8 = 29.45
 block(f'<div id="elogo">{LOGO}</div><div id="erule"></div>'
       '<div class="layer ar" id="esl">من الفكرة للتجربة</div>'
       '<div class="layer en" id="eslen">From idea to experience</div>'
-      '<div class="layer en" id="esub">Events · Weddings · Art</div>'
-      '<div class="layer en" id="eurl">proda-sa.com · 0594440909</div>', S7, TOTAL - S7, 30)
-js += [f'tl.fromTo("#elogo",{{opacity:0,scale:1.12}},{{opacity:1,scale:1,duration:0.7,ease:"expo.out"}},{S7+0.02});',
-       f'tl.fromTo("#erule",{{scaleX:0}},{{scaleX:1,duration:0.6,ease:"power3.inOut"}},{S7+0.4});',
-       f'tl.fromTo("#esl",{{opacity:0,y:16}},{{opacity:1,y:0,duration:0.5,ease:"expo.out"}},{S7+0.3});',
-       f'tl.fromTo("#eslen",{{opacity:0,y:16}},{{opacity:1,y:0,duration:0.5,ease:"expo.out"}},{S7+0.6});',
-       f'tl.fromTo("#esub",{{opacity:0}},{{opacity:1,duration:0.5}},{S7+0.9});',
-       f'tl.fromTo("#eurl",{{opacity:0}},{{opacity:1,duration:0.5}},{S7+1.2});']
+      '<div class="layer en" id="esub">Events · Weddings · Art · Architects</div>'
+      '<div class="layer en" id="eurl">proda-sa.com · 0594440909</div>', S8, TOTAL - S8, 30)
+js += [f'tl.fromTo("#elogo",{{opacity:0,scale:1.12}},{{opacity:1,scale:1,duration:0.7,ease:"expo.out"}},{S8+0.02});',
+       f'tl.fromTo("#erule",{{scaleX:0}},{{scaleX:1,duration:0.6,ease:"power3.inOut"}},{S8+0.4});',
+       f'tl.fromTo("#esl",{{opacity:0,y:16}},{{opacity:1,y:0,duration:0.5,ease:"expo.out"}},{S8+0.3});',
+       f'tl.fromTo("#eslen",{{opacity:0,y:16}},{{opacity:1,y:0,duration:0.5,ease:"expo.out"}},{S8+0.6});',
+       f'tl.fromTo("#esub",{{opacity:0}},{{opacity:1,duration:0.5}},{S8+0.9});',
+       f'tl.fromTo("#eurl",{{opacity:0}},{{opacity:1,duration:0.5}},{S8+1.2});']
 
 CSS = """
 @font-face { font-family:"Plex Arabic"; src:url("assets/fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2") format("woff2"); font-weight:500; }
@@ -199,17 +215,17 @@ html,body { width:1080px; height:1920px; overflow:hidden; background:var(--groun
 .big2 { position:absolute; left:0; right:0; text-align:center; font-family:"Plex Arabic"; font-weight:500; font-size:96px; color:var(--gold); direction:rtl; text-shadow:0 6px 30px rgba(0,0,0,.7); }
 .big3 { position:absolute; left:0; right:0; text-align:center; font-family:"Plex Arabic"; font-weight:500; font-size:120px; direction:rtl; }
 .big4 { position:absolute; left:0; right:0; text-align:center; font-family:"Plex Arabic"; font-weight:500; font-size:76px; color:var(--gold); direction:rtl; }
-.chips { position:absolute; left:0; right:0; display:flex; justify-content:center; gap:26px; direction:rtl; }
-.chips span { display:inline-block; font-family:"Plex Arabic"; font-weight:500; font-size:46px; padding:12px 34px; border:2px solid var(--gold); border-radius:60px; color:var(--ink); background:rgba(0,0,0,.35); }
+.chips { position:absolute; left:0; right:0; display:flex; justify-content:center; gap:16px; direction:rtl; }
+.chips span { display:inline-block; font-family:"Plex Arabic"; font-weight:500; font-size:40px; padding:10px 24px; border:2px solid var(--gold); border-radius:60px; color:var(--ink); background:rgba(0,0,0,.35); }
 #tlogo { position:absolute; left:290px; top:340px; width:500px; height:102px; }
 #tlogo svg, #elogo svg { position:static; width:100%; height:100%; }
 .pill { position:absolute; left:50%; margin-left:-170px; width:340px; text-align:center; font-family:"Plex Arabic"; font-weight:500; font-size:46px; padding:10px 0 14px; border:2px solid var(--gold); border-radius:60px; color:var(--gold); direction:rtl; }
 #tree { position:absolute; left:0; top:0; }
 #tree path { fill:none; stroke:var(--gold); stroke-width:4; stroke-dasharray:600; stroke-dashoffset:600; }
-.tcard { position:absolute; top:810px; width:300px; height:430px; border-radius:26px; overflow:hidden; border:2px solid rgba(201,171,110,.8); background:#111; z-index:28; opacity:0; }
+.tcard { position:absolute; top:810px; width:230px; height:400px; border-radius:26px; overflow:hidden; border:2px solid rgba(201,171,110,.8); background:#111; z-index:28; opacity:0; }
 .tgrad { position:absolute; left:0; bottom:0; width:100%; height:190px; background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.9)); }
-.ten { position:absolute; left:0; right:0; bottom:76px; text-align:center; font-family:Inter; font-weight:600; font-size:26px; letter-spacing:.28em; color:var(--gold); }
-.tar { position:absolute; left:0; right:0; bottom:22px; text-align:center; font-family:"Plex Arabic"; font-weight:500; font-size:38px; direction:rtl; }
+.ten { position:absolute; left:0; right:0; bottom:70px; text-align:center; font-family:Inter; font-weight:600; font-size:19px; letter-spacing:.2em; color:var(--gold); }
+.tar { position:absolute; left:0; right:0; bottom:20px; text-align:center; font-family:"Plex Arabic"; font-weight:500; font-size:29px; direction:rtl; }
 .hdr { position:absolute; left:0; right:0; top:300px; text-align:center; }
 .hen { font-family:Inter; font-weight:600; font-size:30px; letter-spacing:.42em; color:var(--gold); padding-left:.42em; }
 .har { font-family:"Plex Arabic"; font-weight:500; font-size:58px; direction:rtl; margin-top:6px; text-shadow:0 4px 24px rgba(0,0,0,.6); }
