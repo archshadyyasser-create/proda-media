@@ -190,7 +190,8 @@ Shady created the account on 16 Dec and approved posting by hand from Claude's b
 ## Factory reels, real footage (approved by Shady 21 Dec 2026)
 - Moved closer on 21 Dec 18:22 (Shady: dates too far, new stages are coming). Eight reels in `factory/2026-12/`: 21, 22, 23, 24 Dec 21:00; 25 Dec 18:00; 26 Dec 21:00; 27, 28 Dec 18:00, each with an Instagram story 30 minutes later. Instagram + YouTube share one post; TikTok is its own post with a shorter caption. No AI flag: real footage.
 - Raw-foam reels go out before any painted stage: they say the paint is still to come.
-- Stages batch (footage 24 Dec, approved by Shady 25 Dec): reels 9, 10, 11 on 29 Dec 21:00, 30 Dec 18:00, 1 Jan 21:00, each with an Instagram story 30 minutes later. Open with Shady: are the colors in reel 11 final, and does the client of the arm (reel 10) mind it being shown before delivery.
+- Stages batch (footage 24 Dec, approved by Shady 25 Dec): reels 9, 10, 11 on 29 Dec 21:00, 30 Dec 18:00, 1 Jan 21:00, each with an Instagram story 30 minutes later. Shady, 25 Dec: the pieces are not finished yet, they are in the last finishing stage, so "وبدأ اللون" / "باقي اللون" stay as written; the finished look gets its own reel when he sends the footage.
+- Standing rule from Shady, 25 Dec 2026: PRODA has the right to publish all of its work. No need to ask per project whether the client minds.
 - Seven Lama ideas moved to later evenings (see queue.json notes). Ramadan ones stay before 20 Jan, the Founding Day one before 31 Jan.
 
 - 25 Dec 03:39 (Shady: schedule the bear, measure and mall hooks): the three v2 hook reels (native sound) are back on. MALL 3AM 31 Dec 21:00 (484995432) + story 21:30 (484995442); POLAR BEAR 4 Jan 21:00 (484995454) + story 21:30 (484995464); MEASURE 9 Jan 21:00 (484995474) + story 21:30 (484995484). Slots checked empty in Metricool. Hooks 4 and 5 stay draft.
