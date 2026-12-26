@@ -40,6 +40,11 @@ This file wins over older times written in any scheduled task, runbook or skill.
 - Check on 4 Jan 2027: TikTok "search" share (Metricool TKPO21) of new posts against the 0 to 3.5% baseline. Keep the rule if it rises, drop it if not.
 - Posts already scheduled stay as they are.
 
+## Google Business Profile / Google Maps (26 Dec 2026, connected in Metricool)
+- Two "publication" posts a week at 13:00 (Sun/Mon and Wed/Thu) plus gallery photos at 16:00, real photos and videos only, no AI images, no phone number in the text, link in the text (becomes the "More info" button), 3 hashtags.
+- Not the same subject as another PRODA post that day. Texts, media and rules: `offers/gbp-2027/POSTS.md`; profile fields: `offers/gbp-2027/PROFILE.md`.
+- First batch saved as DRAFTS on 26 Dec (Metricool 486681117, 486681456, 486681472, 486681487 posts; 486681502, 486681517, 486681533, 486681550 gallery) until Shady says go.
+
 ## Days
 - **2026-12-17 Thu**: 11:00 li "من الرسم، إلى النحت، إلى التذهيب، إلى التركيب"; 13:00 in TRIAL_REEL "وش أول شي يشوفه ضيفك؟ قطعة وحدة في المدخل، وي"; 16:00 in POST + ti MATCH NIGHTS carousel "ليالي المباريات قرّبت"; 16:30 in STORY; 18:00 in+ti+yo REEL yt:short "حرف من شعارنا صحى.. وصار له شخصية! هذا دال، ط"
 - **2026-12-18 Fri**: 11:00 li "استيقظ أحد حروف شعارنا، وصارت له شخصية. نقدّم"; 18:00 in+ti+yo REEL yt:short "جناحك يبدأ بفكرة… ويخلص يوم الافتتاح. نسمع اح"

@@ -1,6 +1,6 @@
 # Google Business Profile (Google Maps) posts - PRODA
 
-Approved by Shady on 25 Dec 2026 (ideas run). Starts once he connects the profile in Metricool:
+Approved by Shady on 25 Dec 2026 (ideas run). Connected in Metricool on 26 Dec 2026; first batch saved as drafts. Connection page:
 https://app.metricool.com/brands/connections?blogId=8132934 (he signs in with Google himself; if Metricool asks for any payment, stop and tell him).
 
 ## Rules for every Maps post
