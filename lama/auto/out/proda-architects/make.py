@@ -1,3 +1,4 @@
+# 26 Dec 2026 reshoot: every insert is now a real Flow clip (m_*.mp4, 3 s Omni Flash from the old still as start frame).
 # 25 Dec 2026: proda-architects TV-ad cut (director_notes, RUNBOOK 0b). Look B.
 # switch click (detail still) -> room transforms bare -> finished (hook clip, line 1 VO) -> handle close (cut on «ta»)
 # -> CNC panel (cut on «di») -> walnut sanding (cut on «wa») -> Lama factory track (cut in on the closed lips of the b of «bianfusna»)
@@ -11,7 +12,7 @@ if not os.path.exists(M):
     subprocess.check_call(['ffmpeg','-v','error','-y','-i','../../../../tools/lama/music/PRODA_Andalus_03_Calm_VO_Full.mp3','-t','30','-af','volume=4.8dB',M])
 STILLS = {'switch':(1.00,1.07,0.45,0.45),'handle':(1.00,1.06,0.50,0.45),'cnc':(1.00,1.07,0.55,0.55),'sand':(1.00,1.06,0.50,0.40),
           'office':(1.00,1.07,0.40,0.60),'showroom':(1.00,1.06,0.50,0.55),'shop':(1.00,1.05,0.50,0.60)}
-for k,(z0,z1,cx,cy) in STILLS.items():
+for k,(z0,z1,cx,cy) in {}.items():  # 26 Dec reshoot (RUNBOOK 0e): stills replaced by 3 s Omni Flash clips m_*.mp4
     mp4 = f'shots/i_{k}.mp4'
     if not os.path.exists(mp4):
         subprocess.check_call(['ffmpeg','-v','error','-y','-loop','1','-i',f'shots/f_{k}.jpg','-t','3','-vf',
@@ -19,9 +20,9 @@ for k,(z0,z1,cx,cy) in STILLS.items():
             '-c:v','libx264','-crf','14','-preset','slow',mp4])
 F = lambda a, b: (b - a) / 30
 cuts = [0, 24, 120, 157, 180, 213, 254, 292, 342, 375, 422, 494]
-src = [('shots/i_switch.mp4',0.0,'vo'), ('shots/a_s1_hook_take1.mp4',0.3,'sfx'), ('shots/i_handle.mp4',0.0,'vo'),
-       ('shots/i_cnc.mp4',0.0,'vo'), ('shots/i_sand.mp4',0.0,'vo'), ('shots/a_s3_take1.mp4',78/24,'vo'),
-       ('shots/i_office.mp4',0.0,'vo'), ('shots/i_showroom.mp4',0.0,'vo'), ('shots/i_shop.mp4',0.0,'vo'),
+src = [('shots/m_switch.mp4',0.15,'vo'), ('shots/a_s1_hook_take1.mp4',0.3,'sfx'), ('shots/m_handle.mp4',0.5,'vo'),
+       ('shots/m_cnc.mp4',1.2,'vo'), ('shots/m_sand.mp4',0.0,'vo'), ('shots/a_s3_take1.mp4',78/24,'vo'),
+       ('shots/m_office.mp4',0.8,'vo'), ('shots/m_showroom.mp4',0.6,'vo'), ('shots/m_shop.mp4',0.0,'vo'),
        ('shots/a_s1_hook_take1.mp4',2.43,'vo'), ('shots/a_s5_take1.mp4',48/24,'vo')]
 shots = [{'file': f, 'in': i, 'len': F(cuts[k], cuts[k+1]), 'mode': m, 'ar': None, 'en': None, 'a': 0, 'b': 0, 'zoom': None}
          for k, (f, i, m) in enumerate(src)]

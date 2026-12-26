@@ -1,8 +1,8 @@
 {
  "shots": [
   {
-   "file": "shots/i_switch.mp4",
-   "in": 0.0,
+   "file": "shots/m_switch.mp4",
+   "in": 0.15,
    "len": 0.8,
    "mode": "vo",
    "ar": null,
@@ -23,8 +23,8 @@
    "zoom": null
   },
   {
-   "file": "shots/i_handle.mp4",
-   "in": 0.0,
+   "file": "shots/m_handle.mp4",
+   "in": 0.5,
    "len": 1.2333333333333334,
    "mode": "vo",
    "ar": null,
@@ -34,8 +34,8 @@
    "zoom": null
   },
   {
-   "file": "shots/i_cnc.mp4",
-   "in": 0.0,
+   "file": "shots/m_cnc.mp4",
+   "in": 1.2,
    "len": 0.7666666666666667,
    "mode": "vo",
    "ar": null,
@@ -45,7 +45,7 @@
    "zoom": null
   },
   {
-   "file": "shots/i_sand.mp4",
+   "file": "shots/m_sand.mp4",
    "in": 0.0,
    "len": 1.1,
    "mode": "vo",
@@ -67,8 +67,8 @@
    "zoom": null
   },
   {
-   "file": "shots/i_office.mp4",
-   "in": 0.0,
+   "file": "shots/m_office.mp4",
+   "in": 0.8,
    "len": 1.2666666666666666,
    "mode": "vo",
    "ar": null,
@@ -78,8 +78,8 @@
    "zoom": null
   },
   {
-   "file": "shots/i_showroom.mp4",
-   "in": 0.0,
+   "file": "shots/m_showroom.mp4",
+   "in": 0.6,
    "len": 1.6666666666666667,
    "mode": "vo",
    "ar": null,
@@ -89,7 +89,7 @@
    "zoom": null
   },
   {
-   "file": "shots/i_shop.mp4",
+   "file": "shots/m_shop.mp4",
    "in": 0.0,
    "len": 1.1,
    "mode": "vo",

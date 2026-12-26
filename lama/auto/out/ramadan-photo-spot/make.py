@@ -1,3 +1,4 @@
+# 26 Dec 2026 reshoot: every insert is now a real Flow clip (m_*.mp4, 3 s Omni Flash from the old still as start frame).
 # 25 Dec 2026 run B: ramadan-photo-spot TV-ad cut (director_notes in queue.json, RUNBOOK 0b).
 # shutter detail (still) -> hook wide (s1_takeB) -> family close (new clip, J-cut line 1) -> phone photo detail (still, cut on «i3laan»)
 # -> Lama walking b-roll (new clip, line 2 VO) -> lantern close (still, cut on «bihawiyyat») -> atrium wide / restaurant / shop crescent
@@ -11,7 +12,7 @@ if not os.path.exists(M):
 # stills -> slow push-in clips (zoom from z0 to z1 toward cx, cy)
 STILLS = {'shut0':(1.00,1.07,0.45,0.55),'photo0':(1.00,1.08,0.50,0.45),'lant0':(1.00,1.07,0.50,0.40),
           'atr0':(1.06,1.14,0.48,0.62),'rest1':(1.00,1.06,0.40,0.50),'cres1':(1.00,1.06,0.55,0.50)}
-for k,(z0,z1,cx,cy) in STILLS.items():
+for k,(z0,z1,cx,cy) in {}.items():  # 26 Dec reshoot (RUNBOOK 0e): stills replaced by 3 s Omni Flash clips m_*.mp4
     mp4 = f'shots/i_{k}.mp4'
     if not os.path.exists(mp4):
         N = 90
@@ -20,9 +21,9 @@ for k,(z0,z1,cx,cy) in STILLS.items():
             '-c:v','libx264','-crf','14','-preset','slow',mp4])
 F = lambda a, b: (b - a) / 30          # length from 30 fps frame marks
 cuts = [0, 24, 96, 130, 180, 238, 282, 323, 354, 382, 426, 477, 552]
-src = [('shots/i_shut0.mp4',0.0,'vo'), ('shots/s1_takeB.mp4',0.0,'sfx'), ('shots/fam_take1.mp4',0.0,'vo'),
-       ('shots/i_photo0.mp4',0.0,'vo'), ('shots/walk_take1.mp4',0.0,'vo'), ('shots/i_lant0.mp4',0.0,'vo'),
-       ('shots/i_atr0.mp4',0.0,'vo'), ('shots/i_rest1.mp4',0.0,'vo'), ('shots/i_cres1.mp4',0.0,'vo'),
+src = [('shots/m_shut0.mp4',0.45,'vo'), ('shots/s1_takeB.mp4',0.0,'sfx'), ('shots/fam_take1.mp4',0.0,'vo'),
+       ('shots/m_photo0.mp4',0.0,'vo'), ('shots/walk_take1.mp4',0.0,'vo'), ('shots/m_lant0.mp4',0.8,'vo'),
+       ('shots/m_atr0.mp4',0.5,'vo'), ('shots/m_rest1.mp4',0.0,'vo'), ('shots/m_cres1.mp4',0.9,'vo'),
        ('shots/s5_take3.mp4',0.0,'vo'), ('shots/arch_take1.mp4',1.5,'vo'), ('shots/s1_takeB.mp4',0.6,'sfx')]
 shots = [{'file': f, 'in': i, 'len': F(cuts[k], cuts[k+1]), 'mode': m, 'ar': None, 'en': None, 'a': 0, 'b': 0, 'zoom': None}
          for k, (f, i, m) in enumerate(src)]
