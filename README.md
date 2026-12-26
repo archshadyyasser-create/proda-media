@@ -1,4 +1,5 @@
-Deploy package for proda-sa.com, 23 Dec 2026 (booth cost page).
-- d23/: the changed files: Ramadan kiosk PDFs (AR/EN) under /files/ , the Ramadan kiosk page (/ramadan-kiosk/ and /ar/ramadan-kiosk/, assets in /assets/kiosk/) with short links /kiosk (AR page) and /kiosk-en (EN page) in _redirects, plus (new /exhibition-stand-cost/ EN + /ar/exhibition-stand-cost/ AR, link block on the 2 exhibitions index pages and 16 show pages, sitemap.xml, llms.txt). d23/new.json = their SHA1.
-- z/final.json: full file-digest manifest = live manifest of 22 Dec (checked equal to the live files on 23 Dec) + the new hashes. Netlify asks only for files it does not have, i.e. those in d23/.
-- Built by web/build_cost_page.py on main from the live files.
+Deploy package for proda-sa.com, 26 Dec 2026. REPLACES deploy-tmp-20261223 (do not deploy that one).
+- Why a new package: on 26 Dec the live home pages (/ and /ar/) were newer than the 22 Dec manifest that the 23 Dec package was built on. Deploying the 23 Dec z/final.json would have put the old home pages back. Checked by downloading all 432 live files and comparing SHA1s: only /index.html and /ar/index.html had changed.
+- d26/: everything from the 23 Dec package (booth cost page EN/AR, Ramadan kiosk page EN/AR + PDFs + /kiosk and /kiosk-en short links, link block on the 18 exhibitions pages, sitemap.xml, llms.txt) PLUS the current live home pages (EN/AR) and malls pages (EN/AR) with a first WhatsApp line that names the page (web/patch_wa_prefill.py on main). The project lightbox link was already prefilled by app.js and is unchanged.
+- d26/new.json = SHA1 of every file in d26/. z/final.json = full manifest (432 files) = live of 26 Dec 06:30 UTC + d26. Netlify asks only for files it does not have.
+- After deploying: open /kiosk, /kiosk-en, /exhibition-stand-cost/, /ar/exhibition-stand-cost/ and the home page; the 8 Jan kiosk posts link to /kiosk.
