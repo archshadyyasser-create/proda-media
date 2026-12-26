@@ -1243,7 +1243,7 @@
    "look": "F",
    "director_notes": {
     "written": "2026-12-25 by the ad-study task (DIRECTING.md lessons 6-10 of 25 Dec, plus base rules). Suggested shot plan for the production run; spoken lines are unchanged from shots[] and every take still goes through RUNBOOK 0d.",
-    "title_fix": "title_ar says «بطول ٣ أمتار» but 3 m is not in the allowed facts (RUNBOOK 0). Keep it off the cover, the on-screen text and the caption unless Shady confirms it; suggested cover/caption: «الخيل العربية… مجسم لاحتفال يوم التأسيس».",
+    "title_fix": "None: Shady confirmed the 3-m horse on 26 Dec 2026 («ياعم اكد»). Keep title_ar as it is; the 3 m may go on the cover, on-screen text and the caption.",
     "line_tashkeel": [
      "الخَيْل العَرَبِيَّة… مِن رُمُوز يَوْم التَّأْسِيس",
      "نِنْحَتْها بِالحَجْم اللّي تِبِيه ونْشَطِّبْها في مَصْنَعْنا",
@@ -1371,7 +1371,7 @@
      }
     ],
     "budget": "Per RUNBOOK 0e every insert is a real 3 s Omni Flash clip from a free Nano Banana start frame (no still push-ins): inserts at 0.0, 3.0, 6.4, 7.4, 8.8, 12.2, 13.4, 14.8, 18.0 = 9 clips. Hook 0.8 = one Flow start/end-frame clip. Lama takes: 4 (factory walk line 1, line 2 take used as VO with only «في مصنعنا» on camera in the dark bay, a plaza take for line 3 used as VO only, plaza medium close line 4). Spend credits first on the hook and the gold-spray close. Note: the budget lines in n=5 and n=3 still say 'free stills + parallax-25d'; RUNBOOK 0e overrides them.",
-    "rules_check": "Product (the horse) on screen in all 13 shots, as main subject in 10 of them; no two shots in a row share a size; Lama walks or steps in all 3 of her on-camera shots and is never the only subject; workers in black PRODA vests (Nano Banana garbles the logo: keep chests soft or show backs, RUNBOOK 25 Dec note); factory always «مصنع»; no Christmas/winter imagery, no signs, client names, logos or invented numbers (the 3 m in the title is held back, see title_fix)."
+    "rules_check": "Product (the horse) on screen in all 13 shots, as main subject in 10 of them; no two shots in a row share a size; Lama walks or steps in all 3 of her on-camera shots and is never the only subject; workers in black PRODA vests (Nano Banana garbles the logo: keep chests soft or show backs, RUNBOOK 25 Dec note); factory always «مصنع»; no Christmas/winter imagery, no signs, client names, logos or invented numbers (the 3 m is a confirmed fact)."
    }
   },
   {
