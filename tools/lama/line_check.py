@@ -4,7 +4,12 @@ Exit 1 = do not generate. Rules come from real failures:
  - شركتك said sharkatak twice (22 Dec, 23 Dec) -> banned word, rewrite the line.
  - مَقَرِّكُم (kasra under rr) was spoken maqarrikum (23 Dec) -> no formal case endings: no kasra/damma/fatha
    or tanween on the letter right before an attached pronoun (ك كم كن ه ها هم نا ني), no tanween anywhere.
- - every shadda that is spoken must be written; a word with shadda + pronoun suffix gets sukun or nothing before the suffix."""
+ - every shadda that is spoken must be written; a word with shadda + pronoun suffix gets sukun or nothing before the suffix.
+ - 26 Dec: the -ah pronoun after a long vowel was swallowed 3 times (يْشوفَه زوارك -> yshoof, يْشوفونَه الهلال -> yshoofoon / yshoofoona)
+   -> no ـه pronoun right after و/ي (+ one letter); say it without the pronoun (أول ما يدخلون، يشوفون الهلال).
+ - 26 Dec: a bare list word before a comma got tanween (لِمول، -> lmoolin) -> in a list (2+ commas) every word before a comma takes ال.
+ - 26 Dec: مَقَرّكُم (shadda, then the suffix) was spoken maqarrikum again -> no shadda letter directly before a pronoun suffix;
+   use a plural with ال instead (والمَقَرّات)."""
 import sys, re
 line = sys.argv[1]
 BANNED = {'شركتك': 'said sharkatak twice; use مقرّكم / عندكم / جهتك instead',
@@ -30,6 +35,24 @@ for w in re.findall(r'[\u0621-\u0652\u0640]+', line):
                 bad.append(f'{w}: vowel under/over «{letter}» before the suffix «{suf}» is a formal case ending - '
                            f'Flow says it (مَقَرِّكُم was spoken maqarrikum). Write sukun or nothing there')
             break
+SHADDA = '\u0651'
+words = re.findall(r'[\u0621-\u0652\u0640]+', line)
+for w in words:
+    p = plain(w)
+    if len(p) >= 4 and re.search(r'[وي].?ه$', p):
+        bad.append(f'{w}: -ah pronoun after a long vowel was swallowed 3 times on 26 Dec (يشوفه, يشوفونه) - say it without the pronoun')
+    units = re.findall(r'([\u0621-\u064A])([\u064B-\u0652\u0640]*)', w)
+    for suf in ('كم', 'كن', 'هم', 'ك', 'ه'):
+        if p.endswith(suf) and len(p) >= len(suf) + 3:
+            letter, marks = units[len(units) - len(suf) - 1]
+            if SHADDA in marks and not any(v in marks for v in (FATHA, DAMMA, KASRA, '\u0652')):
+                bad.append(f'{w}: shadda right before the suffix «{suf}» - مَقَرّكُم was spoken maqarrikum (23 + 26 Dec); use a plural with ال')
+            break
+if line.count('،') >= 2:
+    for m in re.finditer(r'([\u0621-\u0652\u0640]+)\s*،', line):
+        p = plain(m.group(1))
+        if not re.match(r'^(و|ب|ف)?(ال|لل)', p):
+            bad.append(f'{m.group(1)}: bare list word before a comma - لِمول، was spoken lmoolin (26 Dec); write it with ال (للمولات، والفنادق)')
 for b in bad: print('FAIL', b)
 print('OK - line can be generated' if not bad else f'{len(bad)} problem(s): rewrite before spending credits')
 sys.exit(1 if bad else 0)
