@@ -16,6 +16,7 @@ Reply to him in Egyptian Arabic. No emojis in posts.
 - Hard rules: no Christmas / Santa / nutcracker / winter-celebration imagery; never "ورشة/workshop" (always مصنع/factory);
   no real client names or logos; no invented numbers (allowed facts: factory in Riyadh, ~4,000 furniture pieces,
   fastest booth 24 h build + 9 h install, a 7-m chair for a mall opening, a 3-m Arabian horse sculpture (Shady confirmed 26 Dec 2026)); Lama is a digital host — never present her as a real employee.
+  A number not on this list (even one already written in queue.json): keep it off the reel, cover and caption and ASK Shady in the run's message; once he confirms, add it to this list (Shady, 26 Dec 2026: «ابقى اسالني»).
 
 ## 0a. EVERY DAY ON EVERY PLATFORM (Shady, 22 Dec 2026: «اليوم مايعديش بدون ريلات واستوريهات ونشر على كل المنصات»)
 - Every day must have: an Instagram reel (or at least a post), an Instagram story, TikTok, a YouTube Short, LinkedIn, and X (X is posted by its own
