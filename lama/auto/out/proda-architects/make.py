@@ -1,4 +1,5 @@
 # 26 Dec 2026 reshoot: every insert is now a real Flow clip (m_*.mp4, 3 s Omni Flash from the old still as start frame).
+# 26 Dec 13:30 (Shady): first shot = gloved hand mounting a modern smart-home glass panel that lights up (m_smart.mp4), not the old toggle switch.
 # 25 Dec 2026: proda-architects TV-ad cut (director_notes, RUNBOOK 0b). Look B.
 # switch click (detail still) -> room transforms bare -> finished (hook clip, line 1 VO) -> handle close (cut on «ta»)
 # -> CNC panel (cut on «di») -> walnut sanding (cut on «wa») -> Lama factory track (cut in on the closed lips of the b of «bianfusna»)
@@ -20,7 +21,7 @@ for k,(z0,z1,cx,cy) in {}.items():  # 26 Dec reshoot (RUNBOOK 0e): stills replac
             '-c:v','libx264','-crf','14','-preset','slow',mp4])
 F = lambda a, b: (b - a) / 30
 cuts = [0, 24, 120, 157, 180, 213, 254, 292, 342, 375, 422, 494]
-src = [('shots/m_switch.mp4',0.15,'vo'), ('shots/a_s1_hook_take1.mp4',0.3,'sfx'), ('shots/m_handle.mp4',0.5,'vo'),
+src = [('shots/m_smart.mp4',30/24,'vo'), ('shots/a_s1_hook_take1.mp4',0.3,'sfx'), ('shots/m_handle.mp4',0.5,'vo'),
        ('shots/m_cnc.mp4',1.2,'vo'), ('shots/m_sand.mp4',0.0,'vo'), ('shots/a_s3_take1.mp4',78/24,'vo'),
        ('shots/m_office.mp4',0.8,'vo'), ('shots/m_showroom.mp4',0.6,'vo'), ('shots/m_shop.mp4',0.0,'vo'),
        ('shots/a_s1_hook_take1.mp4',2.43,'vo'), ('shots/a_s5_take1.mp4',48/24,'vo')]
