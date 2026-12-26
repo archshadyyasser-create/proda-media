@@ -22,3 +22,4 @@
 - 2026-12-25 15:40 | Lama run B leftovers: proda-architects (slot 1 Jan) Lama takes + hook | /u/3 sh.yasser (45), /u/1 arch (27) | 72 | done 16:20 (all accounts now below 12: /u/0 ~11, /u/1 ~8, /u/2 ~8, /u/3 ~5; /u/4 /u/5 not touched)
 - 2026-12-25 21:30 | BOOTH FILM v2 (Shady asked tonight for 2-3 Flow shots): 3 clips x 5 s, 2 takes max | /u/4 | 48 | done 21:35 (4 clips x 4 s, 3 used; /u/4 about 2 left; /u/5 NOT touched, free for others)
 - 2026-12-26 04:30 | Lama run A: RESHOOT inserts (RUNBOOK 0e) proda-architects 7 x 3 s, then ramadan-photo-spot 6 x 3 s, then crescent prep | /u/0, /u/1, /u/3, /u/5 | ~180 | done 05:45 (/u/1 ~5, /u/3 ~5, /u/0 ~2, /u/5 ~8 left; /u/2 /u/4 not touched)
+- 2026-12-26 13:18 | Lama fix asked live by Shady: proda-architects first insert -> smart-home panel instead of old toggle switch (3 s, max 2 takes) | /u/2 shady.y.ksa | <=18 | planned (rest of /u/2 stays for Lama run B)
