@@ -71,7 +71,7 @@ This file wins over older times written in any scheduled task, runbook or skill.
 - **2027-01-13 Wed**: 10:00 in POST + 10:30 STORY + 11:00 li + 12:00 ti EXHIBITIONS "agencies and organisers"; 18:00 in+ti+yo REEL yt:short "باقي ٨ ثواني على الافتتاح.. والقوس ما اكتمل! "
 - **2027-01-14 Thu**: 10:00 in POST "من فانوس الطاولة.. لمجسم أطول من الباب. مجسما"; 11:00 li "في الفعاليات يُقاس العمل بلحظة واحدة: لحظة ال"; 12:00 ti "من فانوس الطاولة.. لمجسم أطول من الباب. مجسما"; 18:00 LAMA (to produce): مجلس نجدي داخل مقرك
 - **2027-01-15 Fri**: 13:00 in STORY; 16:00 yo yt:video "من فكرة لتجربة. برودا: تصميم وتصنيع وتنفيذ ال"; EUROPE NIGHTS Dal film "وين نشوف المباراة؟": 10:00 in REEL, 10:30 STORY, 12:00 ti, 14:00 yo yt:short
-- **2027-01-16 Sat**: 18:00 in+ti+yo REEL yt:short "رمضان ويوم التأسيس على الأبواب.. ودال محتار و"
+- **2027-01-16 Sat**: 11:00 li BOOTH TEARDOWN FILM (Metricool 486168066, approved by Shady 26 Dec); 18:00 in+ti+yo REEL yt:short "رمضان ويوم التأسيس على الأبواب.. ودال محتار و"
 - **2027-01-17 Sun**: 11:00 li "شخصية واحدة وثلاث خامات، وكل خامة تحكي موسمًا"; 13:00 in STORY; 18:00 in+ti+yo REEL yt:short "أكثر من ٤٠٠٠ قطعة أثاث جاهزة لفعاليتك: مجالس،"; 18:30 in STORY; 10:00 in POST + 10:30 STORY + 12:00 ti EUROPE NIGHTS "ليالي أوروبا تبدأ الثلاثاء"
 - **2027-01-18 Mon**: 10:00 in REEL "وحش يحب العيال، وزرافة تقيس طولهم. ٥ أفكار مج"; 11:00 li "الأطفال يختارون المكان، والأهل يعودون إليه. خ"; 12:00 ti "وحش يحب العيال، وزرافة تقيس طولهم. ٥ أفكار مج"; 14:00 yo yt:short "٥ أفكار مجسمات للملاهي والحضانات وعيادات الأط"; 18:00 LAMA (to produce, show Shady first): فان زون جاهز في مكانك
 - **2027-01-19 Tue**: 11:00 li DAL S2 "حجز رمضان آخر يوم"; 13:00 in STORY; 18:00 in+ti+yo REEL yt:short DAL S2 "حجز رمضان آخر يوم"; 18:30 in STORY
@@ -178,7 +178,7 @@ Shady created the account on 16 Dec and approved posting by hand from Claude's b
 - Jeddah Construct (22-24 Mar) and Big 5 Construct Saudi (24-27 May): build once, store in the factory, refresh graphics, reinstall. No price is published; Shady sets the reinstall price.
 - Line added 20 Dec to: 12 Jan IG 476712494, TikTok 476712498, LinkedIn 476712506; 15 Mar IG 476712508, TikTok 476712514, LinkedIn 476712520 (media unchanged).
 - 12 Jan posts now also name Big 5 Construct Saudi 24-27 May: recheck big5constructsaudi.com before 9 Jan as well as jeddahconstruct.com.
-- LinkedIn document in `exhibitions/two-shows/` (proposed Sat 16 Jan 11:00), NOT scheduled until Shady says yes. Website: section added to both show pages in `web/proda-site-v9-patch.zip` and `web/build_show_pages.py`.
+- LinkedIn document in `exhibitions/two-shows/` (proposed Sat 23 Jan 11:00; 16 Jan went to the booth film on 26 Dec), NOT scheduled until Shady says yes. Website: section added to both show pages in `web/proda-site-v9-patch.zip` and `web/build_show_pages.py`.
 
 
 - 20 Dec 17:12: hook reels 1-3 re-cut (v2): shared music bed removed, native Flow sound only, levelled. Same slots.
