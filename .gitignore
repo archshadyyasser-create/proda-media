@@ -4,3 +4,5 @@ lama/auto/out/*/subs/
 lama/auto/out/*/dialog_*.wav
 lama/auto/out/*/timeline.json
 lama/auto/out/*/endcard.mp4
+lama/auto/out/*/dialog.wav
+lama/auto/out/*/endcard/.hyperframes/
