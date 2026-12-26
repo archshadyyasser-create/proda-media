@@ -9,3 +9,4 @@
 - 2026-12-23: evening reel, Ramadan lantern from metal sheets in the factory to your place (Lama, marked Made with AI) https://x.com/prodaksa/status/2135774733798945265
 - 2026-12-24: evening reel, what we need from you to start (Lama, marked Made with AI) https://x.com/prodaksa/status/2136137436228968903
 - 2026-12-25: factory reel 2, Dal's boots found in the factory (real footage, no AI flag) https://x.com/prodaksa/status/2136499755887038670
+- 2026-12-26: Europe nights assigned subject, cafe terrace on match night (link proda-sa.com/ar, no media, no AI flag) https://x.com/prodaksa/status/2136862479707967643
