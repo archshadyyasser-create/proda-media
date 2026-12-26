@@ -1,5 +1,4 @@
-Deploy package for proda-sa.com, 26 Dec 2026. REPLACES deploy-tmp-20261223 (do not deploy that one).
-- Why a new package: on 26 Dec the live home pages (/ and /ar/) were newer than the 22 Dec manifest that the 23 Dec package was built on. Deploying the 23 Dec z/final.json would have put the old home pages back. Checked by downloading all 432 live files and comparing SHA1s: only /index.html and /ar/index.html had changed.
-- d26/: everything from the 23 Dec package (booth cost page EN/AR, Ramadan kiosk page EN/AR + PDFs + /kiosk and /kiosk-en short links, link block on the 18 exhibitions pages, sitemap.xml, llms.txt) PLUS the current live home pages (EN/AR) and malls pages (EN/AR) with a first WhatsApp line that names the page (web/patch_wa_prefill.py on main). The project lightbox link was already prefilled by app.js and is unchanged.
-- d26/new.json = SHA1 of every file in d26/. z/final.json = full manifest (432 files) = live of 26 Dec 06:30 UTC + d26. Netlify asks only for files it does not have.
-- After deploying: open /kiosk, /kiosk-en, /exhibition-stand-cost/, /ar/exhibition-stand-cost/ and the home page; the 8 Jan kiosk posts link to /kiosk.
+# RETIRED: DO NOT DEPLOY
+
+proda-sa.com is published only from the private repo `archshadyyasser-create/proda-site` (Shady, 26 Dec 2026). Rules: `web/PUBLISHING.md` on `main`.
+This package misses live client pages and breaks the project request form.
