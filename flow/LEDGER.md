@@ -24,3 +24,4 @@
 - 2026-12-26 04:30 | Lama run A: RESHOOT inserts (RUNBOOK 0e) proda-architects 7 x 3 s, then ramadan-photo-spot 6 x 3 s, then crescent prep | /u/0, /u/1, /u/3, /u/5 | ~180 | done 05:45 (/u/1 ~5, /u/3 ~5, /u/0 ~2, /u/5 ~8 left; /u/2 /u/4 not touched)
 - 2026-12-26 13:18 | Lama fix asked live by Shady: proda-architects first insert -> smart-home panel instead of old toggle switch (3 s, max 2 takes) | /u/2 shady.y.ksa | <=18 | done 13:28 (9 used, one take; rest of /u/2 free for Lama run B)
 - 2026-12-26 13:30 | Lama run B: ramadan-crescent-entrance (slot 8 Jan, the only gap day): line 1 + line 4 retakes, line 3 VO, motion inserts | /u/4, /u/5 (if the 12:05 hook job left credits), then the rest of /u/2 after Shady's live fix line is done | ~110 | planned
+- 2026-12-26 13:52 | Lama run B: crescent line 1 v3 + inserts (two crescents, HQ) | /u/2 shady.y.ksa (41 left after Shady's fix) | <=42 | planned
