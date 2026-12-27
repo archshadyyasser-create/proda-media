@@ -63,6 +63,14 @@ founding-souq-office (10 Jan, lama/auto/out/founding-souq-office/make.py) is the
 - When a line keeps failing on one sound, rewrite the line around it (قبل -> لين) instead of retaking the same words.
 - Keep improving: each run adds one new technique from DIRECTING.md or one new automatic check, and names it in LOG.md.
 
+## 0g. FEWER LAMA CLOSE-UPS, MORE LOOKS (Shady, 27 Dec 2026: «قلل شوية من كلوزات لمى... هات جسمها كامل من بعيد شوية... ونوع في اللوكات... مش عاوز الناس تزهق من شكلها»)
+Wins over older lines that ask for a face-centred medium shot.
+- At most ONE Lama shot per reel framed on her face / head-and-shoulders. Her other shots are wide or full-body: head to feet in frame, the place around her, face about 1/8-1/10 of the frame height.
+- Whenever she walks or moves (walking in, walking past the product, turning to present it), frame her full body from a distance (24-35 mm, 4-6 m away), never a chest-up close-up.
+- Lip sync still decides: a full-body take whose lips cannot be judged is used for the part of the line where her mouth is not the point (VO over her walking), and the words she visibly says go on the one closer shot. phone_sync must still pass on every on-camera line.
+- Start frames: describe the wide/full-body framing first; for the closer shot use the FACE SIZE method in section 2.
+- LOOKS: vary as much as possible. Never the same look on two Lama reels in a row, even inside a season (alternate F with another look between Founding Day reels; G stays the only look for Ramadan ads). Shady liked two looks in particular, use them often: G (light chiffon tarha draped loosely over her hair) for Ramadan ads, and the hair-up look B (sleek low bun; C low ponytail is the factory variant). Write the look of every reel in LOG.md and check the last two reels before picking.
+
 ## 0e. REAL MOTION, NO STILL PUSH-INS (Shady, 25 Dec 2026: «ليه كل اللقطات صور… كنت اتمنى يكون فيه حركات مش بس صور»)
 - Every shot in a Lama reel is a real generated video clip with visible motion (hands working, machine cutting, people walking, camera
   dolly/orbit/crane, lights switching on). Never a still image with a slow zoom (no zoompan "push-in" inserts), even for 1 s inserts.

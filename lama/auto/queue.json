@@ -1262,8 +1262,8 @@
     }
    ],
    "slot": "2027-01-11",
-   "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-09 -> 2027-01-11, 18:00. | 27 Dec run B leftovers (/u/5 project e301107c, jemyted): hook start/end frames made (free): HR_live (real chestnut horse rearing in a Najdi mud-brick plaza, 24 mm low, golden hour) and HR_gold (same frame, gold sculpture on a stone plinth), plus HR_spray (gloved hand spraying gold on a white foam horse); all kept in IndexedDB lama_frames. Clips: hook 4 s start/end frames (h_hook_take1) and gold spray 3 s (h_spray_take1), pulled to lama/auto/out/founding-horse/shots/ and looked at (qa/sheet_*.jpg): hook = horse rears, freezes and turns gold on the plinth, walls stay rigid; spray = gold band grows on the neck, hand only. Still to make: Lama takes (4 lines), CNC mane, maquette rack focus, crane install, plaza family, phone tap, bookend. SAME-TOPIC: founding-souq-office is now on 10 Jan 18:00 (Founding Day souq); souq and horse are different subjects in the RUNBOOK list, but both are Founding Day booking posts on adjacent days -> the run that schedules the horse must re-check and consider moving it (12 Jan is ramadan-deadline, 13 Jan Dal ep).",
-   "look": "F",
+   "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-09 -> 2027-01-11, 18:00. | 27 Dec run B leftovers (/u/5 project e301107c, jemyted): hook start/end frames made (free): HR_live (real chestnut horse rearing in a Najdi mud-brick plaza, 24 mm low, golden hour) and HR_gold (same frame, gold sculpture on a stone plinth), plus HR_spray (gloved hand spraying gold on a white foam horse); all kept in IndexedDB lama_frames. Clips: hook 4 s start/end frames (h_hook_take1) and gold spray 3 s (h_spray_take1), pulled to lama/auto/out/founding-horse/shots/ and looked at (qa/sheet_*.jpg): hook = horse rears, freezes and turns gold on the plinth, walls stay rigid; spray = gold band grows on the neck, hand only. Still to make: Lama takes (4 lines), CNC mane, maquette rack focus, crane install, plaza family, phone tap, bookend. SAME-TOPIC: founding-souq-office is now on 10 Jan 18:00 (Founding Day souq); souq and horse are different subjects in the RUNBOOK list, but both are Founding Day booking posts on adjacent days -> the run that schedules the horse must re-check and consider moving it (12 Jan is ramadan-deadline, 13 Jan Dal ep). | 27 Dec (Shady, RUNBOOK 0g): look F -> C (hair-up low ponytail, the factory look; most of the horse reel is in the factory/paint booth; B stays free for najdi-majlis on 14 Jan) so two Founding Day reels in a row (souq 10 Jan in F) do not repeat the look; Lama shots wide/full-body, at most one closer shot. The hook and spray clips have no Lama, so they stay valid.",
+   "look": "C",
    "director_notes": {
     "written": "2026-12-25 by the ad-study task (DIRECTING.md lessons 6-10 of 25 Dec, plus base rules). Suggested shot plan for the production run; spoken lines are unchanged from shots[] and every take still goes through RUNBOOK 0d.",
     "title_fix": "None: Shady confirmed the 3-m horse on 26 Dec 2026 («ياعم اكد»). Keep title_ar as it is; the 3 m may go on the cover, on-screen text and the caption.",
@@ -1288,7 +1288,7 @@
      "stc Founding Day sound: hoof SFX alone on the hook, percussion enters on the first factory insert, full bed only on the plaza reveal",
      "Base rules: list line one insert per word cut on the first syllable; J-cut into line 1 and line 3; L-cut ending over the product"
     ],
-    "look": "F (keep)",
+    "look": "C (changed from F on 27 Dec, RUNBOOK 0g)",
     "plan": [
      {
       "t": "0.0-0.8",
@@ -1880,7 +1880,7 @@
    "title_ar": "نستلم القاعة فاضية… ونسلّمك ليلة العمر",
    "title_en": "We take the hall empty, we hand you the night of your life",
    "status": "todo",
-   "look": "D",
+   "look": "B",
    "slot": "2027-01-23",
    "shots": [
     {
@@ -1994,7 +1994,7 @@
     ],
     "budget": "inserts ~66 credits + Lama takes ~60 (with one retake each) = about 2.5 accounts"
    },
-   "note": "Written 25 Dec by the live session. Lines passed line_check 25 Dec. Slot 23 Jan 18:00 (CALENDAR: free evening). Produce after the insert reshoots of proda-architects and ramadan-photo-spot."
+   "note": "Written 25 Dec by the live session. Lines passed line_check 25 Dec. Slot 23 Jan 18:00 (CALENDAR: free evening). Produce after the insert reshoots of proda-architects and ramadan-photo-spot. | 27 Dec (RUNBOOK 0g): look D -> B (hair-up bun) because opening-giant on 21 Jan is the Lama reel right before it and is also D."
   }
  ]
 }

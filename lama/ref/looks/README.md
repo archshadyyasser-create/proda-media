@@ -25,3 +25,5 @@ G only for Ramadan ads; F for Founding Day. Look sheets are also in the browser'
 
 
 Assigned per idea since 20 Dec 2026: see the `look` field in lama/auto/queue.json (never the same look on two reels in a row, except G/F when the season forces it).
+
+27 Dec 2026 (Shady): vary the looks as much as possible so people do not get bored of her; never the same look twice in a row (F included); G (light tarha) and the hair-up look B (low bun) were liked most. Fewer face close-ups, more full-body wide shots (RUNBOOK 0g).
