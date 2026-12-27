@@ -22,7 +22,8 @@ This file wins over older times written in any scheduled task, runbook or skill.
 - The 13:00 idea stories (19 Jan to 7 Feb) are fillers. Keep them when a bigger piece is added, unless it is about the same subject.
 - 9 to 21 Feb has only the two Dal Ramadan nights (11 and 16 Feb, 21:30). Batch 3 must cover the other days.
 - The last-day booking reminders are already taken by Dal: Ramadan on 19 Jan, Founding Day on 30 Jan (reel, story, LinkedIn). Batch 3 must not make a second one on those days.
-- Free evenings left for Lama or campaign reels: 23, 27, 31 Jan and 1, 3, 4, 6, 7 Feb.
+- RAMADAN TIMES (batch 3, 27 Dec 2026): 9 to 21 Feb (1 Ramadan = Mon 8 Feb) posts go out after taraweeh: IG/TikTok/YouTube 21:30, their story 22:00, stand-alone story 21:30, LinkedIn page 11:00 (shorter Ramadan working day). Every day 9-21 Feb now has at least one item (Dal 11 and 16 Feb; batch 3 the rest). Media of batch 3: `ramadan_b3/`.
+- Batch 3 left free on purpose: 23 and 29 Jan 18:00 are Lama slots in lama/auto/queue.json; free evenings now 1, 3, 6, 7 Feb.
 - Posts saved as drafts (winter/reindeer/snowman) stay drafts.
 - LinkedIn format for NEW posts (17 Dec 2026, from the page's own data): a document or a multi-image post first, video only when movement is the point. Clicks 22 Nov to 16 Dec: documents 73 and 19, multi-image 65, 14 videos median 2. Small sample (and page swipes may count as clicks), so check again after the six-page documents of 19, 21, 22 and 25 Dec. Posts already scheduled stay as they are.
 
@@ -73,9 +74,9 @@ This file wins over older times written in any scheduled task, runbook or skill.
 - **2027-01-10 Sun**: 10:00 in POST "ديكور رمضان.. لكل مكان. مول، مطعم، كافيه، محل"; 11:00 li "لكل منشأة زوارها، ولكل زوار تجربة تناسبهم. في"; 12:00 ti "ديكور رمضان.. لكل مكان. مول، مطعم، كافيه، محل"; 18:00 LAMA (to produce): سوق شعبي داخل مقر شركتك
 - **2027-01-11 Mon**: 11:00 li "الحل المؤقت يخدم دقائق، والأثاث المناسب يخدم "; 13:00 in STORY; 18:00 LAMA (to produce): الخيل العربية… مجسم بطول ٣ أمتار
 - **2027-01-12 Tue**: 10:00 in POST + 10:30 STORY + 11:00 li + 12:00 ti EXHIBITIONS "Jeddah Construct"; 13:00 in STORY; 18:00 LAMA (to produce): آخر موعد لحجز ديكور رمضان: ٢٠ يناير
-- **2027-01-13 Wed**: 10:00 in POST + 10:30 STORY + 11:00 li + 12:00 ti EXHIBITIONS "agencies and organisers"; 18:00 in+ti+yo REEL yt:short "باقي ٨ ثواني على الافتتاح.. والقوس ما اكتمل! "
+- **2027-01-13 Wed**: 10:00 in POST + 10:30 STORY + 11:00 li + 12:00 ti EXHIBITIONS "agencies and organisers"; 18:00 in+ti+yo REEL yt:short "باقي ٨ ثواني على الافتتاح.. والقوس ما اكتمل! "; 21:00 in POST carousel + ti photo RAMADAN B3 "رمضان + يوم التأسيس بتصميم واحد" (487901752, ti 487901770); 21:30 in STORY 487901760
 - **2027-01-14 Thu**: 10:00 in POST "من فانوس الطاولة.. لمجسم أطول من الباب. مجسما"; 11:00 li "في الفعاليات يُقاس العمل بلحظة واحدة: لحظة ال"; 12:00 ti "من فانوس الطاولة.. لمجسم أطول من الباب. مجسما"; 18:00 LAMA (to produce): مجلس نجدي داخل مقرك
-- **2027-01-15 Fri**: 13:00 in STORY; 16:00 yo yt:video "من فكرة لتجربة. برودا: تصميم وتصنيع وتنفيذ ال"; EUROPE NIGHTS Dal film "وين نشوف المباراة؟": 10:00 in REEL, 10:30 STORY, 12:00 ti, 14:00 yo yt:short
+- **2027-01-15 Fri**: 13:00 in STORY; 16:00 yo yt:video "من فكرة لتجربة. برودا: تصميم وتصنيع وتنفيذ ال"; EUROPE NIGHTS Dal film "وين نشوف المباراة؟": 10:00 in REEL, 10:30 STORY, 12:00 ti, 14:00 yo yt:short; 11:00 li RAMADAN B3 "بقيت خمسة أيام على آخر موعد" (487902150); 18:00 in+ti+yo REEL RAMADAN B3 "باقي ٥ أيام" (487902108); 18:30 in STORY 487902126
 - **2027-01-16 Sat**: 11:00 li BOOTH TEARDOWN FILM (Metricool 486168066, approved by Shady 26 Dec); 18:00 in+ti+yo REEL yt:short "رمضان ويوم التأسيس على الأبواب.. ودال محتار و"
 - **2027-01-17 Sun**: 11:00 li "شخصية واحدة وثلاث خامات، وكل خامة تحكي موسمًا"; 13:00 in STORY; 18:00 in+ti+yo REEL yt:short "أكثر من ٤٠٠٠ قطعة أثاث جاهزة لفعاليتك: مجالس،"; 18:30 in STORY; 10:00 in POST + 10:30 STORY + 12:00 ti EUROPE NIGHTS "ليالي أوروبا تبدأ الثلاثاء"
 - **2027-01-18 Mon**: 10:00 in REEL "وحش يحب العيال، وزرافة تقيس طولهم. ٥ أفكار مج"; 11:00 li "الأطفال يختارون المكان، والأهل يعودون إليه. خ"; 12:00 ti "وحش يحب العيال، وزرافة تقيس طولهم. ٥ أفكار مج"; 14:00 yo yt:short "٥ أفكار مجسمات للملاهي والحضانات وعيادات الأط"; 18:00 LAMA (to produce, show Shady first): فان زون جاهز في مكانك
@@ -89,30 +90,30 @@ This file wins over older times written in any scheduled task, runbook or skill.
 - **2027-01-26 Tue**: 10:00 in REEL "جدار يمدّ لك يده، وكاشير من شوكولاتة. ٥ قطع أ"; 11:00 li "أثاث المتجر يمكن أن يعرض المنتج ويروي قصة الع"; 12:00 ti "جدار يمدّ لك يده، وكاشير من شوكولاتة. ٥ قطع أ"; 14:00 yo yt:short "٥ قطع أثاث وديكور للمحلات والكافيهات: جدار يم"; 18:00 LAMA (to produce): فوم ولا فايبر؟
 - **2027-01-27 Wed**: 10:00 in POST "منصة احتفال تليق بيوم التأسيس. خلفية تراثية و"; 12:00 ti "منصة احتفال تليق بيوم التأسيس. خلفية تراثية و"; 11:00 li + 18:00 in POST and ti + 18:30 STORY EXHIBITIONS "LEAP" (10:00 was taken)
 - **2027-01-28 Thu**: 11:00 li DAL S2 "وش داخل المجسم؟"; 13:00 in STORY; 18:00 in+ti+yo REEL yt:short DAL S2 "مساحتك صغيرة؟"; 18:30 in STORY
-- **2027-01-29 Fri**: 13:00 in STORY; 16:00 yo yt:short "كرسي بطول ٧ أمتار لافتتاح مول أثاث، من تصميم "; 18:00 LAMA (to produce): ليلة التركيب
+- **2027-01-29 Fri**: 13:00 in STORY; 16:00 yo yt:short "كرسي بطول ٧ أمتار لافتتاح مول أثاث، من تصميم "; 18:00 LAMA (to produce): ليلة التركيب; 10:00 in POST + 10:30 STORY + 11:00 li + 12:00 ti FD B3 "باقي يومين على حجز باقات يوم التأسيس" (487902385, 487902398, 487902417, 487902408)
 - **2027-01-30 Sat**: 11:00 li DAL S2 "حجز يوم التأسيس آخر يوم"; 13:00 in STORY; 18:00 in+ti+yo REEL yt:short DAL S2 "حجز يوم التأسيس آخر يوم"; 18:30 in STORY
-- **2027-01-31 Sun**: 13:00 in STORY
+- **2027-01-31 Sun**: 13:00 in STORY; 18:00 in+ti+yo REEL B3 FACTORY "من داخل مصنعنا: قص، نحت، تركيب، تشطيب" (real footage, 487902786); 18:30 in STORY 487902799
 - **2027-02-01 Mon**: 11:00 li DAL S2 "مساحتك صغيرة؟"; 13:00 in STORY
 - **2027-02-02 Tue**: 10:00 in POST + 10:30 STORY + 11:00 li + 12:00 ti EXHIBITIONS "CPHI Middle East"; 13:00 in STORY; 18:00 in+ti+yo REEL yt:short DAL S2 "بوابة بنص السعر؟"; 18:30 in STORY
-- **2027-02-03 Wed**: 11:00 li DAL S2 "بوابة بنص السعر؟"; 13:00 in STORY
-- **2027-02-04 Thu**: 13:00 in STORY
+- **2027-02-03 Wed**: 11:00 li DAL S2 "بوابة بنص السعر؟"; 13:00 in STORY; 10:00 in POST carousel + 10:30 STORY + 12:00 ti RAMADAN B3 "٣ لمسات تخلي ديكور رمضان يبان طول الشهر" (487902816, 487902825, 487902838)
+- **2027-02-04 Thu**: 13:00 in STORY; 18:00 in+ti+yo REEL RAMADAN B3 "رمضان بعد ٤ أيام.. جاهزين؟" (487903051); 18:30 in STORY 487903059
 - **2027-02-05 Fri**: 13:00 in STORY; 18:00 in+ti+yo REEL yt:short DAL S2 "أي مقاس تبي؟"; 18:30 in STORY
 - **2027-02-06 Sat**: 13:00 in STORY
 - **2027-02-07 Sun**: 11:00 li DAL S2 "أي مقاس تبي؟"; 13:00 in STORY
 - **2027-02-08 Mon**: 21:30 in+ti+yo REEL yt:short "رمضان مبارك عليكم وعلى من تحبون. دال لبس فانو"; 21:30 li "تهنئكم برودا بحلول شهر رمضان المبارك. نسأل ال"; 22:00 in STORY
-- **2027-02-09 Tue**: empty
-- **2027-02-10 Wed**: empty
+- **2027-02-09 Tue**: 11:00 li + 21:30 in POST carousel + 21:30 ti + 22:00 in STORY RAMADAN B3 "غبقة شركتك هالسنة.. وين؟" (487903466, 487903417, 487903452, 487903434)
+- **2027-02-10 Wed**: 21:30 in STORY FD countdown "١٢ يوم" (487904636)
 - **2027-02-11 Thu**: 21:30 in+ti+yo REEL yt:short DAL S2 "مدفع الإفطار"; 21:30 li DAL S2 "مدفع الإفطار"; 22:00 in STORY
-- **2027-02-12 Fri**: empty
-- **2027-02-13 Sat**: empty
-- **2027-02-14 Sun**: empty
-- **2027-02-15 Mon**: empty
+- **2027-02-12 Fri**: 21:30 in POST carousel + 21:30 ti + 22:00 in STORY RAMADAN B3 "٣ أفكار لمطعمك في رمضان" (487903881, 487903917, 487903899)
+- **2027-02-13 Sat**: 21:30 in STORY FD countdown "٩ أيام" (487904653)
+- **2027-02-14 Sun**: 11:00 li + 21:30 in+ti+yo REEL + 22:00 in STORY FD B3 "باقي ٨ أيام على يوم التأسيس" (487903948, 487903928, 487903939)
+- **2027-02-15 Mon**: 21:30 in STORY FD countdown "٧ أيام" (487904671)
 - **2027-02-16 Tue**: 21:30 in+ti+yo REEL yt:short DAL S2 "دال المسحراتي"; 21:30 li DAL S2 "دال المسحراتي"; 22:00 in STORY
-- **2027-02-17 Wed**: empty
-- **2027-02-18 Thu**: empty
-- **2027-02-19 Fri**: empty
-- **2027-02-20 Sat**: empty
-- **2027-02-21 Sun**: empty
+- **2027-02-17 Wed**: 11:00 li + 21:30 in POST carousel + 21:30 ti + 22:00 in STORY FD B3 "لمسات يوم التأسيس في رمضان" (487904616, 487904570, 487904599, 487904587)
+- **2027-02-18 Thu**: 21:30 in STORY FD countdown "٤ أيام" (487904693)
+- **2027-02-19 Fri**: 21:30 in STORY FD countdown "٣ أيام" (487904705)
+- **2027-02-20 Sat**: 21:30 in STORY FD countdown "باقي يومين" (487904722)
+- **2027-02-21 Sun**: 21:30 in STORY "بكرة يوم التأسيس" (487904731)
 - **2027-02-22 Mon**: 21:30 in+ti+yo REEL yt:short "انفتح الباب، وحيّاكم الله. ثلاثة قرون من يوم "; 21:30 li "ثلاثة قرون على يوم بدينا. في يوم التأسيس نستح"; 22:00 in STORY
 - **2027-03-15 Mon**: 10:00 in POST + 10:30 STORY + 11:00 li + 12:00 ti EXHIBITIONS "Big 5 Construct Saudi"
 - **2027-03-17 Wed**: 10:00 in POST + 10:30 STORY + 11:00 li + 12:00 ti EXHIBITIONS "SEA Expo"
