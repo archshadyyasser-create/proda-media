@@ -7,7 +7,7 @@ no audio upload. Every clip carries an inaudible SynthID watermark. Uses the nor
 Use it for sounds that do not come with a Flow clip: HyperFrames films (group video, Dal episodes, brand film),
 endcards, the PRODA sonic logo, or a Flow insert whose native sound is weak. Lama dialogue stays Flow native.
 
-1. Built-in browser -> chatgpt.com (shadyyasser91, Plus). Switch the composer to **Work** (top toggle). Sound does not run
+1. Built-in browser -> chatgpt.com (Shady's Plus account). Switch the composer to **Work** (top toggle). Sound does not run
    in Instant/Light: open the model menu -> Power -> Medium or higher.
 2. Ask for ONE sound per request, 2-6 s, with the words "Generate a sound file with your sound generation tool", the action,
    the material and the mic distance, and "no music, no speech". Example: "a large laser-cut steel crescent set down on a steel
