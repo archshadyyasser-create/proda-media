@@ -1448,7 +1448,175 @@
    ],
    "slot": "2027-01-12",
    "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-12 -> 2027-01-12, 18:00.",
-   "look": "G"
+   "look": "G",
+   "director_notes": {
+    "written": "2026-12-27 by the ad-study task (DIRECTING.md lessons 11-15 of 27 Dec, plus base rules, RUNBOOK 0b/0e/0f/0g). Suggested shot plan for the production run; every take still goes through RUNBOOK 0d.",
+    "line_fix": "Line 3 «فوانيس، أهلّة، خيام، وواجهات» FAILS line_check (bare list words before a comma -> tanween risk, the لمول case of 26 Dec). Use «الفَوانِيس، والأَهِلَّة، والخِيام، والواجْهات» (al-fawaanees, wal-ahilla, wal-khiyaam, wal-waajhaat), line_check OK on 27 Dec. Subtitle unchanged: Lanterns, crescents, tents and facades.",
+    "line_tashkeel": [
+     "جَداوِل التَّصْنِيع لِرَمَضان قاعْدَة تِمْتَلي",
+     "آخِر مَوْعِد لِلحَجْز: عِشْرين يَنايِر",
+     "الفَوانِيس، والأَهِلَّة، والخِيام، والواجْهات",
+     "كَلِّمْنا اليَوْم على الواتْساب"
+    ],
+    "line_romanized": [
+     "jadaawil at-tasnee' li-ramadaan gaa'da timtali",
+     "aakhir maw'id lil-hajz: 'ishreen yanaayir",
+     "al-fawaanees, wal-ahilla, wal-khiyaam, wal-waajhaat",
+     "kallimna al-yoom 'ala al-waatsaab"
+    ],
+    "line_note": "All four lines printed OK on line_check.py (27 Dec). Line 2: prompt the date in words (عشرين), the subtitle and edit text show 20 January / ٢٠ يناير. Line 1 has ق in قاعدة: say_check gaa'da vs qaa'da vs kaa'da on the FULL line; if it ties or loses (the قبل k/g case of 27 Dec), switch to «جَداوِل التَّصْنِيع لِرَمَضان بَدَت تِمْتَلي» (badat timtali, line_check OK) instead of retaking. Line 3: say_check wal-waajhaat vs wal-waajihaat (both are fine Saudi forms; reject only tanween or an extra vowel).",
+    "look": "G (light chiffon tarha draped loosely over her hair; Ramadan rule). The reel before it (11 Jan founding-horse) is in C, so no repeat.",
+    "techniques": [
+     "Jumeirah Marsa Al Arab: cut ramp in the hook (inserts get shorter, 0.6 -> 0.5 -> 0.4 -> 0.3 s) landing on one long factory wide; and 'burst then hold' after the list line",
+     "IHG The Story Of Guests: list line as 'same frame, new item' at the factory dispatch door, one piece per word, cut on the first syllable; small hand action on a door/button as the opener; foreground wipe from the factory to the installed site",
+     "ZATCA Visual Archive: lit-face reaction, a child's face with the lantern's cut-work light moving over it, right before the installed wide",
+     "Zain Iraq Connectivity Moments: top-down still life of the product among the props of the place, a hand enters; the date as edit text over a held wide of the real place, not a black card",
+     "Zain Ramadan Offer 2026: each list item has its own light state, switched exactly on its word",
+     "Base rules: J-cut into line 1 over the factory wide; never two shots of the same size in a row; end on the product, L-cut over the bookend"
+    ],
+    "plan": [
+     {
+      "t": "0.0-0.6",
+      "size": "detail",
+      "lama": false,
+      "frame_spec": "macro, side light, factory, 50 mm",
+      "shot": "a gloved hand (black PRODA vest sleeve) presses the start button of the laser cutter; one click SFX alone, no music"
+     },
+     {
+      "t": "0.6-1.2",
+      "size": "detail",
+      "lama": false,
+      "frame_spec": "macro, dark, sparks backlit",
+      "shot": "the laser cuts the Ramadan pattern into a gold metal lantern panel, sparks fly (same lantern design as every later shot)"
+     },
+     {
+      "t": "1.2-1.7",
+      "size": "close",
+      "lama": false,
+      "frame_spec": "85 mm, paint booth, soft top light",
+      "shot": "a spray gun passes over a white crescent, the surface turns gold in one pass"
+     },
+     {
+      "t": "1.7-2.0",
+      "size": "close",
+      "lama": false,
+      "frame_spec": "50 mm, handheld feel",
+      "shot": "two workers in black PRODA vests lift a finished lantern off a bench (backs/soft chests, logo not readable)"
+     },
+     {
+      "t": "2.0-4.4",
+      "size": "wide",
+      "lama": false,
+      "frame_spec": "24 mm, slow dolly forward motivated by a worker walking ahead with a crescent, high bay, warm work lights; percussion starts on this cut",
+      "shot": "the PRODA factory at full production: rows of finished gold lanterns and crescents, workers moving between them",
+      "line": "جداول التصنيع… (J-cut: voice starts at 3.4 over the wide, VO)"
+     },
+     {
+      "t": "4.4-6.8",
+      "size": "full body, walking",
+      "lama": true,
+      "frame_spec": "35 mm, camera 5 m away dollying back, face about 1/9 of the frame; lanterns line both sides",
+      "shot": "Lama (look G) walks down the aisle between the lantern rows toward camera, one hand brushing a lantern as she passes",
+      "line": "لرمضان قاعدة تمتلي (VO over her walk; on camera only if phone_sync passes at this size)"
+     },
+     {
+      "t": "6.8-7.8",
+      "size": "medium, locked",
+      "lama": false,
+      "frame_spec": "35 mm, locked, side-on to a tall storage rack",
+      "shot": "a worker places a finished lantern on the last empty space of a rack already full of lanterns ('filling up' shown, not said)",
+      "line": "cut on «tim» of تمتلي"
+     },
+     {
+      "t": "7.8-10.2",
+      "size": "medium-wide (full body)",
+      "lama": true,
+      "frame_spec": "28 mm, slow lateral track; open dispatch door, golden hour outside",
+      "shot": "Lama stops beside the dispatch door as two workers roll a large wrapped lantern past her toward a truck; she turns to camera with an open hand",
+      "line": "آخر موعد للحجز (on camera)"
+     },
+     {
+      "t": "10.2-11.2",
+      "size": "close",
+      "lama": false,
+      "frame_spec": "50 mm, from inside the truck",
+      "shot": "truck doors swing shut on packed lanterns and crescents; edit text ٢٠ يناير appears here (no text in the generated frame)",
+      "line": "عشرين يناير (cut on «'ish»)"
+     },
+     {
+      "t": "11.2-11.9",
+      "size": "medium, LOCKED (same frame 1)",
+      "lama": false,
+      "frame_spec": "35 mm, locked on the empty dispatch doorway, workshop light inside, dusk outside; all four list shots share this exact framing",
+      "shot": "a gold lantern is wheeled into the doorway and its inner light switches on",
+      "line": "الفوانيس (cut on «al-fa»)"
+     },
+     {
+      "t": "11.9-12.6",
+      "size": "medium, LOCKED (same frame 2)",
+      "lama": false,
+      "frame_spec": "same camera; light state: crescent backlit",
+      "shot": "a gold laser-cut crescent stands in the doorway, its LED edge lights up",
+      "line": "والأهلة (cut on «wal-a»)"
+     },
+     {
+      "t": "12.6-13.3",
+      "size": "medium, LOCKED (same frame 3)",
+      "lama": false,
+      "frame_spec": "same camera; warm interior light",
+      "shot": "a Ramadan tent's sadu wall panel is unrolled across the doorway by two workers",
+      "line": "والخيام (cut on «wal-khi»)"
+     },
+     {
+      "t": "13.3-14.0",
+      "size": "medium, LOCKED (same frame 4)",
+      "lama": false,
+      "frame_spec": "same camera; blue-hour light",
+      "shot": "a facade arch panel with laser-cut pattern is lowered into the doorway, its backlight glows",
+      "line": "والواجهات (cut on «wal-waa»); on the last frame a worker passes close to the lens = foreground wipe"
+     },
+     {
+      "t": "14.0-16.6",
+      "size": "wide (hold)",
+      "lama": false,
+      "frame_spec": "24 mm, slow dolly in, night; full music bed starts on this cut",
+      "shot": "a mall or hotel entrance dressed with the same lantern, crescent arch, tent and facade arch; families walk in",
+      "line": "(music only, 'burst then hold')"
+     },
+     {
+      "t": "16.6-17.6",
+      "size": "close",
+      "lama": false,
+      "frame_spec": "85 mm, shallow focus",
+      "shot": "a child looks up, the lantern's cut-work light pattern slides over the face (lit-face reaction)"
+     },
+     {
+      "t": "17.6-20.2",
+      "size": "medium close (Lama's ONE closer shot)",
+      "lama": true,
+      "frame_spec": "50 mm, slow push in, at the dressed entrance, lanterns soft behind; FACE SIZE method",
+      "shot": "Lama steps into frame at the entrance and speaks to camera with a warm smile",
+      "line": "كلمنا اليوم على الواتساب (on camera)"
+     },
+     {
+      "t": "20.2-21.2",
+      "size": "top-down detail",
+      "lama": false,
+      "frame_spec": "90-degree top shot, factory bench",
+      "shot": "still life of a gold lantern panel, a tape measure, a pencil sketch of a crescent and work gloves; a hand slides a phone into frame (screen dark or blank, no app UI, no logos)"
+     },
+     {
+      "t": "21.2-24.0",
+      "size": "medium, LOCKED (bookend = list frame)",
+      "lama": false,
+      "frame_spec": "same camera as the list shots, night",
+      "shot": "the last crate rolls out of the dispatch doorway and the bay light switches off; edit text ٢٠ يناير held over it, then the endcard",
+      "line": "(L-cut: music resolves, no new line)"
+     }
+    ],
+    "budget": "Inserts (3 s Omni Flash from free Nano Banana frames, RUNBOOK 0e): button, laser, spray, lift, factory wide, rack, truck doors, 4 list shots, installed wide, lit face, top-down, bookend = 15. To fit ~10 new clips: reuse ramadan-crescent-entrance c_switch_take1 (button click) and c_laser_take1 (sparks) for the ramp if the lantern design matches, and drop the 'lift' shot (ramp becomes 3 inserts); the four list shots are one start frame with four item variants (make the empty doorway frame first, then add each item as an edit in Nano Banana so the framing stays identical). Lama takes: 3 (aisle walk, dispatch door, entrance closer). Spend credits first on the four list shots and the factory wide.",
+    "rules_check": "Product on screen in 16 of 18 shots and the main subject in 15; sizes alternate (no two same-size shots in a row: the four locked list shots count as one rhythmic unit with a changing subject, like the IHG doorway); Lama moves in all three of her shots, two are full body, only one face shot (RUNBOOK 0g); workers in black PRODA vests, logos soft; factory = «مصنع»; gold and warm light only, no red-green colour pairs, no snow, no trees with lights, nothing that reads as Christmas/winter; no signs, client names, logos or app UI in frames; no numbers except the 20 January deadline, which is in the queue and RUNBOOK."
+   }
   },
   {
    "n": 13,
