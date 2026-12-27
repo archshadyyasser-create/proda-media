@@ -12,7 +12,9 @@ if not os.path.exists(M):
     subprocess.check_call(['ffmpeg','-v','error','-y','-i','../../../../tools/lama/music/PRODA_Andalus_03_Calm_VO_Full.mp3','-t','30','-af','volume=4.8dB',M])
 F = lambda a, b: (b - a) / 30          # length from 30 fps frame marks
 cuts = [0, 25, 97, 144, 211, 250, 269, 296, 348, 392, 430, 462, 511, 600]
-src = [('shots/c_switch_take1.mp4', 0.25, 'sfx'), ('shots/c_hook_take1.mp4', 0.0, 'sfx'), ('shots/c_fam_take1.mp4', 1.25, 'vo'),
+# 27 Dec fix (Shady: the switch-hand opener and its click were not right): OPENER=fader|macro, same 25 frames, sound from open_sfx.py
+OPEN = {'fader': ('shots/c_fader_open.mp4', 0.92), 'macro': ('shots/c_macro_open.mp4', 0.21)}[os.environ.get('OPENER', 'macro')]
+src = [(OPEN[0], OPEN[1], 'sfx'), ('shots/c_hook_take1.mp4', 0.0, 'sfx'), ('shots/c_fam_take1.mp4', 1.25, 'vo'),
        ('shots/c_s1_take5.mp4', 2.125, 'vo'), ('shots/c_close_take1.mp4', 1.25, 'vo'), ('shots/c_laser_take1.mp4', 0.5, 'vo'),
        ('shots/c_two_take1.mp4', 0.5, 'vo'), ('shots/c_s2_take1.mp4', 74/24, 'vo'), ('shots/c_mall_take1.mp4', 7/24, 'vo'),
        ('shots/c_hotel_take1.mp4', 0.5, 'vo'), ('shots/c_hq_take1.mp4', 0.5, 'vo'), ('shots/c_s4_take2.mp4', 11/24, 'vo'),
