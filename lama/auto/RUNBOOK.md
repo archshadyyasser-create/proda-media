@@ -208,8 +208,15 @@ The trial below is finished: flow-native passed on all 5 reels made since 15 Dec
 furniture-warehouse, brief-checklist). From now on: native Flow dialogue only, one fixed voice description in every prompt,
 check_speech + phone_sync + pitch/similarity as before. If a shot's voice fails, REGENERATE the shot in Flow (do not reach for
 ElevenLabs). Keep pitch medians within ~12% between neighbouring shots; if a shot drifts, regenerate it rather than accepting it.
-ElevenLabs Creator ends its period 5 Jan 2027 21:01 UTC (19,879 credits left on 20 Dec). NOT cancelled (20 Dec comparison): it is still
-the only tested source for Dal's voice, film narration and music. For Lama reels it is a last resort only and must not be used routinely.
+ElevenLabs Creator ends its period 5 Jan 2027 21:01 UTC (17,690 credits left on 27 Dec). Free sources now cover every job it did
+(AI radar 20 + 27 Dec) — use them, not ElevenLabs, for all new work:
+- Lama on camera: Flow native dialogue (above).
+- Standalone voice (Dal, film narration, group/brand video VO): Gemini TTS in AI Studio, voice Nika — ai-radar/gemini-tts.md
+  (Shady 20 Dec: "much more real" than ElevenLabs). Whisper large-v3 + turbo on every line.
+- Music: PRODA's own oud tracks in tools/lama/music first; new tracks from Lyria 4 in Flow Music (free daily credits) — ai-radar/flow-music-lyria4.md.
+- Sound effects outside Flow clips (HyperFrames films, endcards, sonic logo, a weak native clip): OpenAI Sound in ChatGPT Plus,
+  one short clip per sound, assembled by us — ai-radar/openai-sound.md.
+ElevenLabs only if Shady asks for it by name, until he decides on the cancellation.
 
 (Trial notes kept for history:)
 Shady does not want money wasted. ElevenLabs Creator renews ~6 Jan 2027 (about 24,700 credits left on 15 Dec, ~220 per reel).
