@@ -27,5 +27,5 @@
 - 2026-12-26 13:52 | Lama run B: crescent line 1 v3 + inserts (two crescents, HQ) | /u/2 shady.y.ksa (41 left after Shady's fix) | <=42 | done 13:58 (39 used: line 1 v3 + v4, two-crescents insert; 2 left)
 - 2026-12-27 04:30 | Lama run A: ramadan-crescent-entrance (slot 8 Jan) last inserts (HQ, mall, crescent close, night bookend), then next idea prep | /u/0, /u/1, /u/3 | ~150 | done 05:30 (/u/1 39 used, ~11 left; /u/0 39 used, ~11 left; /u/3 42 used, ~8 left; /u/2 /u/4 /u/5 not touched)
 - 2026-12-27 05:45 | Lama fix asked live by Shady: crescent reel first shot (switch hand) -> new macro light-up insert, 3 s, max 2 takes | /u/1 arch (~11), /u/0 info@ (~11) | <=18 | done: 1 take each (9 + 9), /u/1 ~2 left, /u/0 ~2 left; c_fader_take1 + c_macro_take1, two reel versions sent to Shady to choose
-- 2026-12-27 13:30 | Lama run B: founding-souq-office (slot 10 Jan): line 2 retake, line 4 retake, motion inserts | /u/2, /u/4, /u/5 (no hook-job claim today) | ~120 | planned
-- 2026-12-27 14:20 | Lama run B leftovers: founding-horse (slot 11 Jan) hook start/end frames + gold-spray close | /u/5 jemyted (26 left) | ~21 | planned
+- 2026-12-27 13:30 | Lama run B: founding-souq-office (slot 10 Jan): line 2 retake, line 4 retake, motion inserts | /u/2, /u/4, /u/5 (no hook-job claim today) | ~120 | done 14:20 (/u/2 45, /u/4 45, /u/5 24 used)
+- 2026-12-27 14:20 | Lama run B leftovers: founding-horse (slot 11 Jan) hook start/end frames + gold-spray close | /u/5 jemyted (26 left) | ~21 | done 14:35 (21 used; /u/2 /u/4 /u/5 each ~5 left)

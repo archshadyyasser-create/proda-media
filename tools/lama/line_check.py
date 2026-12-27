@@ -54,6 +54,13 @@ if line.count('،') >= 2:
         p = plain(m.group(1))
         if not re.match(r'^(و|ب|ف)?(ال|لل)', p):
             bad.append(f'{m.group(1)}: bare list word before a comma - لِمول، was spoken lmoolin (26 Dec); write it with ال (للمولات، والفنادق)')
+# 27 Dec run B: «نْحَوِّل» at the very start of a line (consonant + sukun) came out as «انحول» (prothetic a) in 1 of 3 takes:
+# large-v3 heard انحول in the mix and say_check put anhawwil 4.6 above nhawwil. Start a line with a vowelled word instead.
+_first = re.findall(r'[\u0621-\u0652\u0640]+', line)
+if _first:
+    _u = re.findall(r'([\u0621-\u064A])([\u064B-\u0652\u0640]*)', _first[0])
+    if _u and '\u0652' in _u[0][1] and _u[0][0] not in 'اأإآ':
+        bad.append(f'{_first[0]}: the line starts with a consonant + sukun - spoken with a helping vowel (انحول, 27 Dec); start with a vowelled word')
 for b in bad: print('FAIL', b)
 print('OK - line can be generated' if not bad else f'{len(bad)} problem(s): rewrite before spending credits')
 sys.exit(1 if bad else 0)
