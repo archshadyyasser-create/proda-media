@@ -10,3 +10,4 @@
 - 2026-12-24: evening reel, what we need from you to start (Lama, marked Made with AI) https://x.com/prodaksa/status/2136137436228968903
 - 2026-12-25: factory reel 2, Dal's boots found in the factory (real footage, no AI flag) https://x.com/prodaksa/status/2136499755887038670
 - 2026-12-26: Europe nights assigned subject, cafe terrace on match night (link proda-sa.com/ar, no media, no AI flag) https://x.com/prodaksa/status/2136862479707967643
+- 2026-12-27: factory reel 6 evening reel, what a machine can't do (hand finishing, real footage, no AI flag) https://x.com/prodaksa/status/2137224963182440621
