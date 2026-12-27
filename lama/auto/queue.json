@@ -1031,7 +1031,7 @@
    "pillar": "يوم التأسيس",
    "title_ar": "سوق شعبي داخل مقر شركتك",
    "title_en": "A heritage souq inside your headquarters",
-   "status": "in_progress",
+   "status": "prepped",
    "shots": [
     {
      "sec": 4,
@@ -1075,7 +1075,7 @@
     }
    ],
    "slot": "2027-01-10",
-   "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-07 -> 2027-01-10, 18:00. | 27 Dec run A: prep started (leftover credits /u/0, /u/3). Line 2 rewritten (line_fix «مَقَرّكُم ... يعيشه» fails line_check: shadda before -kum, and -ah after a long vowel) -> «نْحَوِّل المَقَرّ لِسوق شَعْبي، لِلْمُوَظَّفين والضُّيوف» (sub: We turn your HQ into a heritage souq for your staff and guests). Line 1 says the date as words (خَمِسْطَعَش), line 4 too (واحِد وثَلاثين). All 4 lines pass line_check.",
+   "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-07 -> 2027-01-10, 18:00. | 27 Dec run A: prep started (leftover credits /u/0, /u/3). Line 2 rewritten (line_fix «مَقَرّكُم ... يعيشه» fails line_check: shadda before -kum, and -ah after a long vowel) -> «نْحَوِّل المَقَرّ لِسوق شَعْبي، لِلْمُوَظَّفين والضُّيوف» (sub: We turn your HQ into a heritage souq for your staff and guests). Line 1 says the date as words (خَمِسْطَعَش), line 4 too (واحِد وثَلاثين). All 4 lines pass line_check. | 27 Dec run A PREP (look F; frames made free on /u/1 project 0fd88732, kept in IndexedDB lama_frames: SQ_lobby, SQ_souq, SQ_lama_close, SQ_lama_stall, SQ_lama_factory, SQ_lama_factory_wide). Clips in lama/auto/out/founding-souq-office/shots/: q_hook_take1 (/u/0 project 2d83610d, 4 s, start SQ_lobby -> end SQ_souq, locked camera, golden light sweep turns the plain lobby into the souq, staff walk in; judge if the light-sweep effect reads as real enough). LINE 1 q_a_take1 (/u/0, SQ_lama_close, dolly back, 5 s) PASS: large-v3 + turbo hear يوم التأسيس هالسنة يوافق 15 رمضان; phone_sync PASS -60 ms (m closed 0.60, 2.85, 3.52); say_check khamistash -162.6 beats khamsa ashar -163.6 and khamsata ashar -175.7 (valid form wins, close); check_speech words ok, corr fails (-167 ms, mouth open 0.08-0.46 before the voice at 0.48 + natural pause 1.7-2.2) -> phone_sync decides. EDIT: J-cut, voice starts over the hook end, cut in on the closed lips of the m at 0.5417 (13/24); letters yoom 0.48-0.64, ta'sees 0.72-1.26, hassana 1.26-1.67, ywaafig 2.21-2.67, khamistaash 2.77-3.33, ramadaan 3.35-3.91; lips closed from 4.0. Pitch 268 Hz. LINE 2 q_b_take1 (/u/3, SQ_lama_close, push in, 5 s): words PASS on both models (نحول المقر لسوق شعبي للموظفين والضيوف), phone_sync PASS -80, check_speech PASS (anchors), say_check nhawwil wins, no -ri ending; BUT pitch 211 Hz vs 268/280/272 (-21%) -> REJECTED for voice drift (RUNBOOK 4). Retake with the same line + 'the same bright, fairly high-pitched voice' and maybe a 4 s length. LINE 3 q_c_take1 (/u/3, SQ_lama_factory, lateral track, 5 s) PASS: both models دكاكين وبسطات وتفاصيل تراثية من مصنعنا; phone_sync PASS -80 (b 1.15, m 3.48, m 3.65 closed); check_speech PASS; say_check no tanween; pitch 280 Hz; letters dakaakeen 0.48-1.04, wa bastaat 1.12-1.73, wa tafaaseel 1.95-2.53, turaathiyyah 2.59-3.17, min 3.55, masnaana 3.71-4.15; pre-speech mouth 0.17-0.46 -> cut in after 0.46 or play it as VO. LINE 4: take1 q_d_take1 (old line with باقتك) REJECTED: both models hear باكتك/بأكتك and say_check baaktak -72.4 beats baagtak -78.1 (k instead of Najdi g). Line changed to «احْجِز قَبْل واحِد وثَلاثين يَنايِر» (line_check OK; sub: Book before 31 January). take2 q_d_take2 (/u/3, SQ_lama_stall, orbit, 4 s): both models احجز قبل 31 يناير, phone_sync PASS -60, pitch 272 Hz, BUT say_check kabl -69.45 vs gabl -70.09 (0.6, a tie; qabl -74.6) -> PROVISIONAL: listen/decide or retake before use (RUNBOOK 0c wants the correct variant on top). STILL TO MAKE: line 2 retake, line 4 decision/retake, inserts (dukkan doors opening detail, lantern+sadu close, staff stepping out of the elevator, high angle over stalls, gahwa pour, dukkan, basta of dates, sadu/wood hand detail, souq bookend full of staff; workers only in black PRODA vests). Same-topic: 11 Jan founding-horse is also Founding Day -> before scheduling either, apply the SAME-TOPIC RULE (10 and 11 Jan are adjacent).",
    "look": "F",
    "director_notes": {
     "written": "2026-12-25 by the ad-study session (DIRECTING.md lessons of 23 Dec). Suggested shot plan for the production run; every line still goes through RUNBOOK 0d.",
@@ -1198,13 +1198,13 @@
     "1": "يوم التَّأسيس هالسَّنة، يوافِق خَمِسْطَعَش رَمَضان",
     "2": "نْحَوِّل المَقَرّ لِسوق شَعْبي، لِلْمُوَظَّفين والضُّيوف",
     "3": "دَكاكين وبَسْطات وتَفاصيل تُراثيّة… مِن مَصْنَعْنا",
-    "4": "احْجِز باقْتَك قَبْل واحِد وثَلاثين يَنايِر"
+    "4": "احْجِز قَبْل واحِد وثَلاثين يَنايِر"
    },
    "line_roman": {
     "1": "yoom at-ta'sees hassana, ywaafig khamistaash ramadaan",
     "2": "nhawwil al-magarr li-sooq shaabi, lil-muwazzafeen wad-duyoof",
     "3": "dakaakeen wa bastaat wa tafaaseel turaathiyyah, min masnaana",
-    "4": "ihjiz baagtak gabl waahid wa thalaatheen yanaayir"
+    "4": "ihjiz gabl waahid wa thalaatheen yanaayir"
    }
   },
   {

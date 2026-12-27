@@ -13,7 +13,8 @@ Exit 1 = do not generate. Rules come from real failures:
 import sys, re
 line = sys.argv[1]
 BANNED = {'شركتك': 'said sharkatak twice; use مقرّكم / عندكم / جهتك instead',
-          'شركتكم': 'same risk as شركتك', 'ورشة': 'never workshop, always مصنع'}
+          'شركتكم': 'same risk as شركتك', 'ورشة': 'never workshop, always مصنع',
+          'باقتك': '27 Dec: spoken baaktak (k instead of Najdi g), both whisper models wrote باكتك; say it without the word (احجز قبل ...)'}
 FATHA, DAMMA, KASRA = '\u064E', '\u064F', '\u0650'
 TANWEEN = '\u064B\u064C\u064D'
 # suffix -> vowels that are formal case endings on the letter before it (spoken Saudi has none there;
