@@ -54,6 +54,15 @@ Standing rule for every Lama reel from now on. It wins over older lines below th
 - Before writing prompts for a new reel, read `lama/DIRECTING.md` (lessons from real ads, updated by the ad-study task) and copy at least one
   technique from it into the shot plan; name it in LOG.md.
 
+## 0f. THE BAR TO KEEP (Shady, 27 Dec 2026, on founding-souq-office: «المستوى اتطور كتير عن الاول كمل على المستوى ده من التطوير استمر»)
+founding-souq-office (10 Jan, lama/auto/out/founding-souq-office/make.py) is the reference reel. Every new reel matches it or goes beyond it:
+- 8 or more real motion inserts (3 s Omni Flash from free Nano Banana frames), one insert per spoken word in list lines, a small hand action as the opener (doors opening) before the wide hook, people beats (staff, gahwa) between product details, the hook's own tail or another locked shot of it as the bookend.
+- Lama on camera only where her lips can be cut on closed or neutral frames; the rest of each line plays as voice-over over the product. Every on-camera shot at least ~2.8 s when the take allows.
+- Before a take is accepted: both large Whisper models on the take AND on the final mix, phone_sync, check_speech, mouth contact sheet looked at, and say_check on FULL lines (prefix + variant + rest of the line, never one word alone). Any prothetic vowel, k/g or other extra sound = reject, even if the pitch is the best.
+- Cut frames measured with mediapipe on the final file (eyes open, lips closed or neutral smile on both sides of every Lama cut); move the in-point by whole frames past any blink.
+- When a line keeps failing on one sound, rewrite the line around it (قبل -> لين) instead of retaking the same words.
+- Keep improving: each run adds one new technique from DIRECTING.md or one new automatic check, and names it in LOG.md.
+
 ## 0e. REAL MOTION, NO STILL PUSH-INS (Shady, 25 Dec 2026: «ليه كل اللقطات صور… كنت اتمنى يكون فيه حركات مش بس صور»)
 - Every shot in a Lama reel is a real generated video clip with visible motion (hands working, machine cutting, people walking, camera
   dolly/orbit/crane, lights switching on). Never a still image with a slow zoom (no zoompan "push-in" inserts), even for 1 s inserts.
