@@ -1,0 +1,196 @@
+{
+ "shots": [
+  {
+   "file": "shots/c_switch_take1.mp4",
+   "in": 0.25,
+   "len": 0.8333333333333334,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/c_hook_take1.mp4",
+   "in": 0.0,
+   "len": 2.4,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/c_fam_take1.mp4",
+   "in": 1.25,
+   "len": 1.5666666666666667,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/c_s1_take5.mp4",
+   "in": 2.125,
+   "len": 2.2333333333333334,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/c_close_take1.mp4",
+   "in": 1.25,
+   "len": 1.3,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/c_laser_take1.mp4",
+   "in": 0.5,
+   "len": 0.6333333333333333,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/c_two_take1.mp4",
+   "in": 0.5,
+   "len": 0.9,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/c_s2_take1.mp4",
+   "in": 3.0833333333333335,
+   "len": 1.7333333333333334,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/c_mall_take1.mp4",
+   "in": 0.2916666666666667,
+   "len": 1.4666666666666666,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/c_hotel_take1.mp4",
+   "in": 0.5,
+   "len": 1.2666666666666666,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/c_hq_take1.mp4",
+   "in": 0.5,
+   "len": 1.0666666666666667,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/c_s4_take2.mp4",
+   "in": 0.4583333333333333,
+   "len": 1.6333333333333333,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/c_night_take1.mp4",
+   "in": 0.5,
+   "len": 2.966666666666667,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  }
+ ],
+ "extra": [
+  [
+   0,
+   "وش أول شي يشوفه زوارك؟",
+   "What do your visitors see first?",
+   0.25,
+   3.15
+  ],
+  [
+   0,
+   "زوارك في رمضان…",
+   "In Ramadan, your visitors…",
+   3.35,
+   4.95
+  ],
+  [
+   0,
+   "أول ما يدخلون، يشوفون الهلال",
+   "the moment they walk in, see the crescent",
+   5.05,
+   7.75
+  ],
+  [
+   0,
+   "نصنعه بأي مقاس وتصميم في مصنعنا",
+   "Any size and design, made in our factory",
+   8.4,
+   11.45
+  ],
+  [
+   0,
+   "للمولات، والفنادق، والمقرات",
+   "For malls, hotels and headquarters",
+   11.75,
+   15.25
+  ],
+  [
+   0,
+   "ونركّبه قبل رمضان، ونفكّه بعد العيد",
+   "Installed before Ramadan, removed after Eid",
+   15.4,
+   18.7
+  ]
+ ],
+ "dialog": "dialog.wav",
+ "music": "/tmp/mus_cres.wav",
+ "endcard": "endcard.mp4",
+ "endcard_len": 4.4,
+ "loud_shot": 1
+}
