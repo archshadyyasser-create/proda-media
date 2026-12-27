@@ -6,3 +6,6 @@ lama/auto/out/*/timeline.json
 lama/auto/out/*/endcard.mp4
 lama/auto/out/*/dialog.wav
 lama/auto/out/*/endcard/.hyperframes/
+lama/auto/out/*/qa/*.wav
+lama/auto/out/*/qa/*.mp4
+lama/auto/out/*/qa/*.png
