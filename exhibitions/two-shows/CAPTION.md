@@ -14,3 +14,6 @@ LinkedIn:
 برودا جهة تصنيع مستقلة، وليست الجهة المنظمة للمعرضين. الصورة تصوّر ثلاثي الأبعاد.
 
 #برودا #أجنحة_المعارض #تصميم_أجنحة #مواد_البناء #معارض_جدة #معارض_الرياض #PRODA #ExhibitionStand #Construction
+
+
+<!-- Note 27 Dec 2026 (ideas run): Big 5 Construct Saudi has a second 2027 edition, 19-22 Sep, Riyadh Front (organiser home page). If this document is rebuilt before it is scheduled, the May -> September Big 5 pair is the strongest example (same venue, same audience). Not changed in the images yet. -->

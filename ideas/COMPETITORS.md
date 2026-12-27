@@ -14,15 +14,15 @@ Each run: check at least 3 companies from the list below (rotate, oldest "last c
 | The Concept | the-concept.me | Booths, pavilions, immersive rooms, fit-out | Workshop in Al Hadd, Bahrain; no Saudi branch | none linked | 2026-12-24 |
 | Darb Productions | darbproductions.com | Booths incl. 200 m2+, modular, media production | Own Riyadh workshop (Al Mashael), print house, 3D studio | IG darb.productions, LinkedIn | 2026-12-26 |
 | The Touch | thetouch.sa (Jeddah) | Booths, modular rental stands, exhibition furniture, promoters | "Carpentry and CNC under one roof", 10+ CNC machines | IG thetouchsa, LinkedIn, X @thetouchsaa | 2026-12-26 |
-| LOOKUP / Creative Events | lookupevents.co | Booth design, build and operation, stages, tech | No factory claim | none linked | 2026-12-23 |
+| LOOKUP / Creative Events | lookupevents.co | Booth design, build and operation, stages, tech | No factory claim | none linked | 2026-12-27 |
 | 3D Ocean Art | 3doceanart.com | Sculptures, light structures, fibreglass (GRP/GRC), creative decor | "Factory in Riyadh", large sculptures | IG 3doceanart, TikTok @3doceanart, Snapchat | 2026-12-24 |
 | Art Creator (مبدع الفن) | artcreator.sa | Sculptures, character and cartoon figures, kiosks, games | Factory in Qatif, Eastern Province, since 2015 | IG/X/TikTok/YouTube artcreator_sa, LinkedIn | 2026-12-24 |
 | CMT | cmtworlds.com | Booths, sculptures and giant product replicas (foam, fibreglass, steel) | "1,800 m2 factory in Riyadh" (Al Manakh); Dubai head office, Amman | LinkedIn cmtworlds, IG cmt_llc_production | 2026-12-24 |
 | Artistic Formation (التشكيل الفني) | artisticf.com | Fibreglass planters, fountains, custom statues | "Factory", city not stated | none seen | 2026-12-25 |
 | Prolines | prolines.sa | Booths, kiosks, pavilions, furniture and AV rental; mostly a web and branding agency | "We are the factory directly" (image text), no address | IG prolines_ksa, LinkedIn, X | 2026-12-25 |
-| Mentor | mentorksa.com | Booths, events, fit-out, "fast-track construction" | no factory claim | phone only | 2026-12-23 |
+| Mentor | mentorksa.com | Booths, events, fit-out, "fast-track construction" | no factory claim | phone only | 2026-12-27 |
 | New Plann (الخطة الحديثة) | newplann.com | Booths (custom, double-deck, aluminium systems), conference stages, CNC work, large-format print | "We own the factory and the print house", Riyadh; "100% local manufacturing" | not seen | 2026-12-24 |
-| Stand Maker Global | standmakerglobal.com | Mall and retail kiosks, stands, portable booths | "full in-house production", location not stated; Riyadh office, Dubai | | 2026-12-23 |
+| Stand Maker Global | standmakerglobal.com | Mall and retail kiosks, stands, portable booths | "full in-house production", location not stated; Riyadh office, Dubai | | 2026-12-27 |
 | The Bang | thebangco.com | Mall kiosks, retail booths, stands, events | "kiosk manufacturer in Saudi Arabia", no facility named (Riyadh, An Noor) | | 2026-12-23 |
 | Lazulite | lazulite.ae | Mall activations (games, AI photobooths, pop-up kiosks, projection) in KSA malls | none in KSA: "our Dubai workshop" | | 2026-12-23 |
 | Team Visual Solutions | teamvisualsolutions.com | Visual merchandising, Ramadan retail displays, kiosks, shop fit-out | Dubai manufacturer, "now open in Riyadh" | | 2026-12-23 |
@@ -30,6 +30,7 @@ Each run: check at least 3 companies from the list below (rotate, oldest "last c
 | Arabexpo | (profile in Asia Business Outlook, March 2024 issue) | Exhibition stands, design to dismantling, storage | Claims "80,000 square-foot manufacturing facility in KSA"; offices Dubai and Riyadh | | 2026-12-25 |
 | Uplit (آب ليت) | uplit.sa | Booths, per-show pages (Cityscape Global 2027), print | "independent factory", factory and office in Al Rawdah, Jeddah; "30+ cities", "1 to 10 working days" | WhatsApp | 2026-12-26 |
 | FD Exhibition | fdexhibition.com | Booths; city pages with hall-by-hall build-up notes | not read | | 2026-12-26 |
+| Zumizo International | zumizointernational.com | Booths in Riyadh (custom, modular, double-deck, country pavilions), storage; Arabic page per city and per show | "in-house manufacturing units", location not stated; foreign (Dubai/India) | | 2026-12-27 |
 | Sara Events (Sara Communications) | saraevent.com | Booths and corporate events in Egypt and KSA; Saudi 2027 trade-show guide | not stated | | 2026-12-26 |
 
 ## What they do that PRODA does not (20 Dec 2026)
@@ -80,3 +81,8 @@ Each run: check at least 3 companies from the list below (rotate, oldest "last c
 - 2026-12-26: Darb: home page now pitches "the largest entities ... long-term framework agreements" and "procurement-ready operating discipline"; in-house printing house and carpentry workshop; news items on event openings and broadcasts. No prices.
 - 2026-12-26 (new): FD Exhibition: Arabic city page for Riyadh with hall-by-hall notes (Riyadh Front, RICEC: build-up windows, rigging rules, height limits, what build week looks like). Sara Events: Arabic "Saudi trade shows 2027" guide in question headings, every date taken from the organiser's site "opened 6 Dec 2026", lists Cityscape Global 1-4 Feb 2027 (confirmed on cityscapeglobal.com today: Malham, "95% of the exhibition space is sold out").
 - 2026-12-26: search for new competitors (Arabic, booth design and build Riyadh 2027): Uplit, FD Exhibition, Sara Events, Global Booth Contractors (Riyadh page, foreign) and a gifting blog; first three added above.
+- 2026-12-27: LOOKUP (Riyadh) rebuilt its Arabic home page around measurement: headline «نصمم وننفذ فعالياتكم ونقيسها. ما لا يقاس لا يتحسن»; four services (booth design-build-operate, display tech, event production, "measuring the impact of participation"); computer-vision cameras inside the booth count visitors, age group and gender, heat map, dwell time per point, live dashboard during the show and a closing report; five stages each with a deliverable; reply within one working day; project names shown (an investment booth, a solutions-valley booth, an awards night). No prices, no factory.
+- 2026-12-27: Mentor (Riyadh): site now split into two divisions, Construction (fit-out, MEP, renovation) and Events (mega events, exhibitions, stages); claims 10+ years, 150+ projects, 65+ corporate clients, 6 ISO certifications; a separate quotation form per division. No prices or timelines.
+- 2026-12-27: Stand Maker Global: generic English home page (counters still show placeholder "1"), Riyadh and Dubai contacts, "cheap exhibition standmakers". Nothing new; low threat.
+- 2026-12-27 (new): Zumizo International: Arabic Riyadh page offers a free 3D booth design package («الباقة المجانية: تصميم كشك ثلاثي الأبعاد»), "transparent pricing, no hidden fees after the show", a dedicated project manager, on-site support, storage, and a list of 2027 Riyadh shows with per-show pages. Foreign builder targeting Saudi exhibitors in Arabic, like The Concept and Uplit.
+- 2026-12-27: search for new competitors (Arabic, booth design and build with a factory, Riyadh/Jeddah/Dammam 2027): only Zumizo and directory pages; Zumizo added.
