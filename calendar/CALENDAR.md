@@ -2,6 +2,9 @@
 
 This file wins over older times written in any scheduled task, runbook or skill. Live data is in Metricool (brand 8132934, Asia/Riyadh); read it before adding anything.
 
+## BLOCKED content (read before posting anything)
+- Factory reel 07 «مين لابس جزمة دال؟ / هذا مو دال» (factory/2026-12/PRODA_Factory_07_Not_Dal*) and anything showing or naming Eng. Ahmed Abu Aqrab: Shady, 28 Dec 2026, temporarily stopped. Do not publish, repost, quote, link or reuse it on any platform (Instagram, TikTok, YouTube, LinkedIn, X, Threads, Google Business, website, stories, ads). It went out 28 Dec 18:00; Shady deleted the Instagram reel and the TikTok himself, Claude deleted the YouTube Short (u2pcWj7hD9k) and the 18:30 Instagram story the same evening. Stays blocked until Shady says otherwise.
+
 ## Time slots
 | Slot | Time |
 |---|---|

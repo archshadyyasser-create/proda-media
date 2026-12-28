@@ -118,6 +118,8 @@ Machines carve. Hands finish.
 
 ## 7. هذا مو دال (PRODA_Factory_07_Not_Dal)
 
+**BLOCKED, do not publish anywhere (Shady, 28 Dec 2026: reel featuring Eng. Ahmed Abu Aqrab temporarily stopped; already deleted from Instagram, TikTok, YouTube and the Instagram story). See calendar/CALENDAR.md "BLOCKED content".**
+
 **إنستجرام**
 مين لابس جزمة دال؟ هذا مو دال!
 هذا المهندس أحمد أبو عقرب، الفنان والنحّات ومدير قسم المجسمات والتصميم عندنا. جرّب الجزمة قبل صاحبها، والمقاس طلع أكبر شوي.
