@@ -1,0 +1,4 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Your IP address has downloaded a large amount without being logged in over the last 30 days. To protect our platform health, once it reaches the max quota for anonymous downloads, downloads will be throttled or blocked. Log in to use your account's own allowance.
+large-v3-turbo shots/h_L1_take1.mp4 الخيل[0.00-1.98 0.99] العربية[1.98-2.62 0.88] من[2.62-3.12 0.99] رموز[3.12-3.64 1.00] يوم[3.64-3.90 1.00] التأسيس[3.90-4.56 1.00]
+large-v3 shots/h_L1_take1.mp4 الخيل[0.00-1.94 0.98] العربية[1.94-2.50 0.98] من[2.50-3.00 0.99] رموز[3.00-3.56 1.00] يوم[3.56-3.86 1.00] التأسيس[3.86-4.44 1.00]

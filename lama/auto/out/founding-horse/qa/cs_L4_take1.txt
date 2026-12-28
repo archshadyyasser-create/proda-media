@@ -1,0 +1,13 @@
+heard : الحجز مفتوح لين 31 يناير
+script: الحجز مفتوح لين واحد وثلاثين يناير
+speech 0.78s -> 4.12s
+line match 0.73  weak words: [('واحد', 0.57), ('وثلاثين', 0.62)]
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1798455548.100715   30198 face_landmarker_graph.cc:174] Sets FaceBlendshapesGraph acceleration to xnnpack by default.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1798455548.112616   30200 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1798455548.126651   30199 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+lipsync corr=+0.45 lag=-167ms mouth-open-in-silence=31% frames-without-face=0
+anchors: مفتوح gap@0=0.002 gap@+0.42s=0.007 closed
+lips ok by bilabial anchors (corr is unreliable on this clip) - still LOOK at the frames
+FAIL (WORDS WRONG) (lips ok)

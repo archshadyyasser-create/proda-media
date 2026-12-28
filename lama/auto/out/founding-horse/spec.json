@@ -1,0 +1,185 @@
+{
+ "shots": [
+  {
+   "file": "shots/h_hoof_take1.mp4",
+   "in": 0.041666666666666664,
+   "len": 0.8,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/h_hook_take1.mp4",
+   "in": 0.9166666666666666,
+   "len": 3.0,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/h_L1_take1.mp4",
+   "in": 2.25,
+   "len": 2.6333333333333333,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/h_cnc_take1.mp4",
+   "in": 0.2916666666666667,
+   "len": 0.7666666666666667,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/h_maq_take1.mp4",
+   "in": 0.7916666666666666,
+   "len": 1.2,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/h_spray_take1.mp4",
+   "in": 0.625,
+   "len": 1.4,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/h_L2_take1.mp4",
+   "in": 3.875,
+   "len": 1.0,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/h_crane_take1.mp4",
+   "in": 1.2083333333333333,
+   "len": 0.7,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/h_fam_take1.mp4",
+   "in": 0.9166666666666666,
+   "len": 1.2333333333333334,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/h_phone_take1.mp4",
+   "in": 0.0,
+   "len": 1.2,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/h_L4_take1.mp4",
+   "in": 1.5833333333333333,
+   "len": 2.933333333333333,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/h_bookend_take1.mp4",
+   "in": 0.625,
+   "len": 2.2,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  }
+ ],
+ "extra": [
+  [
+   0,
+   "الخيل العربية… مجسم بطول ٣ أمتار",
+   "The Arabian horse, a 3-metre sculpture",
+   0.2,
+   2.95
+  ],
+  [
+   0,
+   "الخيل العربية… من رموز يوم التأسيس",
+   "The Arabian horse, a Founding Day symbol",
+   3.05,
+   6.35
+  ],
+  [
+   0,
+   "ننحتها بأي حجم",
+   "Carved to any size",
+   6.45,
+   8.25
+  ],
+  [
+   0,
+   "ونشطّبها في مصنعنا",
+   "and finished in our factory",
+   8.3,
+   10.4
+  ],
+  [
+   0,
+   "وتصير نقطة التصوير في احتفالك",
+   "It becomes the photo spot of your celebration",
+   10.9,
+   13.35
+  ],
+  [
+   0,
+   "الحجز مفتوح لين ٣١ يناير",
+   "Bookings open until 31 January",
+   13.45,
+   16.8
+  ]
+ ],
+ "dialog": "dialog.wav",
+ "music": "/tmp/mus_horse.wav",
+ "endcard": "endcard.mp4",
+ "endcard_len": 4.4,
+ "loud_shot": 1
+}
