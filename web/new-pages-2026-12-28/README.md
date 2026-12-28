@@ -1,7 +1,7 @@
 # New pages 28 Dec 2026: /sculptures/ and /character/ (AR + EN)
 
 Approved by Shady 28 Dec 2026 ("نفذ" on the daily ideas run, `ideas/LOG.md`). Built by `web/build_sculpture_character_pages.py` from the live /malls/ page (same head, CSS and header).
-Not live yet: the ideas task has no access to the private repo `archshadyyasser-create/proda-site`. Publish per `web/PUBLISHING.md` (push to proda-site main, nothing else).
+LIVE since 28 Dec 2026 (proda-site 10083b4): 4 URLs, images and PDFs checked 200 on phone and desktop width. Home page links not added yet.
 
 Copy into proda-site `public/` (new files only, nothing existing is replaced):
 - `sculptures/index.html`, `ar/sculptures/index.html`
