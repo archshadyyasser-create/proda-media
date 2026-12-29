@@ -100,6 +100,7 @@ Standing rule for every dialogue take (Lama, Dal, any voice made in Flow). It wi
 6. Never retake the same failure twice without changing its cause (the line, the tashkeel or the prompt). Every new failure goes into
    line_check.py BANNED or its rules the same day.
 7. Daytime check that costs nothing: when in doubt about a word, rewrite the line with simpler words before spending credits.
+8. Length (29 Dec 2026): a 4-item list line read with "rising intonation" ran past a 4 s clip and lost its last syllable (wal-waajha). For list lines ask for "a brisk lively pace with no pauses" and "the whole line within the first three seconds", or use 5 s. After every take check that the voice has ended at least 0.2 s before the clip ends.
 
 ## 1. Start frames (images)
 - Idea 1 (ramadan-lantern-6m): the lantern look (laser-cut gold metal, not foam) was shown to Shady on 15 Dec. Its two preview images are in Flow

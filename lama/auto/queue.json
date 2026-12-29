@@ -1403,7 +1403,7 @@
    "pillar": "رمضان",
    "title_ar": "آخر موعد لحجز ديكور رمضان: ٢٠ يناير",
    "title_en": "Ramadan decor booking deadline: 20 January",
-   "status": "in_progress",
+   "status": "scheduled",
    "shots": [
     {
      "sec": 4,
@@ -1418,7 +1418,7 @@
      "mode": "sync",
      "scene": "Lama in the busy factory",
      "action": "Lama speaks to camera",
-     "line_ar": "جداول التصنيع لرمضان قاعدة تمتلي",
+     "line_ar": "جداول التصنيع لرمضان بدت تمتلي",
      "sub_en": "Our Ramadan production schedule is filling up"
     },
     {
@@ -1434,7 +1434,7 @@
      "mode": "sync",
      "scene": "Lama next to a crescent, a tent and a facade arch",
      "action": "Lama gestures and speaks",
-     "line_ar": "فوانيس، أهلّة، خيام، وواجهات",
+     "line_ar": "الفوانيس، والأهلة، والخيام، والواجهات",
      "sub_en": "Lanterns, crescents, tents and facades"
     },
     {
@@ -1447,19 +1447,19 @@
     }
    ],
    "slot": "2027-01-12",
-   "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-12 -> 2027-01-12, 18:00. | 28 Dec run B leftovers (/u/2 project 9ece60a5): free frames RD_wide (factory at full production, rows of gold laser-cut lanterns + crescents, workers in black vests) and RD_rack (full lantern rack, worker holding the last lantern) in IndexedDB lama_frames + lama/auto/out/ramadan-deadline/frames; clips r_wide_take1 (slow dolly down the aisle, workers moving) and r_rack_take1 (worker slides the last lantern into the gap and steps back) in shots/, looked at (qa/sheets.jpg). Covers plan shots 2.0-4.4 (wide) and 6.8-7.8 (rack). Still to make: Lama takes (look G, 4 lines, all four tashkeel lines pass line_check on 28 Dec), ramp inserts, list shots, installed wide, lit face, top-down, bookend.",
+   "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-12 -> 2027-01-12, 18:00. | 28 Dec run B leftovers (/u/2 project 9ece60a5): free frames RD_wide (factory at full production, rows of gold laser-cut lanterns + crescents, workers in black vests) and RD_rack (full lantern rack, worker holding the last lantern) in IndexedDB lama_frames + lama/auto/out/ramadan-deadline/frames; clips r_wide_take1 (slow dolly down the aisle, workers moving) and r_rack_take1 (worker slides the last lantern into the gap and steps back) in shots/, looked at (qa/sheets.jpg). Covers plan shots 2.0-4.4 (wide) and 6.8-7.8 (rack). Still to make: Lama takes (look G, 4 lines, all four tashkeel lines pass line_check on 28 Dec), ramp inserts, list shots, installed wide, lit face, top-down, bookend. | 29 Dec run A: FINISHED and SCHEDULED 12 Jan 18:00 (see LOG.md). Line 1 uses badat (no q, per line_note). Takes: r_L1/L2/L4_take1 (/u/3), L3 retake audio r_L3b_take1_audio.wav (/u/3; first take on /u/1 was cut at the 4 s limit on wal-waajha). Inserts /u/0 + /u/1.",
    "look": "G",
    "director_notes": {
     "written": "2026-12-27 by the ad-study task (DIRECTING.md lessons 11-15 of 27 Dec, plus base rules, RUNBOOK 0b/0e/0f/0g). Suggested shot plan for the production run; every take still goes through RUNBOOK 0d.",
     "line_fix": "Line 3 «فوانيس، أهلّة، خيام، وواجهات» FAILS line_check (bare list words before a comma -> tanween risk, the لمول case of 26 Dec). Use «الفَوانِيس، والأَهِلَّة، والخِيام، والواجْهات» (al-fawaanees, wal-ahilla, wal-khiyaam, wal-waajhaat), line_check OK on 27 Dec. Subtitle unchanged: Lanterns, crescents, tents and facades.",
     "line_tashkeel": [
-     "جَداوِل التَّصْنِيع لِرَمَضان قاعْدَة تِمْتَلي",
+     "جَداوِل التَّصْنِيع لِرَمَضان بَدَت تِمْتَلي",
      "آخِر مَوْعِد لِلحَجْز: عِشْرين يَنايِر",
      "الفَوانِيس، والأَهِلَّة، والخِيام، والواجْهات",
      "كَلِّمْنا اليَوْم على الواتْساب"
     ],
     "line_romanized": [
-     "jadaawil at-tasnee' li-ramadaan gaa'da timtali",
+     "jadaawil at-tasnee' li-ramadaan badat timtali",
      "aakhir maw'id lil-hajz: 'ishreen yanaayir",
      "al-fawaanees, wal-ahilla, wal-khiyaam, wal-waajhaat",
      "kallimna al-yoom 'ala al-waatsaab"
@@ -1616,6 +1616,24 @@
     ],
     "budget": "Inserts (3 s Omni Flash from free Nano Banana frames, RUNBOOK 0e): button, laser, spray, lift, factory wide, rack, truck doors, 4 list shots, installed wide, lit face, top-down, bookend = 15. To fit ~10 new clips: reuse ramadan-crescent-entrance c_switch_take1 (button click) and c_laser_take1 (sparks) for the ramp if the lantern design matches, and drop the 'lift' shot (ramp becomes 3 inserts); the four list shots are one start frame with four item variants (make the empty doorway frame first, then add each item as an edit in Nano Banana so the framing stays identical). Lama takes: 3 (aisle walk, dispatch door, entrance closer). Spend credits first on the four list shots and the factory wide.",
     "rules_check": "Product on screen in 16 of 18 shots and the main subject in 15; sizes alternate (no two same-size shots in a row: the four locked list shots count as one rhythmic unit with a changing subject, like the IHG doorway); Lama moves in all three of her shots, two are full body, only one face shot (RUNBOOK 0g); workers in black PRODA vests, logos soft; factory = «مصنع»; gold and warm light only, no red-green colour pairs, no snow, no trees with lights, nothing that reads as Christmas/winter; no signs, client names, logos or app UI in frames; no numbers except the 20 January deadline, which is in the queue and RUNBOOK."
+   },
+   "scheduled": {
+    "reel": {
+     "metricool_id": 491823520,
+     "date": "2027-01-12 18:00",
+     "providers": [
+      "instagram REEL",
+      "tiktok",
+      "youtube short"
+     ]
+    },
+    "story": {
+     "metricool_id": 491823692,
+     "date": "2027-01-12 18:30"
+    },
+    "linkedin": "none (12 Jan already has Jeddah Construct LinkedIn)",
+    "file": "lama/auto/out/ramadan-deadline/PRODA_Lama_ramadan-deadline.mp4",
+    "sha256": "c653d93f8e9682bd37f14dcc68ce4d12f6ecc1fb89cd64ca3ea4adbb627ad980"
    }
   },
   {
