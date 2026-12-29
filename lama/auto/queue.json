@@ -1624,7 +1624,7 @@
    "pillar": "يوم التأسيس",
    "title_ar": "مجلس نجدي داخل مقرك",
    "title_en": "A Najdi majlis inside your headquarters",
-   "status": "todo",
+   "status": "in_progress",
    "shots": [
     {
      "sec": 4,
@@ -1668,7 +1668,7 @@
     }
    ],
    "slot": "2027-01-14",
-   "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-11 -> 2027-01-14, 18:00.",
+   "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-11 -> 2027-01-14, 18:00. | 29 Dec run B: started (look B), /u/2 /u/4 /u/5; ramadan-deadline left to run A (its claim is under 60 min old).",
    "look": "B"
   },
   {
