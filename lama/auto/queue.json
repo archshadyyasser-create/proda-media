@@ -1812,7 +1812,162 @@
    ],
    "slot": "2027-01-18",
    "note": "Approved by Shady 17 Dec 2026 as part of the Europe nights campaign. Slot: Mon 18 Jan 2027, 18:00. SHOW SHADY THE REEL BEFORE IT IS SCHEDULED. European nights start Tue 19 Jan (Riyadh time); check the dates again 3 days before (ideas/2026-12-17_europe-nights.md). Never show or say a competition name, club, logo, trophy, shirts, crests or flags: the screen shows only a plain green pitch with white lines. Caption: add \"ترخيص عرض المباريات للجمهور على صاحب المكان\". Look E (navy).",
-   "look": "E"
+   "look": "E",
+   "director_notes": {
+    "written": "2026-12-29 by the ad-study task (DIRECTING.md lessons 16-19 of 29 Dec, plus lessons 11-15, base rules, RUNBOOK 0b/0e/0f/0g). Suggested shot plan for the production run; every take still goes through RUNBOOK 0d.",
+    "line_fix": "Line 3 «للكافيه، ولمقر شركتك، وللمجمع السكني» FAILS line_check (شركتك banned; للكافيه -ah after a long vowel; bare list word before a comma). Also ideas/2026-12-17_europe-nights.md says the public-viewing and commercial packages cover cafes, malls, restaurants, hotels and residential complexes, and company offices are NOT listed. Use «لِلكافيهات، والمَطاعِم، والمُجَمَّعات السَّكَنِيَّة» (line_check OK 29 Dec), subtitle: For cafes, restaurants and residential compounds. Line 4 «كلمنا قبل أول مباراة» passes line_check but has قبل (the k/g case of 27 Dec): say_check the FULL line; if قبل ties or loses, use the proven «كَلِّمْنا اليَوْم على الواتْساب» (subtitle: Message us today on WhatsApp) instead of retaking.",
+    "line_tashkeel": [
+     "لَيالي المُبارَيات قَرَّبَت… ومَكانَك جاهِز؟",
+     "نِجَهِّز لَك الجَلْسات، والشّاشَة، والإضاءَة",
+     "لِلكافيهات، والمَطاعِم، والمُجَمَّعات السَّكَنِيَّة",
+     "كَلِّمْنا قَبْل أَوَّل مُباراة"
+    ],
+    "line_romanized": [
+     "layaali al-mubaarayaat qarrabat… w-makaanak jaahiz?",
+     "nijahhiz lak al-jalsaat, wash-shaasha, wal-idaa'a",
+     "lil-kaafeehaat, wal-mataa'im, wal-mujamma'aat as-sakaniyya",
+     "kallimna qabl awwal mubaara"
+    ],
+    "line_note": "All four lines printed OK on line_check.py (29 Dec), line 2 with the vowelled ن (نِجَهِّز; the sukun version fails). Line 1: say_check qarrabat vs garrabat on the FULL line (both are fine Saudi; reject only an extra vowel). Line 2 starts with ن: check that no helping vowel is added before it.",
+    "look": "E (navy, straight hair), as in the idea. The Lama reels before it are 14 Jan najdi-majlis (B) and the 17 Jan furniture-warehouse fallback, so no repeat.",
+    "setting": "Mostly indoor (ideas/2026-12-17_europe-nights.md: 'Mostly indoor setups ... because of the security situation'): the hook and bookend move from the terrace to an indoor cafe hall at night. The screen shows only a plain green pitch seen from above with white lines: no competition name, club, crest, logo, trophy, shirt, scarf or flag anywhere, on guests, walls or screen.",
+    "techniques": [
+     "Saudi Tourism 'I came for football': grey until the offer, colour on the turn. Hook and Lama's first line in a cool, desaturated grade on the empty hall; full warm colour from the very next cut (the first list insert). Short 0.7-0.8 s place shots, each with a small place label added in the edit",
+     "DFS 'The big sofa test': test it on camera. A worker drops onto a sofa seat in the factory and the cushion springs back; then a ticked checklist detail; then the same sofas in use",
+     "WABA Ramadhan (Film Craft GP): match cuts between the three places of line 3: the screen and the seating arc sit in the same spot of the frame in all three, so only the place changes",
+     "IKEA Affordable Masterpieces: frame, then pull out. Tight still-life on a stitched sofa arm lit green by the screen, slow pull-out to the full set-up",
+     "IHG (lesson 11): small hand action as the opener; Jumeirah (lesson 12): burst then hold into the finished wide; ZATCA (lesson 13): lit faces only from behind/side here, the green screen light on the seating",
+     "Base rules: one insert per spoken word in line 2, cut on the first syllable; J-cut into line 1 over the hook wide; never two same-size shots in a row; end on the finished place (the hook's locked frame, now full)"
+    ],
+    "plan": [
+     {
+      "t": "0.0-0.6",
+      "size": "detail",
+      "lama": false,
+      "frame_spec": "macro, 50 mm, dark wall, cool grade",
+      "shot": "a hand flips a row of switches on a breaker panel in the dark cafe hall; one click SFX alone, no music"
+     },
+     {
+      "t": "0.6-3.4",
+      "size": "wide, LOCKED (hook frame = bookend frame)",
+      "lama": false,
+      "frame_spec": "24 mm, locked, eye height 1.5 m, indoor cafe hall at night, cool desaturated grade",
+      "shot": "the empty hall: bare floor, a large dark screen on a black steel frame on the back wall, nothing else; ceiling pendants switch on row by row toward camera, then the screen lights up with a plain green pitch from above",
+      "line": "ليالي المباريات قربت… (J-cut: VO starts at 2.2 over the wide)"
+     },
+     {
+      "t": "3.4-6.0",
+      "size": "full body, walking",
+      "lama": true,
+      "frame_spec": "35 mm, camera 5 m away dollying back, face about 1/9 of frame, same empty hall, still cool grade",
+      "shot": "Lama (look E) walks across the empty floor toward camera, the lit green screen behind her, and opens one hand toward the empty space",
+      "line": "ومكانك جاهز؟ (on camera only if phone_sync passes at this size, else VO; this is the LAST grey shot)"
+     },
+     {
+      "t": "6.0-6.8",
+      "size": "close",
+      "lama": false,
+      "frame_spec": "50 mm, PRODA factory furniture area, warm work light: FULL COLOUR from here",
+      "shot": "a worker in a black PRODA vest drops onto a beige sofa seat and the cushion springs back as he stands (the sit test)",
+      "line": "نجهز لك (VO)"
+     },
+     {
+      "t": "6.8-7.6",
+      "size": "medium",
+      "lama": false,
+      "frame_spec": "28 mm, slow lateral track, the same hall now warm",
+      "shot": "two workers in black PRODA vests carry a beige sofa in and set it down in an arc facing the screen",
+      "line": "الجلسات (cut on «al-ja»)"
+     },
+     {
+      "t": "7.6-8.4",
+      "size": "close",
+      "lama": false,
+      "frame_spec": "85 mm, low angle on the screen frame",
+      "shot": "a gloved hand tightens the last bolt of the steel screen frame, the green pitch glows behind it",
+      "line": "والشاشة (cut on «wash-sha»)"
+     },
+     {
+      "t": "8.4-9.2",
+      "size": "medium-close",
+      "lama": false,
+      "frame_spec": "35 mm, looking up from the seating",
+      "shot": "warm pendant lights dim down over the seating arc while the screen stays bright (the match-viewing light state)",
+      "line": "والإضاءة (cut on «wal-i»)"
+     },
+     {
+      "t": "9.2-9.9",
+      "size": "top-down detail",
+      "lama": false,
+      "frame_spec": "90-degree top shot on a low table",
+      "shot": "a clipboard checklist on the table, a pen ticks the last box (ticks only, no readable words)"
+     },
+     {
+      "t": "9.9-12.6",
+      "size": "wide (hold)",
+      "lama": true,
+      "frame_spec": "24 mm, slow dolly in from behind the seats; full music bed starts on this cut",
+      "shot": "the finished hall: beige sofas and low tables in an arc facing the screen, warm light; Lama, seen from behind and the side, sits down on the middle sofa facing the screen (no lip sync needed)",
+      "line": "(music only, burst then hold)"
+     },
+     {
+      "t": "12.6-13.4",
+      "size": "medium, MATCHED frame 1",
+      "lama": false,
+      "frame_spec": "35 mm; screen top-centre, seating arc in the lower third, same spot in all three place shots",
+      "shot": "an indoor cafe set-up with the screen and sofas, guests seen from behind settling in; edit label: كافيه",
+      "line": "للكافيهات (cut on «lil-kaa»)"
+     },
+     {
+      "t": "13.4-14.2",
+      "size": "medium, MATCHED frame 2",
+      "lama": false,
+      "frame_spec": "same framing, restaurant private dining hall",
+      "shot": "a restaurant hall with the same screen position and a low-seating arc, a waiter sets down a tray; edit label: مطعم",
+      "line": "والمطاعم (cut on «wal-ma»)"
+     },
+     {
+      "t": "14.2-15.0",
+      "size": "medium, MATCHED frame 3",
+      "lama": false,
+      "frame_spec": "same framing, residential compound clubhouse hall",
+      "shot": "a compound clubhouse with floor seating in a sadu pattern facing the screen, families seen from behind; edit label: مجمع سكني",
+      "line": "والمجمعات السكنية (cut on «wal-mu»)"
+     },
+     {
+      "t": "15.0-15.9",
+      "size": "close",
+      "lama": false,
+      "frame_spec": "85 mm, shallow focus, the green screen soft behind",
+      "shot": "hands pour Arabic coffee from a dallah into small cups on a low table, green light from the screen on the hands (people beat)"
+     },
+     {
+      "t": "15.9-18.9",
+      "size": "medium close (Lama's ONE closer shot)",
+      "lama": true,
+      "frame_spec": "50 mm, slow push in, FACE SIZE method; finished hall soft behind her",
+      "shot": "Lama, standing beside the sofa arc, turns from the screen to camera and speaks with a warm smile",
+      "line": "كلمنا قبل أول مباراة (or the WhatsApp fallback; on camera)"
+     },
+     {
+      "t": "18.9-19.9",
+      "size": "detail -> pull out",
+      "lama": false,
+      "frame_spec": "100 mm macro start, slow pull-out",
+      "shot": "tight on the stitched arm of a beige sofa, green screen light moving on the fabric, the camera pulls back to show the arm, the cushion and a cup on the table"
+     },
+     {
+      "t": "19.9-22.5",
+      "size": "wide, LOCKED (bookend = hook frame)",
+      "lama": false,
+      "frame_spec": "same camera and lens as the hook, now warm and full",
+      "shot": "the hook's hall now full: the sofa arc, guests seen from behind, the green pitch on the screen; the pendants dim one step as if the match is starting; then the endcard",
+      "line": "(L-cut: music resolves, no new line)"
+     }
+    ],
+    "budget": "Inserts (3 s Omni Flash from free Nano Banana frames, RUNBOOK 0e): switch, empty hall wide, sit test, sofa carry, screen bolt, lights, checklist, 3 matched places, coffee pour, sofa arm pull-out, bookend = 13. To fit ~10 new clips: make the hook and the bookend from ONE locked start frame (empty, then edited to full in Nano Banana) and drop the checklist; the three matched places are one framing edited three times. Lama takes: 3 (walk in the empty hall, sitting from behind, closer). Spend credits first on the hook wide and the three matched places.",
+    "rules_check": "Product (seating, screen, lighting, the finished set-up) is the main subject in 14 of 16 shots; Lama moves in all three of her shots (walks, sits, turns), two are wide or full body, only one face shot (RUNBOOK 0g); workers in black PRODA vests, logos soft; factory = «مصنع»; no competition names, crests, logos, trophies, shirts, scarves or flags; the screen shows a plain green pitch only; no Christmas or winter imagery (no red-green pairs: the green comes only from the screen, the set is beige, wood and warm white); no client names or signs in frames; no numbers. Caption keeps the licence line «ترخيص عرض المباريات للجمهور على صاحب المكان»."
+   }
   },
   {
    "n": 19,
