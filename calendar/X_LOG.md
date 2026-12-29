@@ -12,3 +12,4 @@
 - 2026-12-26: Europe nights assigned subject, cafe terrace on match night (link proda-sa.com/ar, no media, no AI flag) https://x.com/prodaksa/status/2136862479707967643
 - 2026-12-27: factory reel 6 evening reel, what a machine can't do (hand finishing, real footage, no AI flag) https://x.com/prodaksa/status/2137224963182440621
 - 2026-12-28: RIHLA assigned subject, the 27 Dec 21:00 reel "وش تحت الغطا؟" (YouTube Short link, marked Made with AI) https://x.com/prodaksa/status/2137588582667944090
+- 2026-12-29: Dal dance evening reel "رقصة دال!" (YouTube Short link, marked Made with AI) https://x.com/prodaksa/status/2137949473036960196
