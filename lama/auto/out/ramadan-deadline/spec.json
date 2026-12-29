@@ -1,0 +1,200 @@
+{
+ "shots": [
+  {
+   "file": "shots/r_spray_take1.mp4",
+   "in": 0.5833333333333334,
+   "len": 1.0,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/r_wide_take1.mp4",
+   "in": 0.5,
+   "len": 2.0,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/r_L1_take1.mp4",
+   "in": 0.625,
+   "len": 2.933333333333333,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/r_rack_take1.mp4",
+   "in": 0.5833333333333334,
+   "len": 1.3666666666666667,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/r_L2_take1.mp4",
+   "in": 0.75,
+   "len": 2.5,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/r_truck_take1.mp4",
+   "in": 0.75,
+   "len": 1.2,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/r_lant_take1.mp4",
+   "in": 0.2916666666666667,
+   "len": 0.8333333333333334,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/r_cres_take1.mp4",
+   "in": 0.2916666666666667,
+   "len": 0.9666666666666667,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/r_tent_take1.mp4",
+   "in": 0.5,
+   "len": 1.1666666666666667,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/r_fac_take1.mp4",
+   "in": 0.20833333333333334,
+   "len": 1.0333333333333334,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/r_inst_take1.mp4",
+   "in": 0.2916666666666667,
+   "len": 2.4,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/r_face_take1.mp4",
+   "in": 1.2083333333333333,
+   "len": 1.0,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/r_L4_take1.mp4",
+   "in": 1.625,
+   "len": 2.3666666666666667,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/r_book_take1.mp4",
+   "in": 0.2916666666666667,
+   "len": 2.533333333333333,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  }
+ ],
+ "extra": [
+  [
+   0,
+   "جداول التصنيع لرمضان بدت تمتلي",
+   "Our Ramadan production schedule is filling up",
+   3.0,
+   6.053333333333334
+  ],
+  [
+   0,
+   "آخر موعد للحجز: ٢٠ يناير",
+   "Booking deadline: 20 January",
+   6.95,
+   10.92
+  ],
+  [
+   0,
+   "الفوانيس، والأهلة، والخيام، والواجهات",
+   "Lanterns, crescents, tents and facades",
+   11.0,
+   15.0
+  ],
+  [
+   0,
+   "كلمنا اليوم على الواتساب",
+   "Message us on WhatsApp today",
+   18.224999999999998,
+   20.796666666666667
+  ],
+  [
+   0,
+   "الحجز لين ٢٠ يناير",
+   "Book by 20 January",
+   20.896666666666665,
+   23.1
+  ]
+ ],
+ "dialog": "dialog.wav",
+ "music": "/tmp/mus_deadline.wav",
+ "endcard": "endcard.mp4",
+ "endcard_len": 4.4,
+ "loud_shot": 10
+}

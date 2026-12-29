@@ -1,0 +1,25 @@
+== L1trim.mp4
+heard : جداول التصنيع لرمضان بدت تمتلي
+script: جداول التصنيع لرمضان بدت تمتلي
+speech 0.00s -> 3.06s
+line match 1.0  weak words: []
+lipsync corr=+0.19 lag=-83ms mouth-open-in-silence=47% frames-without-face=0
+anchors: بدت gap@0=0.004 gap@+0.42s=0.019 closed
+lips ok by bilabial anchors (corr is unreliable on this clip) - still LOOK at the frames
+PASS (words ok) (lips ok)
+== L2trim.mp4
+heard : آخر موعد للحجز 20 يناير
+script: آخر موعد للحجز عشرين يناير
+speech 0.00s -> 2.52s
+line match 1.0  weak words: []
+lipsync corr=+0.48 lag=-167ms mouth-open-in-silence=23% frames-without-face=0
+anchors: موعد gap@0=0.012 gap@+0.42s=0.083 closed
+lips ok by bilabial anchors (corr is unreliable on this clip) - still LOOK at the frames
+PASS (words ok) (lips ok)
+== L4trim.mp4
+heard : كلمنا اليوم على الواتساب
+script: كلمنا اليوم على الواتساب
+speech 0.00s -> 1.68s
+line match 1.0  weak words: []
+lipsync corr=+0.60 lag=-167ms mouth-open-in-silence=18% frames-without-face=0
+FAIL (words ok) (LIPSYNC WRONG)
