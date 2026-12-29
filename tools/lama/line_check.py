@@ -61,6 +61,13 @@ if _first:
     _u = re.findall(r'([\u0621-\u064A])([\u064B-\u0652\u0640]*)', _first[0])
     if _u and '\u0652' in _u[0][1] and _u[0][0] not in 'اأإآ':
         bad.append(f'{_first[0]}: the line starts with a consonant + sukun - spoken with a helping vowel (انحول, 27 Dec); start with a vowelled word')
+# 29 Dec run B: «تِرَحِّب بِضُيوفَك» - the b of بِ was swallowed after the b ending ترحب (check_speech heard «ترحب ضيوفك», phone_sync
+# found the lips open on both b's). The same consonant at the end of one word and the start of the next merges: rewrite.
+_ws = [plain(w) for w in re.findall(r'[\u0621-\u0652\u0640]+', line)]
+for _a, _b in zip(_ws, _ws[1:]):
+    if _a and _b and _a[-1] == _b[0] and _a[-1] not in 'اويىةءه' and not _b.startswith('ال'):
+        print(f'WARN {_a} {_b}: the same consonant ends one word and starts the next - the b of ترحب بضيوفك was swallowed (29 Dec), '
+              f'بدت تمتلي came out fine the same day. Prefer a rewrite; else say_check the line with the second consonant dropped')
 for b in bad: print('FAIL', b)
 print('OK - line can be generated' if not bad else f'{len(bad)} problem(s): rewrite before spending credits')
 sys.exit(1 if bad else 0)

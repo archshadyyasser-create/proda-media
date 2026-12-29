@@ -1642,7 +1642,7 @@
    "pillar": "يوم التأسيس",
    "title_ar": "مجلس نجدي داخل مقرك",
    "title_en": "A Najdi majlis inside your headquarters",
-   "status": "in_progress",
+   "status": "scheduled",
    "shots": [
     {
      "sec": 4,
@@ -1686,8 +1686,28 @@
     }
    ],
    "slot": "2027-01-14",
-   "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-11 -> 2027-01-14, 18:00. | 29 Dec run B: started (look B), /u/2 /u/4 /u/5; ramadan-deadline left to run A (its claim is under 60 min old).",
-   "look": "B"
+   "note": "Calendar rebuilt 16 Dec (Shady): slot 2027-01-11 -> 2027-01-14, 18:00. | 29 Dec run B: started (look B), /u/2 /u/4 /u/5; ramadan-deadline left to run A (its claim is under 60 min old). | 29 Dec run B: FINISHED and SCHEDULED 14 Jan 18:00 (Metricool reel 491866639 IG REEL + TikTok + YT Short, story 491866672 18:30; no LinkedIn, 14 Jan has one at 11:00). Lines rewritten before any credit (0d): line 1 had شركتك (banned) -> «مَجْلِس نَجْدي كامِل، داخِل المَقَر»; line 2 bare list -> ال forms; line 3 -> «لِضُيوفَك في يَوْمْ التَّأْسِيس» after take 1 «تِرَحِّب بِضُيوفَك» swallowed the b; line 4 had باقتك/قبل (banned) -> the proven «الحجز مفتوح لين 31 يناير». Takes: L1 /u/2, L4 /u/2, L2 /u/4, L3 take 1 /u/4 rejected, L3 take 2 /u/5. Flow projects: /u/2 2425df1f, /u/4 83f2c10a, /u/5 f876b819. Frames NM_* in IndexedDB + out/najdi-majlis/frames.",
+   "look": "B",
+   "lines_final": {
+    "tashkeel": [
+     "مَجْلِس نَجْدي كامِل، داخِل المَقَر",
+     "جَلْسات السَّدو، والدِّلال، والإضاءَة الدّافْيَة",
+     "لِضُيوفَك في يَوْمْ التَّأْسِيس",
+     "الحَجْز مَفْتوح لين واحِد وثَلاثين يَنايِر"
+    ],
+    "romanized": [
+     "majlis najdi kaamil, daakhil al-magarr",
+     "jalsaat as-sadu, wad-dilaal, wal-idaa'a ad-daafya",
+     "li-dyoofak fi yoom at-ta'sees",
+     "al-hajz maftooh leen waahid w thalaatheen yanaayir"
+    ],
+    "sub_en": [
+     "A full Najdi majlis, right inside the HQ",
+     "Sadu seating, dallahs and warm light",
+     "For your guests on Founding Day",
+     "Bookings open until 31 January"
+    ]
+   }
   },
   {
    "n": 7,
