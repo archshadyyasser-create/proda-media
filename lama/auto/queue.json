@@ -1975,7 +1975,7 @@
    "pillar": "يوم التأسيس",
    "title_ar": "منصة احتفال تليق بجهتك",
    "title_en": "A celebration stage worthy of your entity",
-   "status": "in_progress",
+   "status": "scheduled",
    "shots": [
     {
      "sec": 4,
@@ -2019,7 +2019,7 @@
     }
    ],
    "slot": "2027-01-20",
-   "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-31 -> 2027-01-07, 18:00. | 21 Dec: slot 2027-01-07 -> 2027-01-20, 18:00, because Shady approved real-footage factory reels on 25, 27, 28, 30, 31 Dec. | 30 Dec 14:20 run B (run A did not run today): started. Picked over match-nights (18 Jan) because its note says SHOW SHADY BEFORE SCHEDULING and 17 Jan already has a Europe-nights post (same-topic); match-nights gets the leftovers. Lines (line_check OK): L1 «مَنَصَّة احْتِفال تِلِيق بِجِهَتَك» (manassat ihtifaal tileeq bi-jihatak), L2 «الخَلْفِيَّة التُّراثِيَّة، والإضاءَة، والصَّوْت» (al-khalfiyya at-turaathiyya, wal-idaa'a, was-sawt), L3 «بِهَوِيَّة يَوْم التَّأْسِيس الرَّسْمِيَّة» (bi-hawiyyat yawm at-ta'sees ar-rasmiyya), L4 «الحَجْز مَفْتوح لين واحِد وثَلاثين يَنايِر» (proven).",
+   "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-31 -> 2027-01-07, 18:00. | 21 Dec: slot 2027-01-07 -> 2027-01-20, 18:00, because Shady approved real-footage factory reels on 25, 27, 28, 30, 31 Dec. | 30 Dec 14:20 run B (run A did not run today): started. Picked over match-nights (18 Jan) because its note says SHOW SHADY BEFORE SCHEDULING and 17 Jan already has a Europe-nights post (same-topic); match-nights gets the leftovers. Lines (line_check OK): L1 «مَنَصَّة احْتِفال تِلِيق بِجِهَتَك» (manassat ihtifaal tileeq bi-jihatak), L2 «الخَلْفِيَّة التُّراثِيَّة، والإضاءَة، والصَّوْت» (al-khalfiyya at-turaathiyya, wal-idaa'a, was-sawt), L3 «بِهَوِيَّة يَوْم التَّأْسِيس الرَّسْمِيَّة» (bi-hawiyyat yawm at-ta'sees ar-rasmiyya), L4 «الحَجْز مَفْتوح لين واحِد وثَلاثين يَنايِر» (proven). | 30 Dec 15:00 run B: SCHEDULED. Metricool reel 493977866 (IG REEL + TikTok + YT Short, 20 Jan 18:00, cover set, AI flags on all three) + story 493978066 (18:30). No LinkedIn (20 Jan has the Cityscape LinkedIn). Files: lama/auto/out/gov-stage-founding/ (make.py, spec.json, shots, cover, story). Takes: L1 /u/3 take 1 on camera, L2 take 1 VO (in 3/24 past an extra m sound), L3 take 1 VO, L4 take 1 on camera.",
    "look": "F"
   },
   {
