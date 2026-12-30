@@ -1,0 +1,199 @@
+{
+ "shots": [
+  {
+   "file": "shots/i_fader.mp4",
+   "in": 0.6,
+   "len": 0.8,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/hook.mp4",
+   "in": 0.85,
+   "len": 3.1,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/L1_take1.mp4",
+   "in": 0.5,
+   "len": 2.9,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/i_cnc.mp4",
+   "in": 0.4,
+   "len": 0.6666666666666666,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/i_gold.mp4",
+   "in": 0.4,
+   "len": 1.1,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/i_light.mp4",
+   "in": 0.5,
+   "len": 1.0,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/i_sound.mp4",
+   "in": 0.6,
+   "len": 0.9333333333333333,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/i_install.mp4",
+   "in": 0.6,
+   "len": 1.4,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/i_guest.mp4",
+   "in": 0.5,
+   "len": 1.0333333333333334,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/i_face.mp4",
+   "in": 0.3,
+   "len": 1.8,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/L4_take1.mp4",
+   "in": 1.0,
+   "len": 2.9,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/i_book.mp4",
+   "in": 0.3,
+   "len": 2.5,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  }
+ ],
+ "extra": [
+  [
+   0,
+   "منصة احتفال ليوم التأسيس",
+   "A Founding Day celebration stage",
+   0.25,
+   3.75
+  ],
+  [
+   0,
+   "منصة احتفال تليق بجهتك",
+   "A celebration stage worthy of your entity",
+   3.95,
+   6.7
+  ],
+  [
+   0,
+   "الخلفية التراثية",
+   "A heritage backdrop",
+   6.85,
+   8.5
+  ],
+  [
+   0,
+   "والإضاءة",
+   "lighting",
+   8.58,
+   9.5
+  ],
+  [
+   0,
+   "والصوت",
+   "and sound",
+   9.56,
+   10.45
+  ],
+  [
+   0,
+   "تصنيع وتركيب برودا",
+   "Made and installed by PRODA",
+   10.6,
+   11.85
+  ],
+  [
+   0,
+   "بهوية يوم التأسيس الرسمية",
+   "In the official Founding Day identity",
+   11.95,
+   14.25
+  ],
+  [
+   0,
+   "الحجز مفتوح لين ٣١ يناير",
+   "Bookings open until 31 January",
+   14.4,
+   17.55
+  ]
+ ],
+ "dialog": "dialog.wav",
+ "music": "/tmp/mus_gsf.wav",
+ "endcard": "endcard.mp4",
+ "endcard_len": 4.4,
+ "loud_shot": 1
+}
