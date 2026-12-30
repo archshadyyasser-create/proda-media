@@ -1975,7 +1975,7 @@
    "pillar": "يوم التأسيس",
    "title_ar": "منصة احتفال تليق بجهتك",
    "title_en": "A celebration stage worthy of your entity",
-   "status": "todo",
+   "status": "in_progress",
    "shots": [
     {
      "sec": 4,
@@ -2019,7 +2019,7 @@
     }
    ],
    "slot": "2027-01-20",
-   "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-31 -> 2027-01-07, 18:00. | 21 Dec: slot 2027-01-07 -> 2027-01-20, 18:00, because Shady approved real-footage factory reels on 25, 27, 28, 30, 31 Dec.",
+   "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-31 -> 2027-01-07, 18:00. | 21 Dec: slot 2027-01-07 -> 2027-01-20, 18:00, because Shady approved real-footage factory reels on 25, 27, 28, 30, 31 Dec. | 30 Dec 14:20 run B (run A did not run today): started. Picked over match-nights (18 Jan) because its note says SHOW SHADY BEFORE SCHEDULING and 17 Jan already has a Europe-nights post (same-topic); match-nights gets the leftovers. Lines (line_check OK): L1 «مَنَصَّة احْتِفال تِلِيق بِجِهَتَك» (manassat ihtifaal tileeq bi-jihatak), L2 «الخَلْفِيَّة التُّراثِيَّة، والإضاءَة، والصَّوْت» (al-khalfiyya at-turaathiyya, wal-idaa'a, was-sawt), L3 «بِهَوِيَّة يَوْم التَّأْسِيس الرَّسْمِيَّة» (bi-hawiyyat yawm at-ta'sees ar-rasmiyya), L4 «الحَجْز مَفْتوح لين واحِد وثَلاثين يَنايِر» (proven).",
    "look": "F"
   },
   {
