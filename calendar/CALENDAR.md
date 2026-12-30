@@ -124,6 +124,15 @@ This file wins over older times written in any scheduled task, runbook or skill.
 - **2027-03-17 Wed**: 10:00 in POST + 10:30 STORY + 11:00 li + 12:00 ti EXHIBITIONS "SEA Expo"
 - **2027-03-21 Sun**: 10:00 in POST + 10:30 STORY + 11:00 li + 12:00 ti EXHIBITIONS "Beautyworld Riyadh"
 
+## Shady's personal LinkedIn, January 2027 (LinkedIn's own scheduler, 8:45 Riyadh, scheduled 30 Dec)
+- 4 Jan: «قبل أن أفتح برنامج التصميم، أطلب صور المكان ومقاساته» (start from the space)
+- 6 Jan: «درست العمارة، وأعمل اليوم في المعارض» (architecture to exhibitions)
+- 11 Jan: «آخر موعد لحجز ديكورات رمضان لدينا هو ٢٠ يناير» (why the deadline is early)
+- 13 Jan: «أن نصنع داخل مصنعنا بالرياض» (in-house fabrication)
+- 18 Jan: «خمسة أسئلة قبل أن نتحدث عن الشكل» (first client meeting)
+- 20 Jan: «كثير من أعمالنا في المولات تُركّب بعد الإغلاق» (night installs)
+- 25 Jan (official Founding Day identity) and 27 Jan (turning down a rushed project): NOT YET SCHEDULED, LinkedIn's composer returned a 404 after six posts; retry 30 Dec 18:30.
+
 ## Europe nights campaign (scheduled 17 Dec 2026, Shady's yes)
 - Built on the European matches of 19 Jan to 5 Jun 2027. Dates and sources: `ideas/2026-12-17_europe-nights.md`. Art and captions: `matchnights/europe/`.
 - 18 items in Metricool: 26 Dec, 1 Jan, 2 Jan, 6 Jan, 9 Jan, 15 Jan (Dal film), 17 Jan. Lama reel 18 Jan 18:00 is still to produce; show it to Shady before scheduling.
