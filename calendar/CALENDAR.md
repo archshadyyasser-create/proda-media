@@ -131,7 +131,9 @@ This file wins over older times written in any scheduled task, runbook or skill.
 - 13 Jan: «أن نصنع داخل مصنعنا بالرياض» (in-house fabrication)
 - 18 Jan: «خمسة أسئلة قبل أن نتحدث عن الشكل» (first client meeting)
 - 20 Jan: «كثير من أعمالنا في المولات تُركّب بعد الإغلاق» (night installs)
-- 25 Jan (official Founding Day identity) and 27 Jan (turning down a rushed project): NOT YET SCHEDULED, LinkedIn's composer returned a 404 after six posts; retry 30 Dec 18:30.
+- 25 Jan: «مع اقتراب يوم التأسيس يزداد العمل على الديكورات والمنصات» (official Founding Day identity)
+- 27 Jan: «من أصعب القرارات في عملنا أن نعتذر عن مشروع» (turning down a rushed project)
+- All 8 confirmed in LinkedIn's Scheduled posts (8), 30 Dec 18:40.
 
 ## Europe nights campaign (scheduled 17 Dec 2026, Shady's yes)
 - Built on the European matches of 19 Jan to 5 Jun 2027. Dates and sources: `ideas/2026-12-17_europe-nights.md`. Art and captions: `matchnights/europe/`.
