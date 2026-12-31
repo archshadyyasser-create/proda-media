@@ -14,3 +14,4 @@
 - 2026-12-28: RIHLA assigned subject, the 27 Dec 21:00 reel "وش تحت الغطا؟" (YouTube Short link, marked Made with AI) https://x.com/prodaksa/status/2137588582667944090
 - 2026-12-29: Dal dance evening reel "رقصة دال!" (YouTube Short link, marked Made with AI) https://x.com/prodaksa/status/2137949473036960196
 - 2026-12-30: factory reel 9 evening reel "هذا الوجه ما كان كذا" (sand, fill, smooth, spray; YouTube Short link, real footage, no AI flag) https://x.com/prodaksa/status/2138312342949777707
+- 2026-12-31: booth teardown film evening reel "هذا مو AI" (from plan to opening day; YouTube Short link, marked Made with AI; X card thumbnail shows the client booth branding, Shady told) https://x.com/prodaksa/status/2138675904071299536
