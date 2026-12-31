@@ -1,0 +1,111 @@
+
+◆  Rendering endcard → /home/claude/proda-media/lama/auto/out/match-nights/endcard.mp4
+   30fps · looks (CRF 16) · auto workers (2 cores usable)
+   GPU: browser GPU (auto-detect)
+
+
+  Lint: 0 error(s), 2 warning(s) — run `hyperframes lint` for full output.
+  Continuing render despite lint warnings. Use --strict-all to block warnings.
+
+Checking browser...
+Browser: env
+  █░░░░░░░░░░░░░░░░░░░░░░░░  5%  Compiling composition
+@hf-progress {"code":"compile","pct":5}
+  ██░░░░░░░░░░░░░░░░░░░░░░░  10%  Extracting video frames
+@hf-progress {"code":"extract_video","pct":10}
+  █████░░░░░░░░░░░░░░░░░░░░  20%  Processing audio tracks
+@hf-progress {"code":"process_audio","pct":20}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting frame capture
+@hf-progress {"code":"start_browsers","pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Checking browser GPU
+@hf-progress {"code":"start_browsers","pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting frame capture
+@hf-progress {"code":"start_browsers","pct":25}
+[INFO] streaming-encode gate {"renderJobId":"9a39ade6-cf79-4cc8-9520-e1aaa6452de5","enabled":true,"reason":"single_worker","configFlag":true,"durationCapEnabled":false,"outputFormat":"mp4","workerCount":1,"durationSeconds":4.4,"maxDurationSeconds":240}
+[non-blocking] Failed to load resource: the server responded with a status of 404 (Not Found)
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Streaming frame 1/132
+@hf-progress {"code":"capture","done":1,"total":132,"pct":25}
+  ███████░░░░░░░░░░░░░░░░░░  28%  Streaming frame 6/132
+@hf-progress {"code":"capture","done":6,"total":132,"pct":28}
+  ███████░░░░░░░░░░░░░░░░░░  30%  Streaming frame 11/132
+@hf-progress {"code":"capture","done":11,"total":132,"pct":30}
+  ████████░░░░░░░░░░░░░░░░░  33%  Streaming frame 16/132
+@hf-progress {"code":"capture","done":16,"total":132,"pct":33}
+  ████████░░░░░░░░░░░░░░░░░  35%  Streaming frame 21/132
+@hf-progress {"code":"capture","done":21,"total":132,"pct":35}
+  █████████░░░░░░░░░░░░░░░░  38%  Streaming frame 26/132
+@hf-progress {"code":"capture","done":26,"total":132,"pct":38}
+  ██████████░░░░░░░░░░░░░░░  40%  Streaming frame 31/132
+@hf-progress {"code":"capture","done":31,"total":132,"pct":40}
+  ██████████░░░░░░░░░░░░░░░  43%  Streaming frame 36/132
+@hf-progress {"code":"capture","done":36,"total":132,"pct":43}
+  ███████████░░░░░░░░░░░░░░  45%  Streaming frame 40/132
+@hf-progress {"code":"capture","done":40,"total":132,"pct":45}
+  ███████████░░░░░░░░░░░░░░  47%  Streaming frame 44/132
+@hf-progress {"code":"capture","done":44,"total":132,"pct":47}
+  ████████████░░░░░░░░░░░░░  49%  Streaming frame 48/132
+@hf-progress {"code":"capture","done":48,"total":132,"pct":49}
+  ████████████░░░░░░░░░░░░░  51%  Streaming frame 52/132
+@hf-progress {"code":"capture","done":52,"total":132,"pct":51}
+  █████████████░░░░░░░░░░░░  53%  Streaming frame 56/132
+@hf-progress {"code":"capture","done":56,"total":132,"pct":53}
+  █████████████░░░░░░░░░░░░  54%  Streaming frame 59/132
+@hf-progress {"code":"capture","done":59,"total":132,"pct":54}
+  ██████████████░░░░░░░░░░░  56%  Streaming frame 62/132
+@hf-progress {"code":"capture","done":62,"total":132,"pct":56}
+  ██████████████░░░░░░░░░░░  58%  Streaming frame 66/132
+@hf-progress {"code":"capture","done":66,"total":132,"pct":58}
+  ██████████████░░░░░░░░░░░  59%  Streaming frame 69/132
+@hf-progress {"code":"capture","done":69,"total":132,"pct":59}
+  ███████████████░░░░░░░░░░  60%  Streaming frame 72/132
+@hf-progress {"code":"capture","done":72,"total":132,"pct":60}
+  ███████████████░░░░░░░░░░  62%  Streaming frame 75/132
+@hf-progress {"code":"capture","done":75,"total":132,"pct":62}
+  ███████████████░░░░░░░░░░  63%  Streaming frame 78/132
+@hf-progress {"code":"capture","done":78,"total":132,"pct":63}
+  ████████████████░░░░░░░░░  65%  Streaming frame 82/132
+@hf-progress {"code":"capture","done":82,"total":132,"pct":65}
+  ████████████████░░░░░░░░░  67%  Streaming frame 86/132
+@hf-progress {"code":"capture","done":86,"total":132,"pct":67}
+  █████████████████░░░░░░░░  69%  Streaming frame 90/132
+@hf-progress {"code":"capture","done":90,"total":132,"pct":69}
+  █████████████████░░░░░░░░  71%  Streaming frame 93/132
+@hf-progress {"code":"capture","done":93,"total":132,"pct":71}
+  ██████████████████░░░░░░░  72%  Streaming frame 96/132
+@hf-progress {"code":"capture","done":96,"total":132,"pct":72}
+  ██████████████████░░░░░░░  74%  Streaming frame 100/132
+@hf-progress {"code":"capture","done":100,"total":132,"pct":74}
+  ███████████████████░░░░░░  78%  Streaming frame 108/132
+@hf-progress {"code":"capture","done":108,"total":132,"pct":78}
+  ████████████████████░░░░░  83%  Streaming frame 118/132
+@hf-progress {"code":"capture","done":118,"total":132,"pct":83}
+  █████████████████████░░░░  87%  Streaming frame 126/132
+@hf-progress {"code":"capture","done":126,"total":132,"pct":87}
+  ██████████████████████░░░  90%  Streaming frame 132/132
+@hf-progress {"code":"capture","done":132,"total":132,"pct":90}
+[static-dedup] reused 33/132 frame(s) (25%), est. ~2277ms saved (avg 69ms/frame)
+  ██████████████████████░░░  90%  Encoding frame 106/132
+@hf-progress {"code":"encode","done":106,"total":132,"pct":90}
+  ██████████████████████░░░  90%  Encoding frame 132/132
+@hf-progress {"code":"encode","done":132,"total":132,"pct":90}
+  ██████████████████████░░░  90%  Assembling final video
+@hf-progress {"code":"assemble","done":0,"total":4.4,"pct":90}
+  ██████████████████████░░░  90%  Assembling final video
+@hf-progress {"code":"assemble","done":0,"total":4.4,"pct":90}
+  ████████████████████████░  99%  Assembling final video
+@hf-progress {"code":"assemble","done":4.4,"total":4.4,"pct":99}
+  █████████████████████████  100%  Render complete
+
+◇  /home/claude/proda-media/lama/auto/out/match-nights/endcard.mp4
+   225.6 KB · 4.4s video · rendered in 15.4s
+   screenshot capture · software gpu · compile 0.4s · extract 0.0s · audio 0.0s · probe 0.0s · setup 1.5s · capture 13.2s · encode (during capture) 13.2s · assemble 0.1s
+   Screenshot capture (slower): BeginFrame did not run. Needs chrome-headless-shell and no --resolution upscale. Heavy compositions can stall on software GL.
+   Keep editing by chatting with Framey in the HyperFrames desktop app → https://hyperframes.studio/studio/download?os=deb&src=cli
+  [hyperframes] Agent feedback: hyperframes feedback --rating <0-10> --comment "..."
+@hf-result {"version":1,"operation":"render","reference_background":{"kind":"solid","rgb":[13,13,12]}}
+
+  This project pins hyperframes@0.10.27 (latest 0.10.83).
+  Use the installed standalone skill launcher with --cli-version latest upgrade --project . to bump the pin.
+  Without standalone skills, run the latest CLI from your home folder and pass the absolute project path to upgrade --project.
+
+RC 0
