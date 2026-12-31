@@ -267,8 +267,9 @@ Shady does not want money wasted. ElevenLabs Creator renews ~6 Jan 2027 (about 2
 
 ## 6. Save and host
 - Push `lama/auto/out/<slug>/` (mp4, cover, story) to the repo; check each raw URL returns 200.
-- Save mp4 + cover to Shady's PC: `C:\Users\shady\Videos\PRODA Studio\02_Output\PRODA Lama Daily\<slug>\` (device_commit_files).
-  If the folder is not connected, device_request_folder_access is approved automatically. Files over 25 MB: SendUserFile first, then commit by its fileUuid.
+- Save mp4 + cover to the external SSD (Shady, 31 Dec 2026): `E:\PRODA Studio\02_Output\PRODA Lama Daily\<slug>\` (device_commit_files).
+  This replaces every older `C:\Users\shady\Videos\PRODA Studio` path, the one in the scheduled task's own text included: never leave studio files on the PC.
+  If the folder is not connected, request `E:\PRODA Studio` once with device_request_folder_access. If the drive is unplugged or access is not given, do not save on C: and do not wait: the repo copy is enough, write "E: copy pending" in LOG.md, and the next run copies it. A new version replaces the old one. Files over 25 MB: SendUserFile first, then commit by its fileUuid.
 
 ## 7. Schedule (Metricool, blogId 8132934, Asia/Riyadh)
 - Publish date: the idea's `slot` in queue.json, 18:00 (story 18:30). The whole PRODA calendar was rebuilt on 16 Dec: read `calendar/CALENDAR.md` first; its times win. Work on ideas in slot order (queue.json is sorted
