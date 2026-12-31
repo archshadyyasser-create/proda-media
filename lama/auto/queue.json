@@ -2023,12 +2023,135 @@
    "look": "F"
   },
   {
+   "n": 22,
+   "slug": "proda-weddings-empty-hall",
+   "pillar": "أفراح",
+   "title_ar": "نستلم القاعة فاضية… ونسلّمك ليلة العمر",
+   "title_en": "We take the hall empty, we hand you the night of your life",
+   "status": "todo",
+   "look": "B",
+   "slot": "2027-01-21",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "an empty white wedding hall in daylight, bare stage and walkway, truss with moving-head lights overhead",
+     "action": "the empty hall transforms into a finished wedding night: white floral kosha, mirror walkway, chandeliers, warm light",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama walks down the bare walkway of the empty hall",
+     "action": "Lama speaks to camera while walking",
+     "line_ar": "نِسْتَلِم القاعة فاضية…",
+     "sub_en": "We take the hall empty"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama in the PRODA factory beside a white kosha frame being finished, lighting and speaker cases behind",
+     "action": "Lama speaks",
+     "line_ar": "الكوشة من مصنعنا، والإضاءة والصوت من مُعِدّاتنا",
+     "sub_en": "The kosha from our factory, light and sound from our own kit"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama in the hall during the zaffa rehearsal: house lights dim, low fog on the walkway, one spotlight on the entrance",
+     "action": "Lama speaks",
+     "line_ar": "ونسوّي بروفة للزفّة قبل يوصلون الضيوف",
+     "sub_en": "And we rehearse the zaffa before the guests arrive"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close of Lama beside the finished kosha at night",
+     "action": "Lama smiles and speaks",
+     "line_ar": "برودا للأفراح… ونسلّمك ليلة العمر",
+     "sub_en": "PRODA Weddings: the night of your life"
+    }
+   ],
+   "director_notes": {
+    "written": "2026-12-25 by the live session (Shady: «اعمل حاجة بنفس المستوى للافراح» and «ليه كل اللقطات صور… كنت اتمنى يكون فيه حركات»). RUNBOOK 0e applies: every insert is a real Flow clip with motion, no still push-ins.",
+    "facts_source": "weddings.proda-sa.com (read 25 Dec): كوش · ديكور · أثاث · إضاءة · شاشات · صوت; الكوشة من مصنعنا والإضاءة والشاشات والصوت من معداتنا; نسوي بروفة إضاءة وصوت للزفة قبل يجون الضيوف; دخان أرضي وشرارات باردة آمنة; نسّق واحد من أول اجتماع لين الفك. No numbers on the site for weddings: use none.",
+    "rules": [
+     "no faces of a real bride or guests in close-up; a hall without guests or guests seen from behind",
+     "no Christmas or winter imagery: white flowers and crystal only, no snow, no pine, no red-green",
+     "workers wear the black PRODA vest (RUNBOOK 0, reject garbled logos)",
+     "never two Lama shots in a row; an insert between every line",
+     "Lama is a digital host"
+    ],
+    "plan": [
+     {
+      "t": "0.0-1.0",
+      "lama": false,
+      "shot": "detail: a gloved hand clicks the last crystal strand onto the kosha arch; cut on the click",
+      "credits": 9
+     },
+     {
+      "t": "1.0-4.0",
+      "lama": false,
+      "shot": "Flow start/end frames, locked 24 mm, same camera: empty white hall -> the same hall as the finished wedding night; a light sweep crosses as it changes",
+      "credits": 12
+     },
+     {
+      "t": "4.0-6.5",
+      "lama": true,
+      "line": 1
+     },
+     {
+      "t": "6.5-7.5",
+      "lama": false,
+      "shot": "factory: two workers in black PRODA vests lift a white carved kosha panel onto a frame, camera slides left",
+      "credits": 9
+     },
+     {
+      "t": "7.5-10.5",
+      "lama": true,
+      "line": 2
+     },
+     {
+      "t": "10.5-11.5",
+      "lama": false,
+      "shot": "a moving-head light tilts and fires a beam through haze; then a hand slides a fader up on a mixing desk",
+      "credits": 9
+     },
+     {
+      "t": "11.5-14.5",
+      "lama": true,
+      "line": 3
+     },
+     {
+      "t": "14.5-15.5",
+      "lama": false,
+      "shot": "rehearsal: low fog rolls along the mirror walkway, cold sparklers fire on both sides of the kosha (no people)",
+      "credits": 9
+     },
+     {
+      "t": "15.5-16.5",
+      "lama": false,
+      "shot": "slow crane up from the walkway candles to the full kosha and chandeliers",
+      "credits": 9
+     },
+     {
+      "t": "16.5-19.5",
+      "lama": true,
+      "line": 4
+     }
+    ],
+    "budget": "inserts ~66 credits + Lama takes ~60 (with one retake each) = about 2.5 accounts"
+   },
+   "note": "Written 25 Dec by the live session. Lines passed line_check 25 Dec. Slot 23 Jan 18:00 (CALENDAR: free evening). Produce after the insert reshoots of proda-architects and ramadan-photo-spot. | 27 Dec (RUNBOOK 0g): look D -> B (hair-up bun) because opening-giant on 21 Jan is the Lama reel right before it and is also D. | 31 Dec run B: slot 23 Jan -> 21 Jan (swapped with opening-giant for the same-topic rule; 20-22 Jan have no wedding/hall post)."
+  },
+  {
    "n": 20,
    "slug": "opening-giant",
    "pillar": "مجسمات",
    "title_ar": "افتتاحك يحتاج شي يوقف الناس",
    "title_en": "Your opening needs something that stops people",
-   "status": "prepped",
+   "status": "in_progress",
    "shots": [
     {
      "sec": 4,
@@ -2071,8 +2194,8 @@
      "sub_en": "Make your opening the one everyone shares"
     }
    ],
-   "slot": "2027-01-21",
-   "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-29 -> 2027-01-03, 18:00. | 21 Dec: slot 2027-01-03 -> 2027-01-21, 18:00, because Shady approved real-footage factory reels on 25, 27, 28, 30, 31 Dec. | 31 Dec run A leftovers (/u/1 arch, project 94a850a7-2208-43a2-8628-4262ab20531f): 5 product inserts 3 s, pulled to lama/auto/out/opening-giant/shots/ and looked at: og_hook (cloth pulled off a giant teal armchair with gold legs in front of a new shop, crowd turns; good), og_cnc (hot-wire cuts a foam slab, it falls; good), og_spray (worker in black vest spray-paints the giant teal armchair; check vest logo full size), og_mall (giant 7 m teal armchair in a mall atrium, slow move; the allowed 7-m chair fact), og_night (night install, little motion, forklift not visible: weak, maybe drop). Still needed: Lama takes (look D), line_check on all lines (line 3 has ٧ أمتار = allowed fact), the rest of the inserts per a shot plan.",
+   "slot": "2027-01-23",
+   "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-29 -> 2027-01-03, 18:00. | 21 Dec: slot 2027-01-03 -> 2027-01-21, 18:00, because Shady approved real-footage factory reels on 25, 27, 28, 30, 31 Dec. | 31 Dec run A leftovers (/u/1 arch, project 94a850a7-2208-43a2-8628-4262ab20531f): 5 product inserts 3 s, pulled to lama/auto/out/opening-giant/shots/ and looked at: og_hook (cloth pulled off a giant teal armchair with gold legs in front of a new shop, crowd turns; good), og_cnc (hot-wire cuts a foam slab, it falls; good), og_spray (worker in black vest spray-paints the giant teal armchair; check vest logo full size), og_mall (giant 7 m teal armchair in a mall atrium, slow move; the allowed 7-m chair fact), og_night (night install, little motion, forklift not visible: weak, maybe drop). Still needed: Lama takes (look D), line_check on all lines (line 3 has ٧ أمتار = allowed fact), the rest of the inserts per a shot plan. | 31 Dec 14:05 run B: started (look D, /u/2 /u/4 /u/5). SAME-TOPIC: 21 Jan has the LinkedIn sculpture film «ماذا تحت الغطاء؟» (sketch to reveal) -> slot moved 21 Jan -> 23 Jan (22 Jan Dal coffee reel, 24 Jan home decor pieces: no sculpture post on D-1/D/D+1); swapped with proda-weddings-empty-hall (23 -> 21 Jan). Note: 29 Jan YouTube has the real 7-m chair video (6 days later, allowed). Prepped clips: the chair design differs between og_hook (wingback, gold baroque legs), og_spray (modern egg chair) and og_mall (tufted wingback, gold claw legs) -> one hero chair must be fixed and the odd clips redone; og_night dropped; check hook workers' vests (look grey/hi-vis).",
    "look": "D"
   },
   {
@@ -2233,129 +2356,6 @@
    "slot": "2027-01-29",
    "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-27 -> 2026-12-31, 18:00. | 21 Dec: slot 2026-12-31 -> 2027-01-29, 18:00, because Shady approved real-footage factory reels on 25, 27, 28, 30, 31 Dec.",
    "look": "A"
-  },
-  {
-   "n": 22,
-   "slug": "proda-weddings-empty-hall",
-   "pillar": "أفراح",
-   "title_ar": "نستلم القاعة فاضية… ونسلّمك ليلة العمر",
-   "title_en": "We take the hall empty, we hand you the night of your life",
-   "status": "todo",
-   "look": "B",
-   "slot": "2027-01-23",
-   "shots": [
-    {
-     "sec": 4,
-     "mode": "sfx",
-     "scene": "an empty white wedding hall in daylight, bare stage and walkway, truss with moving-head lights overhead",
-     "action": "the empty hall transforms into a finished wedding night: white floral kosha, mirror walkway, chandeliers, warm light",
-     "line_ar": null,
-     "sub_en": null
-    },
-    {
-     "sec": 5,
-     "mode": "sync",
-     "scene": "Lama walks down the bare walkway of the empty hall",
-     "action": "Lama speaks to camera while walking",
-     "line_ar": "نِسْتَلِم القاعة فاضية…",
-     "sub_en": "We take the hall empty"
-    },
-    {
-     "sec": 5,
-     "mode": "sync",
-     "scene": "Lama in the PRODA factory beside a white kosha frame being finished, lighting and speaker cases behind",
-     "action": "Lama speaks",
-     "line_ar": "الكوشة من مصنعنا، والإضاءة والصوت من مُعِدّاتنا",
-     "sub_en": "The kosha from our factory, light and sound from our own kit"
-    },
-    {
-     "sec": 5,
-     "mode": "sync",
-     "scene": "Lama in the hall during the zaffa rehearsal: house lights dim, low fog on the walkway, one spotlight on the entrance",
-     "action": "Lama speaks",
-     "line_ar": "ونسوّي بروفة للزفّة قبل يوصلون الضيوف",
-     "sub_en": "And we rehearse the zaffa before the guests arrive"
-    },
-    {
-     "sec": 4,
-     "mode": "sync",
-     "scene": "medium close of Lama beside the finished kosha at night",
-     "action": "Lama smiles and speaks",
-     "line_ar": "برودا للأفراح… ونسلّمك ليلة العمر",
-     "sub_en": "PRODA Weddings: the night of your life"
-    }
-   ],
-   "director_notes": {
-    "written": "2026-12-25 by the live session (Shady: «اعمل حاجة بنفس المستوى للافراح» and «ليه كل اللقطات صور… كنت اتمنى يكون فيه حركات»). RUNBOOK 0e applies: every insert is a real Flow clip with motion, no still push-ins.",
-    "facts_source": "weddings.proda-sa.com (read 25 Dec): كوش · ديكور · أثاث · إضاءة · شاشات · صوت; الكوشة من مصنعنا والإضاءة والشاشات والصوت من معداتنا; نسوي بروفة إضاءة وصوت للزفة قبل يجون الضيوف; دخان أرضي وشرارات باردة آمنة; نسّق واحد من أول اجتماع لين الفك. No numbers on the site for weddings: use none.",
-    "rules": [
-     "no faces of a real bride or guests in close-up; a hall without guests or guests seen from behind",
-     "no Christmas or winter imagery: white flowers and crystal only, no snow, no pine, no red-green",
-     "workers wear the black PRODA vest (RUNBOOK 0, reject garbled logos)",
-     "never two Lama shots in a row; an insert between every line",
-     "Lama is a digital host"
-    ],
-    "plan": [
-     {
-      "t": "0.0-1.0",
-      "lama": false,
-      "shot": "detail: a gloved hand clicks the last crystal strand onto the kosha arch; cut on the click",
-      "credits": 9
-     },
-     {
-      "t": "1.0-4.0",
-      "lama": false,
-      "shot": "Flow start/end frames, locked 24 mm, same camera: empty white hall -> the same hall as the finished wedding night; a light sweep crosses as it changes",
-      "credits": 12
-     },
-     {
-      "t": "4.0-6.5",
-      "lama": true,
-      "line": 1
-     },
-     {
-      "t": "6.5-7.5",
-      "lama": false,
-      "shot": "factory: two workers in black PRODA vests lift a white carved kosha panel onto a frame, camera slides left",
-      "credits": 9
-     },
-     {
-      "t": "7.5-10.5",
-      "lama": true,
-      "line": 2
-     },
-     {
-      "t": "10.5-11.5",
-      "lama": false,
-      "shot": "a moving-head light tilts and fires a beam through haze; then a hand slides a fader up on a mixing desk",
-      "credits": 9
-     },
-     {
-      "t": "11.5-14.5",
-      "lama": true,
-      "line": 3
-     },
-     {
-      "t": "14.5-15.5",
-      "lama": false,
-      "shot": "rehearsal: low fog rolls along the mirror walkway, cold sparklers fire on both sides of the kosha (no people)",
-      "credits": 9
-     },
-     {
-      "t": "15.5-16.5",
-      "lama": false,
-      "shot": "slow crane up from the walkway candles to the full kosha and chandeliers",
-      "credits": 9
-     },
-     {
-      "t": "16.5-19.5",
-      "lama": true,
-      "line": 4
-     }
-    ],
-    "budget": "inserts ~66 credits + Lama takes ~60 (with one retake each) = about 2.5 accounts"
-   },
-   "note": "Written 25 Dec by the live session. Lines passed line_check 25 Dec. Slot 23 Jan 18:00 (CALENDAR: free evening). Produce after the insert reshoots of proda-architects and ramadan-photo-spot. | 27 Dec (RUNBOOK 0g): look D -> B (hair-up bun) because opening-giant on 21 Jan is the Lama reel right before it and is also D."
   }
  ]
 }
