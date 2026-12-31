@@ -27,7 +27,7 @@ for p in sys.argv[1:]:
             continue
         name, act = m.group(3).strip(), (m.group(7) or '').strip()
         if (KW.search(name) or 'المعارض' in act or ('إطارية' in name and 'المعارض' in act)) and not NOISE.search(name + act):
-            hits[m.group(5)] = dict(status=m.group(1), name=name, published=m.group(4), due=m.group(6), activity=act, doc_fee=m.group(10),
+            hits[m.group(5)] = dict(status=('AWARDED ' if 'مُرسّاة' in name else '') + m.group(1), name=name.replace('مُرسّاة', ''), published=m.group(4), due=m.group(6), activity=act, doc_fee=m.group(10),
                                     link='https://mnaqasat.daall.sa/tender/' + m.group(5))
 for ref, h in sorted(hits.items(), key=lambda x: x[1]['due']):
     print(h['due'], '|', h['status'], '|', h['name'][:160], '|', h['activity'][:40], '| docs SAR', h['doc_fee'], '|', h['link'])
