@@ -1,0 +1,51 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/423 [00:00<?, ?it/s]Loading weights: 100%|██████████| 423/423 [00:00<00:00, 9238.12it/s]
+iftitaahak yihtaaj shay ywaggif annaas    -55.09
+iftitaahuk yihtaaj shay ywaggif annaas    -62.73
+iftitaahika yihtaaj shay ywaggif annaas    -66.77
+ftitaahak yihtaaj shay ywaggif annaas    -51.40
+Loading weights:   0%|          | 0/423 [00:00<?, ?it/s]Loading weights: 100%|██████████| 423/423 [00:00<00:00, 9925.38it/s]
+ywaggif           -70.03
+ywaqqif           -81.17
+yiwaggif          -74.66
+ywakkif           -73.14
+ywaggifu          -76.36
+Loading weights:   0%|          | 0/423 [00:00<?, ?it/s]Loading weights: 100%|██████████| 423/423 [00:00<00:00, 13683.30it/s]
+shay              -77.84
+shayin            -70.16
+shayy             -74.58
+Loading weights:   0%|          | 0/423 [00:00<?, ?it/s]Loading weights: 100%|██████████| 423/423 [00:00<00:00, 5978.94it/s]
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1798716060.026697   16873 face_landmarker_graph.cc:174] Sets FaceBlendshapesGraph acceleration to xnnpack by default.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1798716060.041385   16875 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1798716060.053971   16875 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+/home/claude/proda-media/tools/lama/check_speech.py:90: RuntimeWarning: Mean of empty slice
+  mm = np.nan_to_num(m, nan=np.nanmean(m)); z = lambda x: (x - x.mean()) / (x.std() + 1e-9)
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1396: RuntimeWarning: All-NaN slice encountered
+  return _nanquantile_unchecked(
+frames without face 120
+Traceback (most recent call last):
+  File "/home/claude/proda-media/tools/lama/phone_sync.py", line 47, in <module>
+    t = np.arange(len(g)) / fps + 0.5 / fps; nn = ~np.isnan(g); print('frames without face', int((~nn).sum())); g = np.interp(t, t[nn], g[nn]); med = np.nanmedian(g[g > 0.01]); G = lambda x: np.interp(x, t, g)
+                                                                                                                    ~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+ValueError: array of sample points is empty
+heard : افتتاحك يحتاج شيء يوقف الناس
+script: افتتاحك يحتاج شي يوقف الناس
+speech 1.14s -> 4.66s
+line match 0.98  weak words: []
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1798716072.967622   16914 face_landmarker_graph.cc:174] Sets FaceBlendshapesGraph acceleration to xnnpack by default.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1798716072.975126   16915 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1798716072.987166   16916 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+/home/claude/proda-media/tools/lama/check_speech.py:90: RuntimeWarning: Mean of empty slice
+  mm = np.nan_to_num(m, nan=np.nanmean(m)); z = lambda x: (x - x.mean()) / (x.std() + 1e-9)
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1396: RuntimeWarning: All-NaN slice encountered
+  return _nanquantile_unchecked(
+lipsync corr=-1.00 lag=+0ms mouth-open-in-silence=0% frames-without-face=120
+/home/claude/proda-media/tools/lama/check_speech.py:62: RuntimeWarning: All-NaN slice encountered
+  t = np.arange(len(g)) / fps; med = np.nanmedian(g); out = []
+FAIL (words ok) (LIPSYNC WRONG)

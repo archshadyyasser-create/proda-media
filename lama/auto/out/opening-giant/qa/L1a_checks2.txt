@@ -1,0 +1,16 @@
+shay ywaggif annaas    -55.09
+shayin ywaggif annaas    -69.53
+shayy ywaggif annaas    -58.67
+shayun ywaggif annaas    -73.80
+frames without face 0
+i1.57 f1.61 t1.69 i1.75 t1.83 a1.91 a1.95 h2.07 a2.15 k2.31 y2.45 i2.51 h2.57 t2.67 a2.75 a2.79 j2.89 s2.97 h2.99 a3.07 y3.19 y3.57 w3.65 a3.71 g3.77 g3.83 i3.89 f3.95 a4.03 n4.07 n4.13 a4.19 a4.25 s4.37
+mean letter confidence 0.61
+curve -300:-0.002 -260:-0.000 -220:-0.000 -180:0.000 -140:0.062 -100:0.064 -60:0.060 -20:0.044 +20:0.042 +60:0.018 +100:0.003 +140:0.004 +180:0.017 +220:0.019 +260:0.011 +300:0.003
+best lip offset -100 ms (score 0.064; at 0 ms 0.042); positive = lips later than voice
+PHONE-SYNC FAIL 
+heard : افتتاحك يحتاج شيء يوقف الناس
+script: افتتاحك يحتاج شي يوقف الناس
+speech 1.14s -> 4.66s
+line match 0.98  weak words: []
+lipsync corr=+0.32 lag=+83ms mouth-open-in-silence=26% frames-without-face=0
+PASS (words ok) (lips ok)

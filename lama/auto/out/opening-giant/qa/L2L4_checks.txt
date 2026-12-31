@@ -1,0 +1,24 @@
+khall iftitaahak yitsawwar wyitshaarak   -104.28
+khalli iftitaahak yitsawwar wyitshaarak   -113.19
+khalla iftitaahak yitsawwar wyitshaarak   -107.33
+khall iftitaahuk yitsawwar wyitshaarak   -109.75
+khall iftitaahak yitasawwar wayatashaarak   -125.19
+burst 0.07-1.15 s (1080 ms) INSIDE the used voice
+LEAD FAIL: move the voice in-point past the burst
+large-v3-turbo lama/auto/out/opening-giant/shots/L2_take1.mp4 مجسم[0.00-1.54 0.99] عملاق[1.54-2.14 1.00] بهوية[2.14-2.84 0.99] محلك[2.84-3.36 1.00]
+large-v3 lama/auto/out/opening-giant/shots/L2_take1.mp4 مجسم[0.00-1.42 0.99] عملاق[1.42-2.00 1.00] بهوية[2.00-2.78 0.97] محلك[2.78-3.24 1.00]
+heard : مجسم عملاق بهوية محلك
+script: مجسم عملاق بهوية محلك
+speech 0.66s -> 3.48s
+line match 1.0  weak words: []
+lipsync corr=-1.00 lag=+0ms mouth-open-in-silence=0% frames-without-face=120
+  t = np.arange(len(g)) / fps; med = np.nanmedian(g); out = []
+  mins.append(float(np.nanmin(g[win])) if win.any() else 9.0)
+anchors: مجسم gap@0=nan gap@+0.42s=nan OPEN ; بهوية gap@0=nan gap@+0.42s=nan OPEN ; محلك gap@0=nan gap@+0.42s=nan OPEN
+FAIL (words ok) (LIPSYNC WRONG)
+mujassam imlaag bhawiyyat mahallak    -96.40
+mujassamun imlaagun bhawiyyat mahallak   -134.14
+mujassam imlaaq bihawiyyati mahallik   -111.42
+mujassam imlaag bihawiyyat mahallak   -103.50
+mjassam imlaag bhawiyya mahallak    -89.48
+mujassam imlaak bhawiyyat mahallak    -95.70
