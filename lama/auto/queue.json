@@ -2249,7 +2249,156 @@
    ],
    "slot": "2027-01-24",
    "note": "Moved 18->24 Dec on 15 Dec: booth-3-mistakes took 18 Dec; 24 Dec has no booth post on D-1/D/D+1. | Calendar rebuilt 16 Dec (Shady): slot 2026-12-24 -> 2026-12-28, 18:00. | 21 Dec: slot 2026-12-28 -> 2027-01-24, 18:00, because Shady approved real-footage factory reels on 25, 27, 28, 30, 31 Dec.",
-   "look": "E"
+   "look": "E",
+   "director_notes": {
+    "written": "2026-12-31 by the ad-study task (DIRECTING.md lessons 20-23 of 31 Dec, plus lessons 7, 11, 12, base rules, RUNBOOK 0b/0e/0f/0g). Suggested shot plan for the production run; every take still goes through RUNBOOK 0d.",
+    "line_fix": "Line 4 «أسرع جناح سويناه: ٢٤ ساعة تصنيع و٩ ساعات تركيب» gets a WARN on line_check (ساعات تركيب: same consonant across the word gap, the swallowed-b case of 29 Dec). Use «أَسْرَع جَناح سَوَّيْناه: أَرْبَعَة وعِشْرين ساعَة في المَصْنَع، وتِسِع ساعات في المَوْقِع» (line_check OK 31 Dec; numbers written as words in the prompt), subtitle: Our fastest booth: 24 hours in the factory, 9 hours on site. Same confirmed facts (RUNBOOK 0: fastest booth 24 h build + 9 h install). Line 1 has قبل (the k/g case of 27 Dec): say_check the FULL line; if قبل ties or loses, use «نِبْدَأ بالتَّصْميم… وما نِنَفِّذ إلّا بَعْد اعْتِمادَك» (line_check OK 31 Dec), subtitle: We start with the design, and build nothing until you approve.",
+    "line_tashkeel": [
+     "نِبْدَأ بالتَّصْميم… وتِعْتَمِدَه قَبْل أَيّ تَنْفيذ",
+     "بَعْدَها التَّصْنيع في مَصْنَعْنا بالرِّياض",
+     "والتَّرْكيب في مَوْقِعَك على نَفْس المَقاسات",
+     "أَسْرَع جَناح سَوَّيْناه: أَرْبَعَة وعِشْرين ساعَة في المَصْنَع، وتِسِع ساعات في المَوْقِع"
+    ],
+    "line_romanized": [
+     "nibda' bit-tasmeem… w-ti'tamidah qabl ayy tanfeeth",
+     "ba'dha at-tasnee' fi masna'na bir-riyaadh",
+     "wat-tarkeeb fi mawqi'ak 'ala nafs al-maqaasaat",
+     "asra' janaah sawwaynaah: arba'a w-'ishreen saa'a fil-masna', w-tisi' saa'aat fil-mawqi'"
+    ],
+    "line_note": "All four printed OK on line_check.py (31 Dec). Line 1 starts with ن: check no helping vowel before it. Line 3 مَوْقِعَك: fatha before ك is real dialect (-ak), keep it. Line 4: check_speech converts Whisper digits to words; say_check «arba'a w-'ishreen» and «tisi'» on the FULL line.",
+    "look": "E (navy, straight hair), as in the idea. The Lama reels before it are 21 Jan weddings (B) and 23 Jan opening-giant (D), so no repeat; 18 Jan match-nights is also E, but two reels apart.",
+    "setting": "One booth followed through one day's light: hook at night turning to dawn in the hall, design studio in cool morning daylight, factory at warm noon, install at night under hall work lights, finished booth on opening morning. The booth: a mid-size island stand, white curved walls, warm wood counter, plain colour-block graphics with NO logo, brand name or readable text anywhere (client names banned). Visitors only from behind or far away.",
+    "techniques": [
+     "Saudi Pavilion Expo 2025 (lesson 22): the day's light is the clock. Each step keeps its own time of day in every shot, so time passes without a clock or text in frame",
+     "Alif Yaa (lesson 23): the constant viewer. Lama's two wide shots put her in the same spot (left third, full body, back or three-quarter back) looking at the stage in front of her; the frame repeats, the world changes. Her line plays as voice-over there",
+     "EDB ASMR Of Progress (lesson 20): one label, one sound per step. Small step labels in a fixed spot bottom-centre, added in the edit (التصميم / المصنع / التركيب); each step opens on a macro insert whose sound is its signature (pen tick, CNC whine, cam-lock click); near silence just before the first one",
+     "Jan De Nul World Builders (lesson 21): the crew assembles (one worker in the bare night hall, the crew walks in behind him and lines up) and small-then-huge (macro of the tape measure straight to a top-down from the truss, no medium between)",
+     "Older lessons: hook = the end result first (time-lapse on the taped outline), bookend = the same locked frame on opening morning (match-nights); one insert per spoken step word, cut on the first syllable (base rules); one object through stages (lesson 7: the same white curved panel is cut, carried, fixed); a small hand action as the opener (lesson 11)"
+    ],
+    "plan": [
+     {
+      "t": "0.0-0.6",
+      "size": "detail",
+      "lama": false,
+      "frame_spec": "macro, 50 mm, floor level, empty hall at night, cool work light",
+      "shot": "a gloved hand of a worker in a black PRODA vest snaps a chalk line on the bare hall floor along the taped booth outline; a puff of chalk; the snap SFX alone, no music"
+     },
+     {
+      "t": "0.6-3.4",
+      "size": "wide, LOCKED, high angle (hook frame = bookend frame)",
+      "lama": false,
+      "frame_spec": "24 mm, locked, 6 m high on the hall gallery looking down at 35 degrees; Flow start/end frames: empty taped outline at night -> finished booth at dawn",
+      "shot": "fast time-lapse: crew in black PRODA vests carry and raise the white curved walls on the outline, the counter rolls in, the booth lights switch on; the hall light turns from night work light to dawn through the high windows",
+      "line": "(SFX and percussion only; J-cut: line 1 starts at 3.0 over the tail)"
+     },
+     {
+      "t": "3.4-6.2",
+      "size": "full body, constant-viewer frame 1",
+      "lama": true,
+      "frame_spec": "35 mm, 5 m away, slow dolly in; cool morning daylight in a design studio; Lama on the left third",
+      "shot": "Lama (look E) walks to a large wall screen showing the 3D render of the same white booth turning slowly, then turns three-quarter to camera and opens one hand toward it",
+      "line": "نبدأ بالتصميم… (on camera only if phone_sync passes at this size, else VO); label: التصميم"
+     },
+     {
+      "t": "6.2-7.4",
+      "size": "close",
+      "lama": false,
+      "frame_spec": "85 mm, top-down 60 degrees, desk in the same morning light, render soft on the screen behind",
+      "shot": "a hand with a pen ticks the corner of a printed booth elevation (lines only, no readable words or numbers); the pen-tick SFX",
+      "line": "وتعتمده قبل أي تنفيذ (VO)"
+     },
+     {
+      "t": "7.4-8.2",
+      "size": "detail macro",
+      "lama": false,
+      "frame_spec": "100 mm macro, warm noon light from factory skylights; percussion enters on this cut",
+      "shot": "a CNC bit cuts the curved edge of a white booth panel, chips fly toward the lens; the CNC whine is the step's sound",
+      "line": "بعدها التصنيع (cut on «at-tas»); label: المصنع"
+     },
+     {
+      "t": "8.2-9.0",
+      "size": "medium",
+      "lama": false,
+      "frame_spec": "28 mm, slow slide left, same noon light",
+      "shot": "two workers in black PRODA vests lift the same curved white panel off the CNC bed onto a trolley",
+      "line": "في مصنعنا (cut on «mas»)"
+     },
+     {
+      "t": "9.0-11.0",
+      "size": "wide, full body from behind, constant-viewer frame 2",
+      "lama": true,
+      "frame_spec": "28 mm, same composition as shot 3 (Lama left third, full body), camera tracks slowly behind her",
+      "shot": "Lama, seen from behind and three-quarter back, walks down the factory aisle past the booth parts standing wrapped and ready on trolleys, workers in black PRODA vests strapping them (no lip sync needed)",
+      "line": "بالرياض (VO)"
+     },
+     {
+      "t": "11.0-11.7",
+      "size": "detail macro",
+      "lama": false,
+      "frame_spec": "100 mm macro, night, hall work light, cool",
+      "shot": "a gloved hand turns a cam lock that joins two white panels; a sharp metal click is the step's sound",
+      "line": "والتركيب (cut on «wat-tar»); label: التركيب"
+     },
+     {
+      "t": "11.7-13.5",
+      "size": "wide, LOW ANGLE, locked (the crew assembles)",
+      "lama": false,
+      "frame_spec": "20 mm, camera at knee height, bare hall at night with the stacked parts",
+      "shot": "one worker in a black PRODA vest stands arms crossed in the bare night hall in front of the stacked booth parts; the rest of the crew in black PRODA vests walks into frame behind him and lines up",
+      "line": "في موقعك (VO)"
+     },
+     {
+      "t": "13.5-14.3",
+      "size": "detail",
+      "lama": false,
+      "frame_spec": "85 mm, along the installed wall edge",
+      "shot": "a tape measure is pulled along the installed curved wall; a tablet beside it shows the drawing's dimension line (lines only, no readable numbers)",
+      "line": "على نفس المقاسات (cut on «al-ma»)"
+     },
+     {
+      "t": "14.3-15.1",
+      "size": "extreme wide, top-down (small, then huge)",
+      "lama": false,
+      "frame_spec": "16 mm, straight down from the hall truss, crew tiny around the booth; full music bed starts on this cut",
+      "shot": "the complete booth from above at night, crew stepping back; the booth lights switch on all at once with a deep clunk"
+     },
+     {
+      "t": "15.1-17.9",
+      "size": "medium close (Lama's ONE closer shot)",
+      "lama": true,
+      "frame_spec": "50 mm, slow push in, FACE SIZE method; opening morning, daylight; the finished booth soft behind her with first visitors seen from behind",
+      "shot": "Lama, standing at the corner of the finished booth, turns to camera with a proud smile",
+      "line": "أسرع جناح سويناه: (on camera)"
+     },
+     {
+      "t": "17.9-18.9",
+      "size": "medium (reuse a second take of shot 6)",
+      "lama": false,
+      "frame_spec": "same factory noon light",
+      "shot": "workers in black PRODA vests wheel the wrapped parts out of the factory door toward a truck; edit label «٢٤ ساعة · المصنع»",
+      "line": "أربعة وعشرين ساعة في المصنع (VO, cut on «ar»)"
+     },
+     {
+      "t": "18.9-19.9",
+      "size": "wide (reuse the fastest part of the hook time-lapse)",
+      "lama": false,
+      "frame_spec": "hook frame, night",
+      "shot": "the walls rise on the outline in time-lapse; edit label «٩ ساعات · الموقع»",
+      "line": "وتسع ساعات في الموقع (VO, cut on «w-ti»)"
+     },
+     {
+      "t": "19.9-22.5",
+      "size": "wide, LOCKED (bookend = hook frame)",
+      "lama": false,
+      "frame_spec": "same camera and lens as the hook, opening morning, daylight through the high windows",
+      "shot": "the finished booth with the first visitors seen from behind walking in, one stops at the counter; a staff member's hand sets a coffee cup on the counter; then the endcard",
+      "line": "(L-cut: music resolves, no new line)"
+     }
+    ],
+    "sound": "Three steps (lesson 8 and lesson 20): chalk snap alone on the opener; pen tick in the design step; percussion enters on the CNC cut; cam-lock click; full bed on the top-down lights-on. Original or library music only (tools/lama/music).",
+    "budget": "Inserts (3 s Omni Flash from free Nano Banana frames, RUNBOOK 0e): chalk snap, hook time-lapse (start/end frames), pen tick, CNC, panel lift, cam lock, crew assembles, tape measure, top-down lights-on, bookend = 10. Shots 13 and 14 reuse second takes of shot 6 and the hook. Make the bookend from the hook's end frame edited to morning with visitors in Nano Banana. Lama takes: 3 (design studio turn, factory walk from behind, closer at the booth). Spend credits first on the hook time-lapse and the crew-assembles shot.",
+    "rules_check": "Product (the booth, its parts, the factory, the crew) is the main subject in 12 of 15 shots; Lama moves in all three of her shots (walks and turns, walks from behind, turns to camera), two are wide or full body, only one face shot (RUNBOOK 0g); every worker in a black PRODA vest, logos soft; factory = «مصنع»; no client names, logos or readable text on the booth, screen, drawing or tablet; no Christmas or winter imagery (white walls with warm wood, no red-green pairs, no snow); numbers only 24 h and 9 h, which are on the confirmed list."
+   }
   },
   {
    "n": 15,
