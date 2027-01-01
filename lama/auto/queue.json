@@ -2028,7 +2028,7 @@
    "pillar": "أفراح",
    "title_ar": "نستلم القاعة فاضية… ونسلّمك ليلة العمر",
    "title_en": "We take the hall empty, we hand you the night of your life",
-   "status": "in_progress",
+   "status": "scheduled",
    "look": "B",
    "slot": "2027-01-21",
    "shots": [
@@ -2143,7 +2143,15 @@
     ],
     "budget": "inserts ~66 credits + Lama takes ~60 (with one retake each) = about 2.5 accounts"
    },
-   "note": "Written 25 Dec by the live session. Lines passed line_check 25 Dec. Slot 23 Jan 18:00 (CALENDAR: free evening). Produce after the insert reshoots of proda-architects and ramadan-photo-spot. | 27 Dec (RUNBOOK 0g): look D -> B (hair-up bun) because opening-giant on 21 Jan is the Lama reel right before it and is also D. | 31 Dec run B: slot 23 Jan -> 21 Jan (swapped with opening-giant for the same-topic rule; 20-22 Jan have no wedding/hall post). | 1 Jan 2027 run B (fired 14:24 UTC = 17:24 Riyadh, 4 h late; no run A today): started, look B. Gap check 1-11 Jan: no gap day."
+   "note": "Written 25 Dec by the live session. Lines passed line_check 25 Dec. Slot 23 Jan 18:00 (CALENDAR: free evening). Produce after the insert reshoots of proda-architects and ramadan-photo-spot. | 27 Dec (RUNBOOK 0g): look D -> B (hair-up bun) because opening-giant on 21 Jan is the Lama reel right before it and is also D. | 31 Dec run B: slot 23 Jan -> 21 Jan (swapped with opening-giant for the same-topic rule; 20-22 Jan have no wedding/hall post). | 1 Jan 2027 run B (fired 14:24 UTC = 17:24 Riyadh, 4 h late; no run A today): started, look B. Gap check 1-11 Jan: no gap day. | 1 Jan run B: SCHEDULED 21 Jan. Metricool reel 497876380 (IG REEL + TikTok + YT Short 18:00, cover set), story 497876410 (18:30); no LinkedIn (21 Jan already has the RIHLA film). SAME-TOPIC 20-22 Jan: 20 Jan Founding Day stage for entities + Cityscape, 21 Jan Founding Day packages + sculpture film, 22 Jan Dal coffee: no wedding/hall post. Lines used: L1 «نِسْتَلِم القاعَة فاضْيَة…» (VO), L2 «الكوشَة مِن مَصْنَعْنا، والإضاءَة والصّوت مِن مُعِدّاتْنا» (sync), L3 «وِنْسَوّي بْروفَة لِلزَّفَّة، والضُّيوف لِسّا ما وَصَلوا» (VO, back view), L4 «وِنْسَلِّمَك لَيْلَة العُمُر» (sync, take 2; take 1 «إحنا برودا للأفراح…» rejected: tanween on برودا). Reel lama/auto/out/proda-weddings-empty-hall/PRODA_Lama_proda-weddings-empty-hall.mp4 (25.3 s), cover.jpg, story.jpg, make.py. Flow projects: /u/5 787a84a2, /u/3 61fee89f, /u/0 bb2f339b, /u/1 2ff95830.",
+   "scheduled": {
+    "reel": "2027-01-21 18:00",
+    "story": "2027-01-21 18:30",
+    "metricool": [
+     497876380,
+     497876410
+    ]
+   }
   },
   {
    "n": 20,
@@ -2204,7 +2212,7 @@
    "pillar": "معارض",
    "title_ar": "كم ياخذ تنفيذ الجناح؟",
    "title_en": "How long does a booth take?",
-   "status": "todo",
+   "status": "prepped",
    "shots": [
     {
      "sec": 4,
@@ -2248,7 +2256,7 @@
     }
    ],
    "slot": "2027-01-24",
-   "note": "Moved 18->24 Dec on 15 Dec: booth-3-mistakes took 18 Dec; 24 Dec has no booth post on D-1/D/D+1. | Calendar rebuilt 16 Dec (Shady): slot 2026-12-24 -> 2026-12-28, 18:00. | 21 Dec: slot 2026-12-28 -> 2027-01-24, 18:00, because Shady approved real-footage factory reels on 25, 27, 28, 30, 31 Dec.",
+   "note": "Moved 18->24 Dec on 15 Dec: booth-3-mistakes took 18 Dec; 24 Dec has no booth post on D-1/D/D+1. | Calendar rebuilt 16 Dec (Shady): slot 2026-12-24 -> 2026-12-28, 18:00. | 21 Dec: slot 2026-12-28 -> 2027-01-24, 18:00, because Shady approved real-footage factory reels on 25, 27, 28, 30, 31 Dec. | 1 Jan run B leftovers (PREPPED): 4 inserts pulled to lama/auto/out/booth-timeline/shots/ and looked at: hook.mp4 (4 s, /u/0 project bb2f339b, start/end frames: empty taped plot at night -> finished white curved island booth at dawn, crew in black work tops time-lapse; good, no logos or text), crew.mp4 (3 s, /u/1 project 2ff95830: one worker in black vest on the taped plot, five more walk in and line up; good), chalk.mp4 (3 s, /u/0: chalk-line snap; use only 0.4-1.3 s, the dust grows into an unreal blue smoke cloud after 1.5 s), cnc.mp4 (3 s, /u/1: CNC bit cutting a curved white MDF panel, chips fly; good, bit moves little). Camera note: the hook is eye-level-ish from ~3 m, not the 6 m gallery angle in the plan; bookend must reuse the hook's last frame. Still needed: 3 Lama takes (look E), pen tick, panel lift, cam lock, tape measure, top-down lights-on.",
    "look": "E",
    "director_notes": {
     "written": "2026-12-31 by the ad-study task (DIRECTING.md lessons 20-23 of 31 Dec, plus lessons 7, 11, 12, base rules, RUNBOOK 0b/0e/0f/0g). Suggested shot plan for the production run; every take still goes through RUNBOOK 0d.",
