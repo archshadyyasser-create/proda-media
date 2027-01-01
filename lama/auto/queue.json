@@ -2459,7 +2459,166 @@
    ],
    "slot": "2027-01-26",
    "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-26 -> 2026-12-30, 18:00. | 21 Dec: slot 2026-12-30 -> 2027-01-26, 18:00, because Shady approved real-footage factory reels on 25, 27, 28, 30, 31 Dec.",
-   "look": "C"
+   "look": "C",
+   "director_notes": {
+    "written": "2027-01-01 by the ad-study task (DIRECTING.md lessons 24-27 of 1 Jan 2027, plus lessons 8, 17, 18, 20, 21, base rules, RUNBOOK 0b/0e/0f/0g). Suggested shot plan for the production run; every take still goes through RUNBOOK 0d.",
+    "line_fix": "Line 4 «قول لنا وين ومتى… ونختار لك الأنسب» gets a WARN on line_check (قول لنا: the same consonant across the word gap, the swallowed-b case of 29 Dec). Use «عَلِّمْنا وين ومَتى… ونِخْتار لَك الأَنْسَب» (Saudi «علّمنا» = tell us; line_check OK 1 Jan 2027), subtitle: Tell us where and when, we pick the right one. Lines 1-3 unchanged.",
+    "line_tashkeel": [
+     "الفُوم خَفيف وسَريع… لِلدّاخِل والفَعالِيّات القَصيرَة",
+     "الفايْبَر أَقْوى… ويْعيش بَرّا تَحْت الشَّمْس",
+     "وكْثير نِجْمَعْهُم: قَلْب فُوم وطَبَقَة فايْبَر",
+     "عَلِّمْنا وين ومَتى… ونِخْتار لَك الأَنْسَب"
+    ],
+    "line_romanized": [
+     "al-foom khafeef w-saree'… lid-daakhil wal-fa'aaliyyaat al-gaseera",
+     "al-faaybar agwa… w-y'eesh barra taht ash-shams",
+     "w-ktheer nijma'hum: galb foom w-tabaga faaybar",
+     "'allimna ween w-mata… w-nikhtaar lak al-ansab"
+    ],
+    "line_note": "All four printed OK on line_check.py (1 Jan 2027). Many ق (القصيرة, أقوى, قلب, طبقة): the Najdi g is wanted; say_check each on the FULL line with the k and q variants (the k/g case of 27 Dec). Line 2 ويْعيش: check no helping vowel (wi-y'eesh) is added. Line 4 عَلِّمْنا: shadda on ل must be heard ('allimna, not 'alimna). No numbers in any line.",
+    "look": "C (low ponytail, the factory variant), as in the idea. The Lama reels before it are 23 Jan opening-giant (D) and 24 Jan booth-timeline (E), so no repeat.",
+    "setting": "Same shape, two materials: one crescent sculpture (about head height, on a low plinth) made twice in the PRODA factory in Riyadh: one raw matte WHITE FOAM, one glossy GOLD FIBERGLASS. Foam step in cool morning factory light, fiberglass step in warm noon light, the outdoor plaza at harsh noon then evening. No readable text, logos or brand names anywhere (client names banned); visitors from behind or far. Do not say or imply that a real PRODA project (the horse, the chair) was made in either material: that is not on the confirmed list.",
+    "techniques": [
+     "Dr. Martens Made Strong (lesson 25): the question over the action. The hook is the product already moving (a knuckle knocking on each crescent) with «فوم؟» then «ولا فايبر؟» laid over it as handwritten-style gold edit text, not on a black card",
+     "Al Shakreen (lesson 26): the light turns, the piece stays. One locked start/end-frame shot of the gold fiberglass crescent on an outdoor plaza: harsh noon sun -> evening with warm uplights and families; a child running up to it is the one motion accent in the last half second",
+     "Autodesk Makers (lesson 24): the drawing in the room (a thin gold line drawing of the crescent floats beside the raw foam block, added in the edit), low angle across the model (palm slap on the fiberglass), and the end card «نصنع» with product words rolling past it",
+     "Fevicol Sofa (lesson 27): the piece as the witness, used as a short reprise: the same fiberglass crescent in the same locked frame on two occasions (afternoon, evening) inside the plaza shot",
+     "Older lessons: match cut on the same hand position between the two knocks (lesson 18); one sound per material (lesson 20: dull tap vs hard knock, hot-wire hiss, brush of resin); test it on camera (lesson 17: the palm slap and the one-hand lift prove the claims); constant viewer, Lama full body in the left third (lesson 23); small then huge (lesson 21)"
+    ],
+    "plan": [
+     {
+      "t": "0.0-0.8",
+      "size": "detail",
+      "lama": false,
+      "frame_spec": "85 mm macro, side-on, knuckles in the right third, raw WHITE FOAM surface filling the frame, cool factory light",
+      "shot": "a hand in a black PRODA work glove knocks twice on the white foam crescent; the foam gives a dull, soft tap (SFX alone, no music)",
+      "line": "edit text, handwritten gold: «فوم؟»"
+     },
+     {
+      "t": "0.8-1.6",
+      "size": "detail (match cut)",
+      "lama": false,
+      "frame_spec": "same lens, angle and hand position as shot 1, glossy GOLD FIBERGLASS surface with a soft reflection of the factory",
+      "shot": "the same gloved hand knocks twice on the gold fiberglass crescent; a hard, solid knock",
+      "line": "edit text: «ولا فايبر؟»"
+     },
+     {
+      "t": "1.6-3.6",
+      "size": "wide, locked (hook frame = bookend frame)",
+      "lama": false,
+      "frame_spec": "24 mm, locked, eye level from 5 m, factory floor, the two crescents side by side on plinths, white left, gold right",
+      "shot": "a worker in a black PRODA vest steps back from between the two crescents; behind them the factory works (a hot-wire table, a spray booth door)",
+      "line": "(SFX; J-cut: line 1 starts at 3.2 over the tail)"
+     },
+     {
+      "t": "3.6-6.0",
+      "size": "full body, constant-viewer frame (Lama shot 1)",
+      "lama": true,
+      "frame_spec": "28 mm, 5 m away, slow dolly back, cool morning factory light, Lama on the left third, a stack of white foam blocks beside her",
+      "shot": "Lama (look C) walks in, picks up a large white foam crescent with ONE hand without effort and turns three-quarter to camera holding it up; a thin gold line drawing of the crescent appears beside the raw blocks for 1 s (edit overlay)",
+      "line": "الفوم خفيف (on camera only if phone_sync passes at this size, else VO)"
+     },
+     {
+      "t": "6.0-6.8",
+      "size": "detail macro",
+      "lama": false,
+      "frame_spec": "100 mm macro, cool light, the wire glowing faintly",
+      "shot": "a hot-wire cutter slides through a white foam block along the crescent curve, a smooth foam curl falls away; the wire hiss is the step's sound",
+      "line": "وسريع (cut on «wa-sa»)"
+     },
+     {
+      "t": "6.8-7.8",
+      "size": "wide",
+      "lama": false,
+      "frame_spec": "20 mm, slow crane down, an indoor hotel ballroom or mall atrium, warm event lighting",
+      "shot": "the white foam crescent, now painted pearl and lit, stands in an indoor event space as guests seen from behind walk past and one takes a photo",
+      "line": "للداخل (cut on «lid-daa»)"
+     },
+     {
+      "t": "7.8-8.8",
+      "size": "medium",
+      "lama": false,
+      "frame_spec": "35 mm, slow slide, the same event space after the event, house lights up",
+      "shot": "two workers in black PRODA vests lift the foam crescent off its plinth easily and carry it out toward the loading door",
+      "line": "والفعاليات القصيرة (cut on «wal-fa»)"
+     },
+     {
+      "t": "8.8-9.6",
+      "size": "detail macro",
+      "lama": false,
+      "frame_spec": "100 mm macro, warm noon light from factory skylights; percussion enters on this cut",
+      "shot": "a gloved hand brushes resin over fiberglass mat on the crescent form, the mat darkens as it soaks; the brush sound",
+      "line": "الفايبر (cut on «al-faay»)"
+     },
+     {
+      "t": "9.6-10.6",
+      "size": "close, LOW ANGLE across the piece",
+      "lama": false,
+      "frame_spec": "35 mm at plinth height, looking across the glossy gold crescent, a worker in a black PRODA vest soft behind it",
+      "shot": "the worker slaps the flat of his palm on the gold fiberglass; a hard, solid sound, nothing moves",
+      "line": "أقوى (cut on «ag»)"
+     },
+     {
+      "t": "10.6-12.6",
+      "size": "full body from behind (Lama shot 2)",
+      "lama": true,
+      "frame_spec": "28 mm, same composition as shot 4 (Lama left third, full body), outdoor city plaza at harsh noon, hard shadows",
+      "shot": "Lama, seen three-quarter back, walks across the sunlit plaza toward the gold fiberglass crescent on its plinth and opens one hand toward it (no lip sync needed)",
+      "line": "ويعيش برا (VO)"
+     },
+     {
+      "t": "12.6-14.4",
+      "size": "wide, LOCKED, start/end frames (the light turns, the piece stays)",
+      "lama": false,
+      "frame_spec": "24 mm, locked, 6 m high on a building edge looking down at 30 degrees; Flow start frame: empty plaza at harsh noon; end frame: the same plaza in the evening, warm uplights on the crescent, families around it",
+      "shot": "time passes in one shot: shadows swing, the sun drops, the uplights switch on, people gather; the crescent is unchanged; in the last half second a child runs up to it",
+      "line": "تحت الشمس (VO, cut on «taht»)"
+     },
+     {
+      "t": "14.4-15.2",
+      "size": "detail",
+      "lama": false,
+      "frame_spec": "85 mm, cool-warm mixed factory light",
+      "shot": "a CNC foam-milling head carves the crescent shape out of a big white foam block, foam dust in the light",
+      "line": "وكثير نجمعهم: قلب فوم (cut on «galb»)"
+     },
+     {
+      "t": "15.2-16.6",
+      "size": "medium, slow orbit",
+      "lama": false,
+      "frame_spec": "35 mm, slow 30-degree orbit, warm noon light",
+      "shot": "a worker in a black PRODA vest lays a wet fiberglass sheet over the white foam core: one half of the crescent white foam, the other half already coated; Lama stands soft in the background with her hand on the plinth",
+      "line": "وطبقة فايبر (cut on «wa-ta»)"
+     },
+     {
+      "t": "16.6-19.4",
+      "size": "medium close (Lama's ONE closer shot)",
+      "lama": true,
+      "frame_spec": "50 mm, slow push in, FACE SIZE method; factory at the two finished crescents, the gold one soft behind her shoulder",
+      "shot": "Lama turns from the gold crescent to camera with a warm smile and a small open-hand gesture",
+      "line": "علّمنا وين ومتى… (on camera)"
+     },
+     {
+      "t": "19.4-21.8",
+      "size": "wide, LOCKED (bookend = hook frame)",
+      "lama": false,
+      "frame_spec": "same camera and lens as shot 3",
+      "shot": "the two crescents side by side again, white and gold, with the half-coated one now between them; the worker's gloved hand sets a small pencil sketch of the crescent on the white plinth",
+      "line": "ونختار لك الأنسب (VO, L-cut; music resolves)"
+     },
+     {
+      "t": "21.8-23.5",
+      "size": "end card",
+      "lama": false,
+      "frame_spec": "black, edit only",
+      "shot": "«نصنع» fixed, with words rolling past it, one per 0.3 s: مجسمات / هلال / حروف / بوابات / ديكور (PRODA products only), then the PRODA endcard",
+      "line": "(music tail)"
+     }
+    ],
+    "sound": "One sound per material (lessons 20 and 25): dull foam tap then hard fiberglass knock alone on the hook; hot-wire hiss on the foam step; percussion enters on the resin-brush cut; hard palm slap; soft evening crowd under the plaza time-lapse; full bed only on the last two shots. Original or library music only (tools/lama/music).",
+    "budget": "Inserts (3 s Omni Flash from free Nano Banana frames, RUNBOOK 0e): foam knock, fiberglass knock (same frame, material swapped in Nano Banana), factory wide (also the bookend, second take with the half-coated piece added), hot-wire, indoor event, carry-out, resin brush, palm slap, plaza time-lapse (start/end frames), CNC foam carving, coating over the core = 11. Lama takes: 3 (factory walk and one-hand lift, plaza walk from behind, closer at the crescents). Spend credits first on the two knock shots (the hook) and the plaza time-lapse.",
+    "rules_check": "Product (the two crescents, foam and fiberglass work, the factory, the crew) is the main subject in 13 of 16 shots; Lama moves in all three of her shots (walks in and lifts, walks across the plaza from behind, turns to camera), two are full body, only one face shot (RUNBOOK 0g); every worker in a black PRODA vest, logos soft; factory = «مصنع»; no client names, logos or readable text; no Christmas or winter imagery (gold and white crescent, no red-green pairs, no snow, the evening plaza is warm Ramadan-style, not festive winter lights); no numbers in the lines, edit text or labels; no claim about which material a real past project used."
+   }
   },
   {
    "n": 16,
