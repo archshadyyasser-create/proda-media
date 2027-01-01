@@ -1,0 +1,37 @@
+== L4
+Loading weights:   0%|          | 0/423 [00:00<?, ?it/s]Loading weights: 100%|██████████| 423/423 [00:00<00:00, 9521.51it/s]
+brooda lil afraah winsallimak laylat al umur   -122.84
+broodan lil afraah winsallimak laylat al umur   -124.98
+barooda lil afraah winsallimak laylat al umur   -132.96
+brooda lil afraah wnsallimak laylat al umur   -118.45
+brooda lil afraah winsallimuk laylat al umur   -131.56
+brooda lil afraah winsallimak laylatan al umur   -141.74
+== L4b
+Loading weights:   0%|          | 0/423 [00:00<?, ?it/s]Loading weights: 100%|██████████| 423/423 [00:00<00:00, 36995.45it/s]
+ihna brooda lil afraah winsallimak laylat al umur   -122.84
+ahna brooda lil afraah winsallimak laylat al umur   -117.52
+nihna brooda lil afraah winsallimak laylat al umur   -133.83
+== L3
+Loading weights:   0%|          | 0/423 [00:00<?, ?it/s]Loading weights: 100%|██████████| 423/423 [00:00<00:00, 7379.12it/s]
+brofa lizzaffa waddiyoof lissa ma wasalaw   -145.61
+brofa izzaffa waddiyoof lissa ma wasalaw   -146.67
+brofal zaffa waddiyoof lissa ma wasalaw   -130.81
+brofa lizzaffa waddiyoof lissa ma wislaw   -147.17
+brofatan lizzaffa waddiyoof lissa ma wasalaw   -170.32
+Loading weights:   0%|          | 0/423 [00:00<?, ?it/s]Loading weights: 100%|██████████| 423/423 [00:00<00:00, 19126.68it/s]
+winsawwi brofa lizzaffa waddiyoof lissa ma wasalaw   -145.61
+insawwi brofa lizzaffa waddiyoof lissa ma wasalaw   -150.28
+wnsawwi brofa lizzaffa waddiyoof lissa ma wasalaw   -137.66
+== L2
+Loading weights:   0%|          | 0/423 [00:00<?, ?it/s]Loading weights: 100%|██████████| 423/423 [00:00<00:00, 9070.04it/s]
+masnana wal idaaa was sawt min muiddaatna   -107.75
+masnaana wal idaaa was sawt min muiddaatna   -110.54
+masnanaa wal idaaaa was sawt min muidaatna   -110.44
+masnana wal idaaatu was sawt min muiddaatna   -121.85
+== L1
+Loading weights:   0%|          | 0/423 [00:00<?, ?it/s]Loading weights: 100%|██████████| 423/423 [00:00<00:00, 7246.92it/s]
+nistalim al gaaa faadya    -42.80
+nistalim al qaaa faadya    -40.11
+anistalim al gaaa faadya    -50.77
+nistalimu al gaaa faadya    -53.50
+nistalim al gaaa faadiya    -51.05

@@ -6,8 +6,11 @@ a small result comes back inline instead of being saved to a file."""
 import sys,re,glob,gzip,hashlib,base64
 out,sha,name,n=sys.argv[1],sys.argv[2],sys.argv[3],int(sys.argv[4])
 c={}
-for f in glob.glob('/root/.claude/projects/*/*/tool-results/*.txt')+glob.glob('/root/.claude/projects/*/*/tool-results/*.json'):
-    for i,b in re.findall(r'CHK'+re.escape(name)+r'#(\d+):([A-Za-z0-9+/=]*);',open(f,errors='ignore').read()): c[int(i)]=b
+import os,time
+for f in [f for f in glob.glob('/root/.claude/projects/*/*/tool-results/*.txt')+glob.glob('/root/.claude/projects/*/*/tool-results/*.json') if time.time()-os.path.getmtime(f)<3600]:
+    t=open(f,errors='ignore').read()
+    if 'CHK'+name+'#' not in t: continue
+    for i,b in re.findall(r'CHK'+re.escape(name)+r'#(\d+):([A-Za-z0-9+/=]*);',t): c[int(i)]=b
 miss=[i for i in range(n) if i not in c]
 if miss: print('MISSING',miss); sys.exit(1)
 s=''.join(c[i] for i in range(n)); d=gzip.decompress(base64.b64decode(s+'='*(-len(s)%4)))

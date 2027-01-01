@@ -68,6 +68,12 @@ for _a, _b in zip(_ws, _ws[1:]):
     if _a and _b and _a[-1] == _b[0] and _a[-1] not in 'اويىةءه' and not _b.startswith('ال'):
         print(f'WARN {_a} {_b}: the same consonant ends one word and starts the next - the b of ترحب بضيوفك was swallowed (29 Dec), '
               f'بدت تمتلي came out fine the same day. Prefer a rewrite; else say_check the line with the second consonant dropped')
+# 1 Jan 2027 run B: «إِحْنا بْرودا لِلأَفْراح» was spoken broodan (tanween on the brand after «إحنا»): both large Whisper models wrote
+# «بروداً» and say_check gave broodan only -2.1 below brooda (a letter that is not spoken costs about -10). Never put the brand
+# name right after «إحنا» (a nominal sentence invites the formal nunation); leave the brand to the endcard or say «مع برودا» at the very end.
+for _a, _b in zip(_ws, _ws[1:]):
+    if _a in ('احنا', 'إحنا', 'حنا', 'نحن') and _b.startswith('برود'):
+        bad.append(f'{_a} {_b}: the brand right after «إحنا» was spoken with tanween (broodan, 1 Jan 2027) - rewrite without it')
 for b in bad: print('FAIL', b)
 print('OK - line can be generated' if not bad else f'{len(bad)} problem(s): rewrite before spending credits')
 sys.exit(1 if bad else 0)

@@ -1,0 +1,20 @@
+heard : الكوشة من مصنعنا والإضاءة والصوت من معداتنا
+script: الكوشَة مِن مَصْنَعْنا، والإضاءَة والصّوت مِن مُعِدّاتْنا
+speech 0.02s -> 4.42s
+line match 1.0  weak words: []
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1798816243.809945   11924 face_landmarker_graph.cc:174] Sets FaceBlendshapesGraph acceleration to xnnpack by default.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1798816243.815427   11925 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1798816243.827239   11925 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+/home/claude/proda-media/tools/lama/check_speech.py:97: RuntimeWarning: Mean of empty slice
+  mm = np.nan_to_num(m, nan=np.nanmean(m)); z = lambda x: (x - x.mean()) / (x.std() + 1e-9)
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1396: RuntimeWarning: All-NaN slice encountered
+  return _nanquantile_unchecked(
+lipsync corr=-1.00 lag=+0ms mouth-open-in-silence=0% frames-without-face=120
+/home/claude/proda-media/tools/lama/check_speech.py:69: RuntimeWarning: All-NaN slice encountered
+  t = np.arange(len(g)) / fps; med = np.nanmedian(g); out = []
+/home/claude/proda-media/tools/lama/check_speech.py:76: RuntimeWarning: All-NaN slice encountered
+  mins.append(float(np.nanmin(g[win])) if win.any() else 9.0)
+anchors: من gap@0=nan gap@+0.42s=nan OPEN ; مصنعنا gap@0=nan gap@+0.42s=nan OPEN ; من gap@0=nan gap@+0.42s=nan OPEN ; معداتنا gap@0=nan gap@+0.42s=nan OPEN
+FAIL (words ok) (LIPSYNC WRONG)

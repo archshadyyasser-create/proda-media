@@ -1,0 +1,185 @@
+{
+ "shots": [
+  {
+   "file": "shots/crystal.mp4",
+   "in": 0.0,
+   "len": 1.2,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/L1_take1.mp4",
+   "in": 2.625,
+   "len": 1.3666666666666667,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/hook_take1.mp4",
+   "in": 0.0,
+   "len": 3.4,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/lift.mp4",
+   "in": 0.08333333333333333,
+   "len": 1.2,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/L2_take1.mp4",
+   "in": 0.9583333333333334,
+   "len": 3.6,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/beam.mp4",
+   "in": 1.0,
+   "len": 1.0,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/fader.mp4",
+   "in": 1.4166666666666667,
+   "len": 1.0,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/L3_take1.mp4",
+   "in": 0.0,
+   "len": 1.5,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/fog.mp4",
+   "in": 1.5,
+   "len": 1.4,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/crane.mp4",
+   "in": 1.0,
+   "len": 1.4,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/L4_take2.mp4",
+   "in": 0.625,
+   "len": 2.9,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/hook_take1.mp4",
+   "in": 2.9166666666666665,
+   "len": 1.1,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  }
+ ],
+ "extra": [
+  [
+   0,
+   "نستلم القاعة فاضية…",
+   "We take the hall empty",
+   2.716666666666667,
+   4.636666666666667
+  ],
+  [
+   0,
+   "الكوشة من مصنعنا",
+   "The kosha from our factory",
+   6.2283333333333335,
+   7.808333333333334
+  ],
+  [
+   0,
+   "والإضاءة والصوت من معدّاتنا",
+   "light and sound from our own kit",
+   7.848333333333334,
+   10.628333333333334
+  ],
+  [
+   0,
+   "ونسوّي بروفة للزفّة",
+   "We rehearse the zaffa",
+   10.9,
+   12.82
+  ],
+  [
+   0,
+   "والضيوف لسّا ما وصلوا",
+   "before the guests arrive",
+   12.860000000000001,
+   14.52
+  ],
+  [
+   0,
+   "ونسلّمك ليلة العمر",
+   "and hand you the night of your life",
+   17.161666666666665,
+   19.041666666666668
+  ]
+ ],
+ "dialog": "dialog.wav",
+ "music": "/tmp/mus_wh.wav",
+ "endcard": "endcard.mp4",
+ "endcard_len": 4.4,
+ "loud_shot": 2
+}

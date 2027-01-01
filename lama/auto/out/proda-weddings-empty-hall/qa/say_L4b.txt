@@ -1,0 +1,7 @@
+Loading weights:   0%|          | 0/423 [00:00<?, ?it/s]Loading weights: 100%|██████████| 423/423 [00:00<00:00, 7731.65it/s]
+winsallimak laylat al umur    -56.74
+insallimak laylat al umur    -62.22
+winsallimuk laylat al umur    -64.75
+winsallimak laylatan al umur    -73.40
+winsallimak laylat al umuru    -68.59
+wansallimak laylat al umur    -53.77

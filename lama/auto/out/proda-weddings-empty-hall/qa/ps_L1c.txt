@@ -1,0 +1,13 @@
+Loading weights:   0%|          | 0/423 [00:00<?, ?it/s]Loading weights: 100%|██████████| 423/423 [00:00<00:00, 6610.00it/s]
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1798816559.412673   12410 face_landmarker_graph.cc:174] Sets FaceBlendshapesGraph acceleration to xnnpack by default.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1798816559.418849   12411 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1798816559.434004   12411 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+frames without face 0
+n0.80 i0.84 s0.90 t0.98 a1.06 l1.10 i1.14 m1.20 a1.26 l1.30 g1.38 a1.46 a1.58 a1.63 f1.73 a1.79 a1.83 d1.93 y2.03 a2.09
+mean letter confidence 0.66
+  m at 1.20s  min lip gap 0.034 at 1.15s  OPEN
+curve -300:-0.006 -260:-0.002 -220:-0.008 -180:-0.012 -140:0.012 -100:0.051 -60:0.053 -20:0.026 +20:-0.002 +60:-0.009 +100:-0.022 +140:-0.046 +180:-0.047 +220:-0.048 +260:-0.047 +300:-0.039
+best lip offset -80 ms (score 0.056; at 0 ms 0.010); positive = lips later than voice
+PHONE-SYNC FAIL [('m', np.float64(1.2))]

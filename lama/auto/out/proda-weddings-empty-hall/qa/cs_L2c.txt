@@ -1,0 +1,13 @@
+heard : الكوشة من مصنعنا والإضاءة والصوت من معداتنا
+script: الكوشَة مِن مَصْنَعْنا، والإضاءَة والصّوت مِن مُعِدّاتْنا
+speech 0.02s -> 4.42s
+line match 1.0  weak words: []
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1798816500.828927   12279 face_landmarker_graph.cc:174] Sets FaceBlendshapesGraph acceleration to xnnpack by default.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1798816500.846925   12280 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1798816500.867452   12280 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+lipsync corr=+0.26 lag=+125ms mouth-open-in-silence=37% frames-without-face=0
+anchors: من gap@0=0.003 gap@+0.42s=0.065 closed ; مصنعنا gap@0=0.003 gap@+0.42s=0.061 closed ; من gap@0=0.000 gap@+0.42s=0.069 closed ; معداتنا gap@0=0.003 gap@+0.42s=0.060 closed
+lips ok by bilabial anchors (corr is unreliable on this clip) - still LOOK at the frames
+PASS (words ok) (lips ok)

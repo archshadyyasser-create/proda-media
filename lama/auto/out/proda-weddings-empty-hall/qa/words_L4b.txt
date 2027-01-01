@@ -1,0 +1,2 @@
+large-v3-turbo lama/auto/out/proda-weddings-empty-hall/shots/L4_take2.mp4 ونسلمك[0.00-1.50 0.96] ليلة[1.50-1.96 1.00] العمر[1.96-2.36 1.00]
+large-v3 lama/auto/out/proda-weddings-empty-hall/shots/L4_take2.mp4 ونسلمك[0.00-1.44 0.97] ليلة[1.44-1.94 1.00] العمر[1.94-2.30 1.00]

@@ -30,13 +30,19 @@ def norm(t):
     return [re.sub('[اه]$', 'ه', w) for w in t.split()]
 
 def transcribe(path):
-    from faster_whisper import WhisperModel
-    m = WhisperModel('medium', device='cpu', compute_type='int8')
     raw = subprocess.check_output(['ffmpeg', '-v', 'error', '-i', path, '-ac', '1', '-ar', '16000', '-f', 's16le', '-'])
     audio = np.frombuffer(raw, np.int16).astype(np.float32) / 32768
-    segs, _ = m.transcribe(audio, language='ar', word_timestamps=True, vad_filter=True)
-    words = [w for s in segs for w in (s.words or [])]
-    return words
+    try:
+        from faster_whisper import WhisperModel
+        m = WhisperModel('medium', device='cpu', compute_type='int8')
+        segs, _ = m.transcribe(audio, language='ar', word_timestamps=True, vad_filter=True)
+        return [w for s in segs for w in (s.words or [])]
+    except Exception as e:   # 1 Jan 2027: HuggingFace 429 -> same job with openai-whisper (weights from azureedge)
+        print('faster-whisper unavailable (%s); using openai-whisper medium' % str(e)[:60])
+        import whisper, types
+        r = whisper.load_model('medium', device='cpu').transcribe(audio, language='ar', word_timestamps=True, fp16=False)
+        return [types.SimpleNamespace(word=w['word'], start=w['start'], end=w['end'], probability=w['probability'])
+                for s in r['segments'] for w in s['words']]
 
 def word_match(script, heard):
     """Fuzzy, order-aware: every scripted word must appear (ratio >= 0.85) in the heard text,

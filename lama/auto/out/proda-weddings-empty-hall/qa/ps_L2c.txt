@@ -1,0 +1,19 @@
+HTTP Error 429 thrown while requesting GET https://huggingface.co/api/models/MahmoudAshraf/mms-300m-1130-forced-aligner/tree/main/additional_chat_templates
+Rate limited. Waiting 25.0s before retry [Retry 1/5].
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/423 [00:00<?, ?it/s]Loading weights:  92%|█████████▏| 391/423 [00:00<00:00, 3903.55it/s]Loading weights: 100%|██████████| 423/423 [00:00<00:00, 3980.74it/s]
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1798816537.834111   12328 face_landmarker_graph.cc:174] Sets FaceBlendshapesGraph acceleration to xnnpack by default.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1798816537.841712   12329 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1798816537.855182   12329 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+frames without face 0
+a0.42 l0.50 k0.58 o0.64 o0.74 s0.76 h0.78 a0.86 m0.94 i0.98 n1.04 m1.10 a1.18 s1.20 n1.30 a1.40 n1.50 a1.57 w2.09 a2.17 l2.21 i2.29 d2.37 a2.47 a2.59 a2.63 w2.77 a2.87 s2.89 s2.97 a3.07 w3.09 t3.27 m3.51 i3.55 n3.61 m3.67 u3.71 i3.77 d3.87 d3.93 a4.01 a4.05 t4.13 n4.23 a4.29
+mean letter confidence 0.66
+  m at 0.94s  min lip gap 0.003 at 1.02s  closed
+  m at 1.10s  min lip gap 0.003 at 1.02s  closed
+  m at 3.51s  min lip gap 0.000 at 3.44s  closed
+  m at 3.67s  min lip gap 0.003 at 3.60s  closed
+curve -300:0.014 -260:0.018 -220:0.017 -180:0.020 -140:0.035 -100:0.056 -60:0.056 -20:0.040 +20:0.024 +60:0.016 +100:0.006 +140:-0.005 +180:-0.014 +220:-0.015 +260:-0.014 +300:-0.018
+best lip offset -80 ms (score 0.059; at 0 ms 0.031); positive = lips later than voice
+PHONE-SYNC PASS 
