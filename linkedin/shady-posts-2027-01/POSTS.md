@@ -7,9 +7,9 @@ Status: `waiting` (shown to Shady, not approved), `approved` (post it on its dat
 
 | # | Date (Riyadh) | Photos (in order) | Status |
 |---|---|---|---|
-| 1 | Sun 3 Jan 2027 | 01_steel_1.jpg ... 01_steel_6.jpg | waiting |
-| 2 | Mon 4 Jan 2027 | 02_dal_1.jpg ... 02_dal_6.jpg | waiting |
-| 3 | Tue 5 Jan 2027 | 03_sculpt_1.jpg ... 03_sculpt_6.jpg | waiting |
+| 1 | Sun 3 Jan 2027 | 01_steel_1.jpg ... 01_steel_6.jpg | approved |
+| 2 | Mon 4 Jan 2027 | 02_dal_1.jpg ... 02_dal_6.jpg | approved |
+| 3 | Tue 5 Jan 2027 | 03_sculpt_1.jpg ... 03_sculpt_6.jpg | approved |
 
 Raw photo URLs: https://raw.githubusercontent.com/archshadyyasser-create/proda-media/main/linkedin/shady-posts-2027-01/<file>
 
