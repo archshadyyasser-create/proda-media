@@ -2028,7 +2028,7 @@
    "pillar": "أفراح",
    "title_ar": "نستلم القاعة فاضية… ونسلّمك ليلة العمر",
    "title_en": "We take the hall empty, we hand you the night of your life",
-   "status": "todo",
+   "status": "in_progress",
    "look": "B",
    "slot": "2027-01-21",
    "shots": [
@@ -2143,7 +2143,7 @@
     ],
     "budget": "inserts ~66 credits + Lama takes ~60 (with one retake each) = about 2.5 accounts"
    },
-   "note": "Written 25 Dec by the live session. Lines passed line_check 25 Dec. Slot 23 Jan 18:00 (CALENDAR: free evening). Produce after the insert reshoots of proda-architects and ramadan-photo-spot. | 27 Dec (RUNBOOK 0g): look D -> B (hair-up bun) because opening-giant on 21 Jan is the Lama reel right before it and is also D. | 31 Dec run B: slot 23 Jan -> 21 Jan (swapped with opening-giant for the same-topic rule; 20-22 Jan have no wedding/hall post)."
+   "note": "Written 25 Dec by the live session. Lines passed line_check 25 Dec. Slot 23 Jan 18:00 (CALENDAR: free evening). Produce after the insert reshoots of proda-architects and ramadan-photo-spot. | 27 Dec (RUNBOOK 0g): look D -> B (hair-up bun) because opening-giant on 21 Jan is the Lama reel right before it and is also D. | 31 Dec run B: slot 23 Jan -> 21 Jan (swapped with opening-giant for the same-topic rule; 20-22 Jan have no wedding/hall post). | 1 Jan 2027 run B (fired 14:24 UTC = 17:24 Riyadh, 4 h late; no run A today): started, look B. Gap check 1-11 Jan: no gap day."
   },
   {
    "n": 20,
