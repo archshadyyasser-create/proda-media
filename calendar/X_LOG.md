@@ -15,3 +15,4 @@
 - 2026-12-29: Dal dance evening reel "رقصة دال!" (YouTube Short link, marked Made with AI) https://x.com/prodaksa/status/2137949473036960196
 - 2026-12-30: factory reel 9 evening reel "هذا الوجه ما كان كذا" (sand, fill, smooth, spray; YouTube Short link, real footage, no AI flag) https://x.com/prodaksa/status/2138312342949777707
 - 2026-12-31: booth teardown film evening reel "هذا مو AI" (from plan to opening day; YouTube Short link, marked Made with AI; X card thumbnail shows the client booth branding, Shady told) https://x.com/prodaksa/status/2138675904071299536
+- 2027-01-01: Lama evening reel "من التمديدات… لآخر لمسة" (PRODA Architects fit-out; YouTube Short link, marked Made with AI, card shows Lama, no client logo) https://x.com/prodaksa/status/2139038025568915740
