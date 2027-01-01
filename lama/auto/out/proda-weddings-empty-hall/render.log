@@ -1,0 +1,124 @@
+
+  Hyperframes collects usage data to improve the tool, pseudonymous (a random id) until you sign in.
+  File paths and composition content are never collected.
+  If you sign in to HeyGen, your usage is linked to your account through an id derived from your
+  username, so HeyGen can see CLI, web and Desktop use together. Your email is not sent.
+
+  Nothing is sent on this first run. To keep it that way:
+  hyperframes telemetry disable
+  or set HYPERFRAMES_NO_TELEMETRY=1
+  Details: https://hyperframes.heygen.com/privacy
+
+
+◆  Rendering endcard → /home/claude/proda-media/lama/auto/out/proda-weddings-empty-hall/endcard.mp4
+   30fps · looks (CRF 16) · auto workers (2 cores usable)
+   GPU: browser GPU (auto-detect)
+
+
+  Lint: 0 error(s), 2 warning(s) — run `hyperframes lint` for full output.
+  Continuing render despite lint warnings. Use --strict-all to block warnings.
+
+Checking browser...
+Browser: env
+  █░░░░░░░░░░░░░░░░░░░░░░░░  5%  Compiling composition
+@hf-progress {"code":"compile","pct":5}
+  ██░░░░░░░░░░░░░░░░░░░░░░░  10%  Extracting video frames
+@hf-progress {"code":"extract_video","pct":10}
+  █████░░░░░░░░░░░░░░░░░░░░  20%  Processing audio tracks
+@hf-progress {"code":"process_audio","pct":20}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting frame capture
+@hf-progress {"code":"start_browsers","pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Checking browser GPU
+@hf-progress {"code":"start_browsers","pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting frame capture
+@hf-progress {"code":"start_browsers","pct":25}
+[INFO] streaming-encode gate {"renderJobId":"3e9ee9be-09df-44ea-a3d4-df992afde073","enabled":true,"reason":"single_worker","configFlag":true,"durationCapEnabled":false,"outputFormat":"mp4","workerCount":1,"durationSeconds":4.4,"maxDurationSeconds":240}
+[non-blocking] Failed to load resource: the server responded with a status of 404 (Not Found)
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Streaming frame 1/132
+@hf-progress {"code":"capture","done":1,"total":132,"pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Streaming frame 5/132
+@hf-progress {"code":"capture","done":5,"total":132,"pct":27}
+  ███████░░░░░░░░░░░░░░░░░░  29%  Streaming frame 8/132
+@hf-progress {"code":"capture","done":8,"total":132,"pct":29}
+  ███████░░░░░░░░░░░░░░░░░░  31%  Streaming frame 12/132
+@hf-progress {"code":"capture","done":12,"total":132,"pct":31}
+  ████████░░░░░░░░░░░░░░░░░  33%  Streaming frame 16/132
+@hf-progress {"code":"capture","done":16,"total":132,"pct":33}
+  ████████░░░░░░░░░░░░░░░░░  34%  Streaming frame 19/132
+@hf-progress {"code":"capture","done":19,"total":132,"pct":34}
+  █████████░░░░░░░░░░░░░░░░  36%  Streaming frame 22/132
+@hf-progress {"code":"capture","done":22,"total":132,"pct":36}
+  █████████░░░░░░░░░░░░░░░░  37%  Streaming frame 25/132
+@hf-progress {"code":"capture","done":25,"total":132,"pct":37}
+  █████████░░░░░░░░░░░░░░░░  39%  Streaming frame 28/132
+@hf-progress {"code":"capture","done":28,"total":132,"pct":39}
+  ██████████░░░░░░░░░░░░░░░  41%  Streaming frame 32/132
+@hf-progress {"code":"capture","done":32,"total":132,"pct":41}
+  ██████████░░░░░░░░░░░░░░░  43%  Streaming frame 36/132
+@hf-progress {"code":"capture","done":36,"total":132,"pct":43}
+  ███████████░░░░░░░░░░░░░░  44%  Streaming frame 39/132
+@hf-progress {"code":"capture","done":39,"total":132,"pct":44}
+  ███████████░░░░░░░░░░░░░░  46%  Streaming frame 43/132
+@hf-progress {"code":"capture","done":43,"total":132,"pct":46}
+  ████████████░░░░░░░░░░░░░  48%  Streaming frame 47/132
+@hf-progress {"code":"capture","done":47,"total":132,"pct":48}
+  ████████████░░░░░░░░░░░░░  50%  Streaming frame 51/132
+@hf-progress {"code":"capture","done":51,"total":132,"pct":50}
+  █████████████░░░░░░░░░░░░  53%  Streaming frame 56/132
+@hf-progress {"code":"capture","done":56,"total":132,"pct":53}
+  █████████████░░░░░░░░░░░░  55%  Streaming frame 60/132
+@hf-progress {"code":"capture","done":60,"total":132,"pct":55}
+  ██████████████░░░░░░░░░░░  57%  Streaming frame 64/132
+@hf-progress {"code":"capture","done":64,"total":132,"pct":57}
+  ██████████████░░░░░░░░░░░  58%  Streaming frame 67/132
+@hf-progress {"code":"capture","done":67,"total":132,"pct":58}
+  ██████████████░░░░░░░░░░░  59%  Streaming frame 70/132
+@hf-progress {"code":"capture","done":70,"total":132,"pct":59}
+  ███████████████░░░░░░░░░░  61%  Streaming frame 74/132
+@hf-progress {"code":"capture","done":74,"total":132,"pct":61}
+  ████████████████░░░░░░░░░  64%  Streaming frame 79/132
+@hf-progress {"code":"capture","done":79,"total":132,"pct":64}
+  ████████████████░░░░░░░░░  66%  Streaming frame 83/132
+@hf-progress {"code":"capture","done":83,"total":132,"pct":66}
+  █████████████████░░░░░░░░  68%  Streaming frame 87/132
+@hf-progress {"code":"capture","done":87,"total":132,"pct":68}
+  █████████████████░░░░░░░░  70%  Streaming frame 91/132
+@hf-progress {"code":"capture","done":91,"total":132,"pct":70}
+  █████████████████░░░░░░░░  71%  Streaming frame 93/132
+@hf-progress {"code":"capture","done":93,"total":132,"pct":71}
+  ██████████████████░░░░░░░  72%  Streaming frame 95/132
+@hf-progress {"code":"capture","done":95,"total":132,"pct":72}
+  ██████████████████░░░░░░░  73%  Streaming frame 97/132
+@hf-progress {"code":"capture","done":97,"total":132,"pct":73}
+  ██████████████████░░░░░░░  74%  Streaming frame 100/132
+@hf-progress {"code":"capture","done":100,"total":132,"pct":74}
+  ████████████████████░░░░░  80%  Streaming frame 111/132
+@hf-progress {"code":"capture","done":111,"total":132,"pct":80}
+  █████████████████████░░░░  86%  Streaming frame 123/132
+@hf-progress {"code":"capture","done":123,"total":132,"pct":86}
+  ██████████████████████░░░  90%  Streaming frame 132/132
+@hf-progress {"code":"capture","done":132,"total":132,"pct":90}
+[static-dedup] reused 33/132 frame(s) (25%), est. ~2772ms saved (avg 84ms/frame)
+  ██████████████████████░░░  90%  Encoding frame 94/132
+@hf-progress {"code":"encode","done":94,"total":132,"pct":90}
+  ██████████████████████░░░  90%  Encoding frame 132/132
+@hf-progress {"code":"encode","done":132,"total":132,"pct":90}
+  ██████████████████████░░░  90%  Assembling final video
+@hf-progress {"code":"assemble","done":0,"total":4.4,"pct":90}
+  ██████████████████████░░░  90%  Assembling final video
+@hf-progress {"code":"assemble","done":0,"total":4.4,"pct":90}
+  ████████████████████████░  99%  Assembling final video
+@hf-progress {"code":"assemble","done":4.4,"total":4.4,"pct":99}
+  █████████████████████████  100%  Render complete
+
+◇  /home/claude/proda-media/lama/auto/out/proda-weddings-empty-hall/endcard.mp4
+   229.3 KB · 4.4s video · rendered in 18.8s
+   screenshot capture · software gpu · compile 0.3s · extract 0.0s · audio 0.0s · probe 0.0s · setup 2.4s · capture 15.8s · encode (during capture) 15.8s · assemble 0.1s
+   Screenshot capture (slower): BeginFrame did not run. Needs chrome-headless-shell and no --resolution upscale. Heavy compositions can stall on software GL.
+   Keep editing by chatting with Framey in the HyperFrames desktop app → https://hyperframes.studio/studio/download?os=deb&src=cli
+@hf-result {"version":1,"operation":"render","reference_background":{"kind":"solid","rgb":[13,13,12]}}
+npm notice
+npm notice New major version of npm available! 10.9.9 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

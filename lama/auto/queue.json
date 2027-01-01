@@ -2505,6 +2505,536 @@
    "slot": "2027-01-29",
    "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-27 -> 2026-12-31, 18:00. | 21 Dec: slot 2026-12-31 -> 2027-01-29, 18:00, because Shady approved real-footage factory reels on 25, 27, 28, 30, 31 Dec.",
    "look": "A"
+  },
+  {
+   "n": 23,
+   "slug": "booth-lighting-sells",
+   "pillar": "معارض",
+   "title_ar": "الإضاءة تبيع جناحك",
+   "title_en": "Light sells your booth",
+   "status": "todo",
+   "look": "E",
+   "slot": "2027-02-01",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "a dim grey exhibition booth in a busy hall, visitors walking past",
+     "action": "the booth lights switch on section by section, the product wall glows, visitors slow down and turn",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama walking past the dim booth, full body",
+     "action": "Lama stops and speaks to camera",
+     "line_ar": "الزّائِر يِمْشي… إلّا إذا شَدّتَه الإضاءَة",
+     "sub_en": "Visitors walk on, unless the light stops them"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "PRODA factory, Lama beside a booth wall with LED strips being fitted by a worker in a black PRODA vest",
+     "action": "Lama speaks",
+     "line_ar": "نِرَكِّب الإضاءَة على الجِدار في مَصْنَعْنا",
+     "sub_en": "We fit the lighting into the walls in our factory"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama inside the finished bright booth, visitors behind",
+     "action": "Lama gestures to the glowing product wall",
+     "line_ar": "وتِجي جاهْزَة لِلمَعْرِض",
+     "sub_en": "And it arrives ready for the show"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close of Lama in the lit booth",
+     "action": "Lama smiles and speaks",
+     "line_ar": "الإضاءَة هي اللي تْبيع",
+     "sub_en": "Light is what sells"
+    }
+   ],
+   "note": "Written 1 Jan 2027 by Lama run B (fewer than 5 todo ideas left). Lines pass line_check (tashkeel as written). Slot is a proposal: check CALENDAR.md, Ramadan times (9-21 Feb posts at 21:30) and the same-topic rule before scheduling. Follow RUNBOOK 0b/0e/0f/0g: product first, motion inserts, one Lama close-up at most."
+  },
+  {
+   "n": 24,
+   "slug": "conference-furniture",
+   "pillar": "تأجير أثاث",
+   "title_ar": "مؤتمرك بكراسيه وطاولاته… علينا",
+   "title_en": "Your conference seating, on us",
+   "status": "todo",
+   "look": "A",
+   "slot": "2027-02-03",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "an empty conference hall with bare carpet",
+     "action": "rows of chairs and lounge sofas slide into place by stop-motion, lights come up",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama walking into the empty conference hall, full body",
+     "action": "Lama speaks while walking",
+     "line_ar": "قاعَة مُؤْتَمَرَك فاضْيَة؟",
+     "sub_en": "Your conference hall is empty?"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "PRODA warehouse, rows of event furniture, Lama beside them",
+     "action": "Lama gestures along the rows",
+     "line_ar": "عِنْدَنا أَكْثَر مِن أَرْبَعَة آلاف قِطْعَة أَثاث",
+     "sub_en": "We have over four thousand furniture pieces"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "crew in black PRODA vests setting lounges in the hall, Lama in the foreground",
+     "action": "Lama speaks",
+     "line_ar": "نُوَصِّل وِنْرَتِّب، وبَعْد المُؤْتَمَر نِشيل",
+     "sub_en": "We deliver, set up and collect after the event"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close of Lama in the finished hall",
+     "action": "Lama smiles and speaks",
+     "line_ar": "إِنْتَ رَكِّز على ضُيوفَك",
+     "sub_en": "You focus on your guests"
+    }
+   ],
+   "note": "Written 1 Jan 2027 by Lama run B (fewer than 5 todo ideas left). Lines pass line_check (tashkeel as written). Slot is a proposal: check CALENDAR.md, Ramadan times (9-21 Feb posts at 21:30) and the same-topic rule before scheduling. Follow RUNBOOK 0b/0e/0f/0g: product first, motion inserts, one Lama close-up at most."
+  },
+  {
+   "n": 25,
+   "slug": "architects-office",
+   "pillar": "برودا آركيتكتس",
+   "title_ar": "مكتبك الجديد… من أول جدار لآخر كرسي",
+   "title_en": "Your new office, from the first wall to the last chair",
+   "status": "todo",
+   "look": "B",
+   "slot": "2027-02-06",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "a raw concrete office floor with exposed ducts",
+     "action": "the floor transforms into a finished office: wood slats, glass meeting room, warm light",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama walking through the raw office floor, full body",
+     "action": "Lama speaks while walking",
+     "line_ar": "مَكْتَبَك الجَديد يِبْدا مِن هِنا",
+     "sub_en": "Your new office starts here"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "PRODA factory, Lama beside walnut desks being finished",
+     "action": "Lama speaks",
+     "line_ar": "التَّشْطيب والأَثاث مِن مَصْنَعْنا",
+     "sub_en": "Fit-out and furniture from our factory"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama in the finished glass meeting room",
+     "action": "Lama gestures to the room",
+     "line_ar": "بِنَفْس الجَوْدَة اللي تِعْرِفْها",
+     "sub_en": "With the quality you know"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close of Lama in the finished office",
+     "action": "Lama smiles and speaks",
+     "line_ar": "بَرودا آرْكيتِكْتْس",
+     "sub_en": "PRODA Architects"
+    }
+   ],
+   "note": "Written 1 Jan 2027 by Lama run B (fewer than 5 todo ideas left). Lines pass line_check (tashkeel as written). Slot is a proposal: check CALENDAR.md, Ramadan times (9-21 Feb posts at 21:30) and the same-topic rule before scheduling. Follow RUNBOOK 0b/0e/0f/0g: product first, motion inserts, one Lama close-up at most."
+  },
+  {
+   "n": 26,
+   "slug": "sculpture-photo-spot",
+   "pillar": "مجسمات",
+   "title_ar": "مجسم يصوّره كل زائر",
+   "title_en": "A sculpture every visitor photographs",
+   "status": "todo",
+   "look": "D",
+   "slot": "2027-02-07",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "a plain mall court with shoppers passing",
+     "action": "a giant glossy sculpture is unveiled, people stop and raise their phones",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama full body next to the giant sculpture, shoppers taking photos",
+     "action": "Lama speaks to camera",
+     "line_ar": "كُل صورَة عِنْد المُجَسَّم… إِعْلان لَك",
+     "sub_en": "Every photo by the sculpture is an ad for you"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "PRODA factory, Lama beside a foam sculpture being sprayed by a worker in a black PRODA vest",
+     "action": "Lama speaks",
+     "line_ar": "النَّحْت والتَّقْوِيَة والدَّهان في مَصْنَعْنا",
+     "sub_en": "Carving, reinforcing and painting in our factory"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama beside the sculpture at night, lit",
+     "action": "Lama gestures up",
+     "line_ar": "وِنْرَكِّبَه في مَكانَك",
+     "sub_en": "And install it at your venue"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close of Lama by the sculpture",
+     "action": "Lama smiles and speaks",
+     "line_ar": "خَلّ النّاس تِتْصَوَّر عِنْدَك",
+     "sub_en": "Let people take photos at your place"
+    }
+   ],
+   "note": "Written 1 Jan 2027 by Lama run B (fewer than 5 todo ideas left). Lines pass line_check (tashkeel as written). Slot is a proposal: check CALENDAR.md, Ramadan times (9-21 Feb posts at 21:30) and the same-topic rule before scheduling. Follow RUNBOOK 0b/0e/0f/0g: product first, motion inserts, one Lama close-up at most."
+  },
+  {
+   "n": 27,
+   "slug": "custom-furniture-cnc",
+   "pillar": "مصنع",
+   "title_ar": "أثاث على مقاس مكانك",
+   "title_en": "Furniture made to fit your space",
+   "status": "todo",
+   "look": "C",
+   "slot": "2027-02-10",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "a CNC router in the PRODA factory cutting a curved wooden panel",
+     "action": "the router head glides, wood chips fly, the panel is lifted out",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "PRODA factory, Lama walking past the CNC machines, full body",
+     "action": "Lama speaks while walking",
+     "line_ar": "المَقاس ما يِناسِبَك؟",
+     "sub_en": "Standard sizes do not fit?"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama beside a curved reception counter being assembled by workers in black PRODA vests",
+     "action": "Lama speaks",
+     "line_ar": "نِفَصِّل الأَثاث على مَقاس مَكانَك",
+     "sub_en": "We make furniture to fit your space"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama in a finished cafe with the curved counter",
+     "action": "Lama gestures to the counter",
+     "line_ar": "لِلكاوْنْتَرات والرُّفوف والجَلْسات",
+     "sub_en": "For counters, shelves and seating"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close of Lama in the cafe",
+     "action": "Lama smiles and speaks",
+     "line_ar": "مِن مَصْنَعْنا في الرّياض",
+     "sub_en": "From our factory in Riyadh"
+    }
+   ],
+   "note": "Written 1 Jan 2027 by Lama run B (fewer than 5 todo ideas left). Lines pass line_check (tashkeel as written). Slot is a proposal: check CALENDAR.md, Ramadan times (9-21 Feb posts at 21:30) and the same-topic rule before scheduling. Follow RUNBOOK 0b/0e/0f/0g: product first, motion inserts, one Lama close-up at most."
+  },
+  {
+   "n": 28,
+   "slug": "booth-reuse",
+   "pillar": "معارض",
+   "title_ar": "جناحك يرجع معك للمعرض الجاي",
+   "title_en": "Your booth comes back for the next show",
+   "status": "todo",
+   "look": "A",
+   "slot": "2027-02-13",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "night after an exhibition, a booth being dismantled panel by panel",
+     "action": "crew in black PRODA vests wrap panels and load them on trolleys",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama full body in the hall beside the wrapped panels",
+     "action": "Lama speaks to camera",
+     "line_ar": "المَعْرِض خِلِص… والجَناح؟",
+     "sub_en": "The show is over, and the booth?"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "PRODA warehouse, wrapped booth panels on racks, Lama walking past",
+     "action": "Lama speaks while walking",
+     "line_ar": "نِفُكَّه، وِنْخَزِّنَه عِنْدَنا",
+     "sub_en": "We dismantle it and store it with us"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "a new hall, the same booth standing again with a new graphic, Lama beside it",
+     "action": "Lama gestures to it",
+     "line_ar": "ويِرْجَع بِجْرافيك جَديد لِلمَعْرِض الجّاي",
+     "sub_en": "It returns with new graphics for the next show"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close of Lama at the rebuilt booth",
+     "action": "Lama smiles and speaks",
+     "line_ar": "جَناح واحِد… لِأَكْثَر مِن مَعْرِض",
+     "sub_en": "One booth, more than one show"
+    }
+   ],
+   "note": "Written 1 Jan 2027 by Lama run B (fewer than 5 todo ideas left). Lines pass line_check (tashkeel as written). Slot is a proposal: check CALENDAR.md, Ramadan times (9-21 Feb posts at 21:30) and the same-topic rule before scheduling. Follow RUNBOOK 0b/0e/0f/0g: product first, motion inserts, one Lama close-up at most."
+  },
+  {
+   "n": 29,
+   "slug": "conference-stage",
+   "pillar": "فعاليات",
+   "title_ar": "منصة مؤتمرك من مصنعنا",
+   "title_en": "Your conference stage from our factory",
+   "status": "todo",
+   "look": "E",
+   "slot": "2027-02-15",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "an empty ballroom with a bare stage riser",
+     "action": "the stage backdrop, screens and lights come alive in one sweep",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama full body walking across the bare stage",
+     "action": "Lama speaks while walking",
+     "line_ar": "أَوَّل ما يِدْخُل الحُضور، يِشوفون المِنَصَّة",
+     "sub_en": "The stage is the first thing the audience sees"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "PRODA factory, a large backdrop frame being built, Lama beside it",
+     "action": "Lama speaks",
+     "line_ar": "الخَلْفِيَّة مِن مَصْنَعْنا، والإضاءَة والصّوت مِن مُعِدّاتْنا",
+     "sub_en": "The backdrop from our factory, light and sound from our own kit"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama in front of the finished lit stage",
+     "action": "Lama gestures to it",
+     "line_ar": "وِنْسَوّي بْروفَة قَبِل يوم الحَدَث",
+     "sub_en": "And we rehearse before the event day"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close of Lama by the stage",
+     "action": "Lama smiles and speaks",
+     "line_ar": "مُؤْتَمَرَك يِسْتاهِل",
+     "sub_en": "Your conference deserves it"
+    }
+   ],
+   "note": "Written 1 Jan 2027 by Lama run B (fewer than 5 todo ideas left). Lines pass line_check (tashkeel as written). Slot is a proposal: check CALENDAR.md, Ramadan times (9-21 Feb posts at 21:30) and the same-topic rule before scheduling. Follow RUNBOOK 0b/0e/0f/0g: product first, motion inserts, one Lama close-up at most."
+  },
+  {
+   "n": 30,
+   "slug": "retail-window",
+   "pillar": "برودا آركيتكتس",
+   "title_ar": "فاترينة محلك تبيع عنك",
+   "title_en": "Your shop window sells for you",
+   "status": "todo",
+   "look": "B",
+   "slot": "2027-02-17",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "a plain shop window at night, passers-by walking on",
+     "action": "the window display lights up: plinths, product stands, a sculpted backdrop; a passer-by stops",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama full body on the pavement in front of the plain window",
+     "action": "Lama speaks to camera",
+     "line_ar": "النّاس تِمُرّ… وما تِشوف مَحَلَّك",
+     "sub_en": "People pass and do not see your shop"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "PRODA factory, display plinths and stands being finished, Lama beside them",
+     "action": "Lama speaks",
+     "line_ar": "نِصَمِّم الفاتْرينَة وِنْصَنِّعْها عِنْدَنا",
+     "sub_en": "We design the window and make it in-house"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama beside the lit window, a customer entering",
+     "action": "Lama gestures to the window",
+     "line_ar": "وتِصير أَوَّل سَبَب يِدْخُل فيه الزَّبون",
+     "sub_en": "It becomes the first reason a customer walks in"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close of Lama by the window",
+     "action": "Lama smiles and speaks",
+     "line_ar": "خَلّ الفاتْرينَة هي اللي تْنادي الزَّبون",
+     "sub_en": "Let your window call the customer in"
+    }
+   ],
+   "note": "Written 1 Jan 2027 by Lama run B (fewer than 5 todo ideas left). Lines pass line_check (tashkeel as written). Slot is a proposal: check CALENDAR.md, Ramadan times (9-21 Feb posts at 21:30) and the same-topic rule before scheduling. Follow RUNBOOK 0b/0e/0f/0g: product first, motion inserts, one Lama close-up at most."
+  },
+  {
+   "n": 31,
+   "slug": "send-us-photo",
+   "pillar": "نصائح",
+   "title_ar": "صوّر المكان وأرسله… والباقي علينا",
+   "title_en": "Send us a photo of the space, we do the rest",
+   "status": "todo",
+   "look": "D",
+   "slot": "2027-02-19",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "a phone camera frames an empty hall corner, the shutter clicks",
+     "action": "the photo on the phone turns into a 3D concept of a decorated space",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama full body in an empty hall holding a phone up to take a photo",
+     "action": "Lama speaks to camera",
+     "line_ar": "تِبي تِبْدا؟ صَوِّر المَكان",
+     "sub_en": "Want to start? Photograph the space"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "design studio, Lama beside a screen with a 3D concept",
+     "action": "Lama speaks",
+     "line_ar": "وِنْجَهِّز لَك تَصَوُّر قَبِل أَي تَنْفيذ",
+     "sub_en": "We prepare a concept before any work"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "PRODA factory floor, Lama walking past work in progress",
+     "action": "Lama speaks while walking",
+     "line_ar": "وبَعْد ما تِعْتَمْدَه، نِصَنِّع وِنْرَكِّب",
+     "sub_en": "Once approved, we make and install"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close of Lama",
+     "action": "Lama smiles and speaks",
+     "line_ar": "أَرْسِل الصّورَة على الواتْساب",
+     "sub_en": "Send the photo on WhatsApp"
+    }
+   ],
+   "note": "Written 1 Jan 2027 by Lama run B (fewer than 5 todo ideas left). Lines pass line_check (tashkeel as written). Slot is a proposal: check CALENDAR.md, Ramadan times (9-21 Feb posts at 21:30) and the same-topic rule before scheduling. Follow RUNBOOK 0b/0e/0f/0g: product first, motion inserts, one Lama close-up at most."
+  },
+  {
+   "n": 32,
+   "slug": "majlis-rental",
+   "pillar": "تأجير أثاث",
+   "title_ar": "مجلس كامل لمناسبتك",
+   "title_en": "A full majlis for your occasion",
+   "status": "todo",
+   "look": "C",
+   "slot": "2027-02-21",
+   "shots": [
+    {
+     "sec": 4,
+     "mode": "sfx",
+     "scene": "an empty courtyard tent at dusk",
+     "action": "a Najdi majlis assembles: sadu cushions, low tables, dallah set, warm lanterns",
+     "line_ar": null,
+     "sub_en": null
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama full body walking into the empty tent",
+     "action": "Lama speaks while walking",
+     "line_ar": "مُناسَبَة قَريبَة؟",
+     "sub_en": "An occasion coming up?"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "PRODA warehouse with majlis sets on racks, Lama beside them",
+     "action": "Lama speaks",
+     "line_ar": "المَجالِس والسَّجّاد والطّاوِلات جاهْزَة",
+     "sub_en": "Majlis sets, rugs and tables, ready"
+    },
+    {
+     "sec": 5,
+     "mode": "sync",
+     "scene": "Lama seated in the finished majlis, guests seen from behind",
+     "action": "Lama speaks",
+     "line_ar": "نِجَهِّزْها ونِفُكّها بَعْد المُناسَبَة",
+     "sub_en": "We set it up and take it down after"
+    },
+    {
+     "sec": 4,
+     "mode": "sync",
+     "scene": "medium close of Lama in the majlis",
+     "action": "Lama smiles and speaks",
+     "line_ar": "كَلِّمْنا على الواتْساب",
+     "sub_en": "Message us on WhatsApp"
+    }
+   ],
+   "note": "Written 1 Jan 2027 by Lama run B (fewer than 5 todo ideas left). Lines pass line_check (tashkeel as written). Slot is a proposal: check CALENDAR.md, Ramadan times (9-21 Feb posts at 21:30) and the same-topic rule before scheduling. Follow RUNBOOK 0b/0e/0f/0g: product first, motion inserts, one Lama close-up at most."
   }
  ]
 }
