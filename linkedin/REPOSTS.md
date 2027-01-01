@@ -1,5 +1,9 @@
 # LinkedIn reposts from Shady Yasser's profile (PRODA-SA page posts, one a day at most)
 
+Rules for every comment (added 1 Jan 2027, ideas run): فصحى in Shady's voice, at least one sentence of his own thought (not a summary of the page post), hashtags, no emojis, no "|", never «ورشة/الورشة/workshop» (always مصنع/factory). Check the text for these before posting.
+OPEN FIX (found 1 Jan 2027): the 20 Dec comment says «بين المكتب والورشة». On the next run that has the built-in browser, edit that repost's text to «بين المكتب والمصنع» and note it here.
+
+
 | Date | Page post | His comment |
 |---|---|---|
 | 2026-12-17 | [الفانوس بطول ستة أمتار: من الرسم إلى التركيب](https://www.linkedin.com/feed/update/urn:li:activity:7539239527245242368/) | فانوس اليد نراه كاملاً في نظرة واحدة، أما فانوس بارتفاع ستة أمتار فنراه مرتين: من بعيد شكلاً وضوءاً، ومن قرب نقشاً وملمساً. لذلك يبدأ تصميم المجسم الكبير، في رأيي، من المسافة التي يقف عندها الزائر. ما القطعة الرمضانية التي ما زالت عالقة في ذاكرتكم؟ #برودا #رمضان #مجسمات #PRODA #RamadanDecor |
