@@ -2419,7 +2419,7 @@
    "pillar": "مجسمات",
    "title_ar": "فوم ولا فايبر؟",
    "title_en": "Foam or fiberglass?",
-   "status": "in_progress",
+   "status": "scheduled",
    "shots": [
     {
      "sec": 4,
@@ -2462,8 +2462,8 @@
      "sub_en": "Tell us where and when, we pick the right one"
     }
    ],
-   "slot": "2027-01-26",
-   "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-26 -> 2026-12-30, 18:00. | 21 Dec: slot 2026-12-30 -> 2027-01-26, 18:00, because Shady approved real-footage factory reels on 25, 27, 28, 30, 31 Dec. | 2 Jan run A leftovers (PREPPED, /u/3 sh.yasser project 61fee89f): knock_foam.mp4 (3 s, gloved knuckles knock twice on raw white foam crescent, macro) in lama/auto/out/foam-vs-fiberglass/shots/; the gold fiberglass knock START FRAME (same macro framing, free image) is in the same Flow project, not animated yet (no credits left). WARNING: 25 Jan 18:00 Dal reel «وش داخل المجسم؟» (steel, foam, fiberglass, paint layers) + 28 Jan LinkedIn of the same = same subject as this idea: move this reel off 26 Jan before scheduling.",
+   "slot": "2027-02-10",
+   "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-26 -> 2026-12-30, 18:00. | 21 Dec: slot 2026-12-30 -> 2027-01-26, 18:00, because Shady approved real-footage factory reels on 25, 27, 28, 30, 31 Dec. | 2 Jan run A leftovers (PREPPED, /u/3 sh.yasser project 61fee89f): knock_foam.mp4 (3 s, gloved knuckles knock twice on raw white foam crescent, macro) in lama/auto/out/foam-vs-fiberglass/shots/; the gold fiberglass knock START FRAME (same macro framing, free image) is in the same Flow project, not animated yet (no credits left). WARNING: 25 Jan 18:00 Dal reel «وش داخل المجسم؟» (steel, foam, fiberglass, paint layers) + 28 Jan LinkedIn of the same = same subject as this idea: move this reel off 26 Jan before scheduling. | 2 Jan run B: SCHEDULED 10 Feb 21:30 (Ramadan times, CALENDAR) - reel 499296188 (IG REEL + TikTok + YT Short, cover), story 499296205 (22:00), LinkedIn 499296239 (11:00). Moved off 26 Jan: every free evening 24 Jan - 8 Feb has a sculpture/foam/fiberglass or structure post on D-1/D/D+1 (23 Jan giant sculptures, 25 Jan Dal layers, 28 Jan LinkedIn layers, 29 Jan 7-m chair, 31 Jan factory sculptures, 2-3 Feb gate structure, 5/7 Feb sizes). 10 Feb has only a stand-alone story; 9 Feb ghabga, 11 Feb Dal iftar cannon.",
    "look": "C",
    "director_notes": {
     "written": "2027-01-01 by the ad-study task (DIRECTING.md lessons 24-27 of 1 Jan 2027, plus lessons 8, 17, 18, 20, 21, base rules, RUNBOOK 0b/0e/0f/0g). Suggested shot plan for the production run; every take still goes through RUNBOOK 0d.",
@@ -2898,7 +2898,7 @@
    "title_en": "Furniture made to fit your space",
    "status": "todo",
    "look": "C",
-   "slot": "2027-02-10",
+   "slot": "2027-02-18",
    "shots": [
     {
      "sec": 4,
@@ -2941,7 +2941,7 @@
      "sub_en": "From our factory in Riyadh"
     }
    ],
-   "note": "Written 1 Jan 2027 by Lama run B (fewer than 5 todo ideas left). Lines pass line_check (tashkeel as written). Slot is a proposal: check CALENDAR.md, Ramadan times (9-21 Feb posts at 21:30) and the same-topic rule before scheduling. Follow RUNBOOK 0b/0e/0f/0g: product first, motion inserts, one Lama close-up at most."
+   "note": "Written 1 Jan 2027 by Lama run B (fewer than 5 todo ideas left). Lines pass line_check (tashkeel as written). Slot is a proposal: check CALENDAR.md, Ramadan times (9-21 Feb posts at 21:30) and the same-topic rule before scheduling. Follow RUNBOOK 0b/0e/0f/0g: product first, motion inserts, one Lama close-up at most. | 2 Jan run B: slot 10 Feb -> 18 Feb (tentative; 10 Feb given to foam-vs-fiberglass). Ramadan time 21:30."
   },
   {
    "n": 28,
