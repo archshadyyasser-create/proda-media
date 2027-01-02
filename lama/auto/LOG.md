@@ -439,4 +439,4 @@
 - E: drive: mp4, cover, story written to E:\PRODA Studio\02_Output\PRODA Lama Daily\foam-vs-fiberglass\.
 - Credits: /u/2 ~5, /u/4 ~5, /u/5 ~11 (run A left /u/0 /u/1 /u/3 ~5): every account below 12, nothing left to prep the next idea (install-night).
 - Tool notes: preview_start reuses the same tab (navigated the /u/2 project away once); use tabs_create + navigate. Device-bridge results up to ~750 K characters arrive whole: three 250 K chunks per browser_batch, never pad (a padded 3-chunk batch was cut). _grab by tile index is unsafe while a job is still landing (indices shift): it stored the hot-wire frame as the factory wide once.
-- New automatic check (0f "keep improving"): in-point + length <= clip length for every shot before building (the L3 bug above); add an assert to build_reel.py next run.
+- New automatic check (0f "keep improving"): in-point + length <= clip length for every shot before building (the L3 bug above); build_reel.py now asserts it (added this run; the final file rebuilt identically with it).

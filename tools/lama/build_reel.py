@@ -35,6 +35,9 @@ for i, s in enumerate(SEG):
     # picture then slides 30-100 ms behind the voice by the last shot (found 16 Dec). make.py must use the same lengths.
     NF = int(round(s['len'] * 30))
     assert abs(NF / 30 - s['len']) < 1e-3, f"shot {i}: len {s['len']} is not a multiple of 1/30 s (use {NF/30:.4f})"
+    # 2 Jan 2027: a shot that runs past the end of its clip comes out short and every later shot slides earlier
+    dur = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',s['file']]))
+    assert s['in'] + s['len'] <= dur + 0.02, f"shot {i}: in {s['in']:.3f} + len {s['len']:.3f} > clip {dur:.3f} ({s['file']})"
     inputs += ['-ss', str(s['in']), '-t', f"{s['len'] + 0.25:.3f}", '-i', s['file']]
     pre = ''
     if s.get('zoom'):
