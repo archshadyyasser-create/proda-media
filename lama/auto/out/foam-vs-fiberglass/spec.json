@@ -1,0 +1,229 @@
+{
+ "shots": [
+  {
+   "file": "shots/knock_foam.mp4",
+   "in": 0.0,
+   "len": 0.9,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/knock_gold.mp4",
+   "in": 0.0,
+   "len": 0.9,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/wide.mp4",
+   "in": 0.0,
+   "len": 1.8,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/L1a.mp4",
+   "in": 0.5833333333333334,
+   "len": 0.7666666666666667,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/hotwire.mp4",
+   "in": 0.5,
+   "len": 0.8333333333333334,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/event.mp4",
+   "in": 0.0,
+   "len": 2.0,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/resin.mp4",
+   "in": 0.0,
+   "len": 0.9,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/slap.mp4",
+   "in": 0.4166666666666667,
+   "len": 0.9,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/L2a.mp4",
+   "in": 0.0,
+   "len": 1.0,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/plaza.mp4",
+   "in": 1.25,
+   "len": 2.6,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/L3a.mp4",
+   "in": 0.4166666666666667,
+   "len": 3.6,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": [
+    1.45,
+    1.45,
+    0.345,
+    0.5
+   ]
+  },
+  {
+   "file": "shots/L4a.mp4",
+   "in": 0.75,
+   "len": 3.2,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/wide.mp4",
+   "in": 1.5833333333333333,
+   "len": 1.4,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  }
+ ],
+ "extra": [
+  [
+   0,
+   "فوم؟",
+   "Foam?",
+   0.1,
+   0.88
+  ],
+  [
+   0,
+   "ولا فايبر؟",
+   "Or fiberglass?",
+   0.96,
+   1.78
+  ],
+  [
+   0,
+   "الفوم خفيف وسريع…",
+   "Foam is light and fast",
+   3.5866666666666664,
+   4.976666666666667
+  ],
+  [
+   0,
+   "للداخل والفعاليات القصيرة",
+   "for indoor and short events",
+   5.286666666666667,
+   7.036666666666666
+  ],
+  [
+   0,
+   "الفايبر أقوى…",
+   "Fiberglass is stronger",
+   7.6,
+   8.54
+  ],
+  [
+   0,
+   "ويعيش برّا تحت الشمس",
+   "and lives outdoors in the sun",
+   8.559999999999999,
+   10.28
+  ],
+  [
+   0,
+   "وكثير نجمعهم:",
+   "Often we combine them:",
+   12.399999999999999,
+   13.309999999999999
+  ],
+  [
+   0,
+   "قلب فوم وطبقة فايبر",
+   "a foam core, a fiberglass shell",
+   13.33,
+   15.67
+  ],
+  [
+   0,
+   "علّمنا وين ومتى…",
+   "Tell us where and when",
+   15.959999999999999,
+   17.27
+  ],
+  [
+   0,
+   "ونختار لك الأنسب",
+   "and we pick the right one",
+   17.3,
+   19.009999999999998
+  ]
+ ],
+ "dialog": "dialog.wav",
+ "music": "/tmp/claude-0/-home-claude-proda-media/b4f68859-796c-5c34-801e-2cb983013937/scratchpad/mus_fvf.wav",
+ "endcard": "endcard.mp4",
+ "endcard_len": 4.4,
+ "loud_shot": 2
+}

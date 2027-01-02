@@ -1,0 +1,101 @@
+
+◆  Rendering endcard → /home/claude/proda-media/lama/auto/out/foam-vs-fiberglass/endcard.mp4
+   30fps · looks (CRF 16) · auto workers (2 cores usable)
+   GPU: browser GPU (auto-detect)
+
+
+  Lint: 0 error(s), 2 warning(s) — run `hyperframes lint` for full output.
+  Continuing render despite lint warnings. Use --strict-all to block warnings.
+
+Checking browser...
+Browser: env
+  █░░░░░░░░░░░░░░░░░░░░░░░░  5%  Compiling composition
+@hf-progress {"code":"compile","pct":5}
+  ██░░░░░░░░░░░░░░░░░░░░░░░  10%  Extracting video frames
+@hf-progress {"code":"extract_video","pct":10}
+  █████░░░░░░░░░░░░░░░░░░░░  20%  Processing audio tracks
+@hf-progress {"code":"process_audio","pct":20}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting frame capture
+@hf-progress {"code":"start_browsers","pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Checking browser GPU
+@hf-progress {"code":"start_browsers","pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting frame capture
+@hf-progress {"code":"start_browsers","pct":25}
+[INFO] streaming-encode gate {"renderJobId":"b93f99d1-d44c-4426-9d31-89125bcc49fe","enabled":true,"reason":"single_worker","configFlag":true,"durationCapEnabled":false,"outputFormat":"mp4","workerCount":1,"durationSeconds":4.4,"maxDurationSeconds":240}
+[non-blocking] Failed to load resource: the server responded with a status of 404 (Not Found)
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Streaming frame 1/132
+@hf-progress {"code":"capture","done":1,"total":132,"pct":25}
+  ███████░░░░░░░░░░░░░░░░░░  28%  Streaming frame 6/132
+@hf-progress {"code":"capture","done":6,"total":132,"pct":28}
+  ███████░░░░░░░░░░░░░░░░░░  30%  Streaming frame 10/132
+@hf-progress {"code":"capture","done":10,"total":132,"pct":30}
+  ████████░░░░░░░░░░░░░░░░░  32%  Streaming frame 14/132
+@hf-progress {"code":"capture","done":14,"total":132,"pct":32}
+  ████████░░░░░░░░░░░░░░░░░  34%  Streaming frame 19/132
+@hf-progress {"code":"capture","done":19,"total":132,"pct":34}
+  █████████░░░░░░░░░░░░░░░░  37%  Streaming frame 25/132
+@hf-progress {"code":"capture","done":25,"total":132,"pct":37}
+  ██████████░░░░░░░░░░░░░░░  40%  Streaming frame 31/132
+@hf-progress {"code":"capture","done":31,"total":132,"pct":40}
+  ██████████░░░░░░░░░░░░░░░  43%  Streaming frame 36/132
+@hf-progress {"code":"capture","done":36,"total":132,"pct":43}
+  ███████████░░░░░░░░░░░░░░  45%  Streaming frame 40/132
+@hf-progress {"code":"capture","done":40,"total":132,"pct":45}
+  ███████████░░░░░░░░░░░░░░  47%  Streaming frame 44/132
+@hf-progress {"code":"capture","done":44,"total":132,"pct":47}
+  ████████████░░░░░░░░░░░░░  50%  Streaming frame 50/132
+@hf-progress {"code":"capture","done":50,"total":132,"pct":50}
+  █████████████░░░░░░░░░░░░  52%  Streaming frame 55/132
+@hf-progress {"code":"capture","done":55,"total":132,"pct":52}
+  █████████████░░░░░░░░░░░░  55%  Streaming frame 61/132
+@hf-progress {"code":"capture","done":61,"total":132,"pct":55}
+  ██████████████░░░░░░░░░░░  58%  Streaming frame 66/132
+@hf-progress {"code":"capture","done":66,"total":132,"pct":58}
+  ███████████████░░░░░░░░░░  60%  Streaming frame 71/132
+@hf-progress {"code":"capture","done":71,"total":132,"pct":60}
+  ███████████████░░░░░░░░░░  62%  Streaming frame 76/132
+@hf-progress {"code":"capture","done":76,"total":132,"pct":62}
+  ████████████████░░░░░░░░░  65%  Streaming frame 82/132
+@hf-progress {"code":"capture","done":82,"total":132,"pct":65}
+  █████████████████░░░░░░░░  68%  Streaming frame 87/132
+@hf-progress {"code":"capture","done":87,"total":132,"pct":68}
+  █████████████████░░░░░░░░  70%  Streaming frame 92/132
+@hf-progress {"code":"capture","done":92,"total":132,"pct":70}
+  ██████████████████░░░░░░░  73%  Streaming frame 97/132
+@hf-progress {"code":"capture","done":97,"total":132,"pct":73}
+  ██████████████████░░░░░░░  74%  Streaming frame 99/132
+@hf-progress {"code":"capture","done":99,"total":132,"pct":74}
+  ████████████████████░░░░░  83%  Streaming frame 117/132
+@hf-progress {"code":"capture","done":117,"total":132,"pct":83}
+  ██████████████████████░░░  90%  Streaming frame 132/132
+@hf-progress {"code":"capture","done":132,"total":132,"pct":90}
+[static-dedup] reused 33/132 frame(s) (25%), est. ~1749ms saved (avg 53ms/frame)
+  ██████████████████████░░░  90%  Encoding frame 87/132
+@hf-progress {"code":"encode","done":87,"total":132,"pct":90}
+  ██████████████████████░░░  90%  Encoding frame 132/132
+@hf-progress {"code":"encode","done":132,"total":132,"pct":90}
+  ██████████████████████░░░  90%  Assembling final video
+@hf-progress {"code":"assemble","done":0,"total":4.4,"pct":90}
+  ██████████████████████░░░  90%  Assembling final video
+@hf-progress {"code":"assemble","done":0,"total":4.4,"pct":90}
+  ████████████████████████░  99%  Assembling final video
+@hf-progress {"code":"assemble","done":4.4,"total":4.4,"pct":99}
+  █████████████████████████  100%  Render complete
+
+◇  /home/claude/proda-media/lama/auto/out/foam-vs-fiberglass/endcard.mp4
+   228.3 KB · 4.4s video · rendered in 11.8s
+   screenshot capture · software gpu · compile 0.3s · extract 0.0s · audio 0.0s · probe 0.0s · setup 1.7s · capture 9.6s · encode (during capture) 9.6s · assemble 0.1s
+   Screenshot capture (slower): BeginFrame did not run. Needs chrome-headless-shell and no --resolution upscale. Heavy compositions can stall on software GL.
+   Keep editing by chatting with Framey in the HyperFrames desktop app → https://hyperframes.studio/studio/download?os=deb&src=cli
+@hf-result {"version":1,"operation":"render","reference_background":{"kind":"solid","rgb":[13,13,12]}}
+
+  This project pins hyperframes@0.10.27 (latest 0.10.87).
+  Use the installed standalone skill launcher with --cli-version latest upgrade --project . to bump the pin.
+  Without standalone skills, run the latest CLI from your home folder and pass the absolute project path to upgrade --project.
+
+npm notice
+npm notice New major version of npm available! 10.9.9 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+EXIT 0
