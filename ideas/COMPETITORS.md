@@ -8,10 +8,10 @@ Each run: check at least 3 companies from the list below (rotate, oldest "last c
 
 | Company | Site | What overlaps PRODA | Factory claim | Socials | Last checked |
 |---|---|---|---|---|---|
-| Stage Up | stageup-factory.com | Booths 24-200 m2, activations, World Days corners | Riyadh factory (CNC, wood, metal, acrylic, print, paint) | WhatsApp, email only; Salla store | 2026-12-29 |
+| Stage Up | stageup-factory.com | Booths 24-200 m2, activations, World Days corners | Riyadh factory (CNC, wood, metal, acrylic, print, paint) | WhatsApp, email only; Salla store | 2027-01-02 |
 | SCF (Steel Creativity Factory) | scf.sa | Booths, stages, facades, wedding decor | Riyadh steel factory; claims 20+ years, 1,200+ projects | IG steel_creativity_factory, TikTok @scf_sa | 2026-12-30 |
-| Creative Circle | creativecircle-sa.com | Turnkey booths, events, Iftar boards, AI videos | "Our factory in Riyadh" | IG cr_circle, LinkedIn, YouTube @cr_circle | 2026-12-29 |
-| The Concept | the-concept.me | Booths, pavilions, immersive rooms, fit-out | Workshop in Al Hadd, Bahrain; no Saudi branch | none linked | 2026-12-29 |
+| Creative Circle | creativecircle-sa.com | Turnkey booths, events, Iftar boards, AI videos | "Our factory in Riyadh" | IG cr_circle, LinkedIn, YouTube @cr_circle | 2027-01-02 |
+| The Concept | the-concept.me | Booths, pavilions, immersive rooms, fit-out | Workshop in Al Hadd, Bahrain; no Saudi branch | none linked | 2027-01-02 |
 | Darb Productions | darbproductions.com | Booths incl. 200 m2+, modular, media production | Own Riyadh workshop (Al Mashael), print house, 3D studio | IG darb.productions, LinkedIn | 2026-12-30 |
 | The Touch | thetouch.sa (Jeddah) | Booths, modular rental stands, exhibition furniture, promoters | "Carpentry and CNC under one roof", 10+ CNC machines | IG thetouchsa, LinkedIn, X @thetouchsaa | 2026-12-30 |
 | LOOKUP / Creative Events | lookupevents.co | Booth design, build and operation, stages, tech | No factory claim | none linked | 2026-12-31 |
@@ -21,9 +21,9 @@ Each run: check at least 3 companies from the list below (rotate, oldest "last c
 | Artistic Formation (التشكيل الفني) | artisticf.com | Fibreglass planters, fountains, custom statues | "Factory", city not stated | none seen | 2026-12-29 |
 | Prolines | prolines.sa | Booths, kiosks, pavilions, furniture and AV rental; mostly a web and branding agency | "We are the factory directly" (image text), no address | IG prolines_ksa, LinkedIn, X | 2026-12-30 |
 | Mentor | mentorksa.com | Booths, events, fit-out, "fast-track construction" | no factory claim | phone only | 2026-12-31 |
-| New Plann (الخطة الحديثة) | newplann.com | Booths (custom, double-deck, aluminium systems), conference stages, CNC work, large-format print | "We own the factory and the print house", Riyadh; "100% local manufacturing" | not seen | 2026-12-29 |
+| New Plann (الخطة الحديثة) | newplann.com | Booths (custom, double-deck, aluminium systems), conference stages, CNC work, large-format print | "We own the factory and the print house", Riyadh; "100% local manufacturing" | not seen | 2027-01-02 |
 | Stand Maker Global | standmakerglobal.com | Mall and retail kiosks, stands, portable booths | "full in-house production", location not stated; Riyadh office, Dubai | | 2026-12-27 |
-| The Bang | thebangco.com | Mall kiosks, retail booths, stands, events | "kiosk manufacturer in Saudi Arabia", no facility named (Riyadh, An Noor) | | 2026-12-28 |
+| The Bang | thebangco.com | Mall kiosks, retail booths, stands, events | "kiosk manufacturer in Saudi Arabia", no facility named (Riyadh, An Noor) | | 2027-01-02 |
 | Lazulite | lazulite.ae | Mall activations (games, AI photobooths, pop-up kiosks, projection) in KSA malls | none in KSA: "our Dubai workshop" | | 2026-12-28 |
 | Team Visual Solutions | teamvisualsolutions.com | Visual merchandising, Ramadan retail displays, kiosks, shop fit-out | Dubai manufacturer, "now open in Riyadh" | | 2026-12-28 |
 | Pico (Pico Play) | blooloop.com article | Themed attractions, theming pieces, showroom and staging | "4,000-square-metre production facility" in Al-Kharj; Riyadh regional HQ | | 2026-12-31 |
@@ -123,4 +123,8 @@ Each run: check at least 3 companies from the list below (rotate, oldest "last c
 - 2027-01-01 (new): Bratek (bratek.sa): Arabic booth site built around search phrases («كلمات تبحث عنها… ننفّذها»), FAQ incl. "how much does a booth cost" (answer: depends, ask on WhatsApp), a new "round booths" product on Octanorm for "a standout presence at a considered cost"; Riyadh, Jeddah, Dammam, Khobar and abroad.
 - 2027-01-01 (new): Edge Designs (edgesa.net, Jeddah, since 2003): Arabic home page with a film, "ready before the hall fills", "one contract and one project manager" incl. venue approvals, in-house print, sections «أدلة» (guides) and «قبل أن توقّع» (before you sign); counters not filled in on the fetched copy.
 - 2027-01-01: search for new competitors (Arabic: booth and sculpture makers with a factory in Jeddah and Dammam): Bratek and Edge Designs added; Rawaj Gate (Jeddah print shop with a booth page) not added.
-
+- 2027-01-02 (pages read through Apify web-fetch): The Concept (Bahrain) home page now opens with a short facts block (who, where, what, markets, website) of the kind AI search answers quote, adds crowd management for public events in KSA, drone light shows, LED screens and furniture rental by category; FAQ: 4-6 weeks, express 10-14 days, "a tailored proposal within 24 hours on business days". Workshop still in Hidd, Bahrain.
+- 2027-01-02: Stage Up (Riyadh): home page now lets the visitor switch between three named booth projects and compare render and built photo with a slider; same form that writes a WhatsApp message (what, city, expected date, idea or space). No prices, no reply time.
+- 2027-01-02: The Bang (Riyadh): home page adds three blog articles (preparing for a Saudi trade show, exhibition stand vs standard booth, 7 stand design tips for Riyadh); counters still show placeholders; "No hidden charges", "Free quotation"; services incl. mall kiosks and corporate gifting. No prices or reply time.
+- 2027-01-02: New Plann (Riyadh): unchanged in substance since 29 Dec ("100% on time", own factory and print house, 500+ projects). Creative Circle: home page returned only a language picker to a fetch (script-built); nothing recorded.
+- 2027-01-02: search for new competitors (Arabic and English: booth builders with a factory in Riyadh, 2027): only foreign builders with per-show pages (Blueprint Exhibits: Stone and Surface Saudi Arabia 2027, SIMEC 2027, Big 5 Construct Saudi 2027) and classified ads; nothing added.
