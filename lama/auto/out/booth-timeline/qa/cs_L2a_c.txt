@@ -1,0 +1,7 @@
+heard : بعدها التصنيع في مصنعنا بالرياض
+script: بَعْدَها التَّصْنيع في مَصْنَعْنا بالرِّياض
+speech 2.13s -> 4.57s
+line match 1.0  weak words: []
+lipsync corr=+0.38 lag=-83ms mouth-open-in-silence=10% frames-without-face=52
+anchors: بعدها gap@0=0.030 gap@+0.42s=0.022 OPEN ; مصنعنا gap@0=0.043 gap@+0.42s=0.016 OPEN ; بالرياض gap@0=0.022 gap@+0.42s=0.019 OPEN
+FAIL (words ok) (LIPSYNC WRONG)

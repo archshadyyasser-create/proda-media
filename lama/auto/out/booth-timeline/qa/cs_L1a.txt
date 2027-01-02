@@ -1,0 +1,10 @@
+Your IP address has downloaded a large amount without being logged in over the last 30 days. To protect our platform health, once it reaches the max quota for anonymous downloads, downloads will be throttled or blocked. Log in to use your account's own allowance.
+heard : نبدأ بالتصميم، وما ننفذ إلا بعد اعتمادك.
+script: نِبْدَأ بالتَّصْميم… وما نِنَفِّذ إلّا بَعْد اعْتِمادَك
+speech 1.07s -> 4.79s
+line match 1.0  weak words: []
+lipsync corr=-1.00 lag=+0ms mouth-open-in-silence=0% frames-without-face=120
+  t = np.arange(len(g)) / fps; med = np.nanmedian(g); out = []
+  mins.append(float(np.nanmin(g[win])) if win.any() else 9.0)
+anchors: بالتصميم gap@0=nan gap@+0.42s=nan OPEN ; وما gap@0=nan gap@+0.42s=nan OPEN ; بعد gap@0=nan gap@+0.42s=nan OPEN
+FAIL (words ok) (LIPSYNC WRONG)

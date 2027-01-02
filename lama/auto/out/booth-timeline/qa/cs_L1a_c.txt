@@ -1,0 +1,7 @@
+heard : نبدأ بالتصميم، وما ننفذ إلا بعد اعتمادك.
+script: نِبْدَأ بالتَّصْميم… وما نِنَفِّذ إلّا بَعْد اعْتِمادَك
+speech 1.07s -> 4.79s
+line match 1.0  weak words: []
+lipsync corr=+0.10 lag=-83ms mouth-open-in-silence=45% frames-without-face=3
+anchors: بالتصميم gap@0=0.001 gap@+0.42s=0.001 closed ; وما gap@0=0.017 gap@+0.42s=0.003 OPEN ; بعد gap@0=0.016 gap@+0.42s=0.016 closed
+FAIL (words ok) (LIPSYNC WRONG)

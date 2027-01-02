@@ -1,0 +1,9 @@
+frames without face 0
+w0.66 a0.76 t0.78 t0.84 a0.90 r0.96 k1.04 i1.06 i1.12 b1.20 f1.28 i1.34 i1.40 m1.42 a1.48 w1.54 q1.65 i1.75 a1.81 k1.91 a2.17 l2.27 a2.31 a2.35 n2.39 a2.43 f2.49 s2.55 a2.65 l2.69 m2.73 a2.77 q2.85 a2.87 a2.91 s3.01 a3.09 a3.13 t3.25
+mean letter confidence 0.61
+  b at 1.20s  min lip gap 0.000 at 1.27s  closed
+  m at 1.42s  min lip gap 0.002 at 1.35s  closed
+  m at 2.73s  min lip gap 0.008 at 2.65s  closed
+curve -300:0.029 -260:0.023 -220:0.018 -180:0.024 -140:0.042 -100:0.062 -60:0.055 -20:0.040 +20:0.029 +60:0.024 +100:0.021 +140:0.018 +180:0.009 +220:-0.000 +260:-0.008 +300:-0.014
+best lip offset -80 ms (score 0.062; at 0 ms 0.033); positive = lips later than voice
+PHONE-SYNC PASS 

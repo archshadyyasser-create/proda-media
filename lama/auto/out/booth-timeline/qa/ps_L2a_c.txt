@@ -1,0 +1,9 @@
+frames without face 52
+b2.57 a2.69 d2.77 h2.87 a2.89 a2.93 a2.97 t2.99 t3.03 a3.07 s3.15 n3.23 i3.31 i3.41 a3.45 f3.49 i3.51 i3.55 m3.63 a3.67 s3.75 n3.83 a3.87 n4.01 a4.05 b4.11 i4.17 r4.21 r4.25 i4.27 y4.33 a4.39 a4.43 d4.51
+mean letter confidence 0.51
+  b at 2.57s  min lip gap 0.022 at 2.48s  OPEN
+  m at 3.63s  min lip gap 0.043 at 3.56s  OPEN
+  b at 4.11s  min lip gap 0.019 at 4.02s  OPEN
+curve -300:-0.019 -260:-0.007 -220:0.002 -180:0.017 -140:0.041 -100:0.039 -60:0.024 -20:0.005 +20:0.003 +60:-0.002 +100:-0.011 +140:-0.015 +180:-0.026 +220:-0.018 +260:-0.011 +300:-0.001
+best lip offset -120 ms (score 0.041; at 0 ms 0.002); positive = lips later than voice
+PHONE-SYNC FAIL [('b', np.float64(2.57)), ('m', np.float64(3.63)), ('b', np.float64(4.11))]

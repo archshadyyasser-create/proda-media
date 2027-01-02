@@ -1,0 +1,28 @@
+== L4 start
+asra janaah sawwaynaah arbaa w ishriin saaa fil masna w tisi saaaat fil mawqi   -238.56
+iasra janaah sawwaynaah arbaa w ishriin saaa fil masna w tisi saaaat fil mawqi   -248.65
+asraa janaah sawwaynaah arbaa w ishriin saaa fil masna w tisi saaaat fil mawqi   -242.97
+== sawwaynaah
+sawwaynaah arbaa w ishriin saaa fil masna w tisi saaaat fil mawqi   -238.56
+sawaynaah arbaa w ishriin saaa fil masna w tisi saaaat fil mawqi   -230.04
+sawwaynaa arbaa w ishriin saaa fil masna w tisi saaaat fil mawqi   -235.14
+sawwaynaahu arbaa w ishriin saaa fil masna w tisi saaaat fil mawqi   -248.01
+== arbaa
+arbaa w ishriin saaa fil masna w tisi saaaat fil mawqi   -238.56
+arbaat w ishriin saaa fil masna w tisi saaaat fil mawqi   -249.95
+arbaatun w ishriin saaa fil masna w tisi saaaat fil mawqi   -275.07
+arba w ishriin saaa fil masna w tisi saaaat fil mawqi   -231.05
+== ishriin
+ishriin saaa fil masna w tisi saaaat fil mawqi   -238.56
+ishruun saaa fil masna w tisi saaaat fil mawqi   -244.54
+ishriina saaa fil masna w tisi saaaat fil mawqi   -246.95
+== tisi
+tisi saaaat fil mawqi   -238.56
+tisa saaaat fil mawqi   -235.77
+tis saaaat fil mawqi   -234.56
+tisaat saaaat fil mawqi   -248.55
+== end
+mawqi            -238.56
+mawgi            -243.85
+mawqii           -249.29
+mawqia           -245.87

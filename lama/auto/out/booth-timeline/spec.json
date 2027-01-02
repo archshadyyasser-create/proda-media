@@ -1,0 +1,192 @@
+{
+ "shots": [
+  {
+   "file": "shots/chalk.mp4",
+   "in": 0.4166666666666667,
+   "len": 0.9,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/hook.mp4",
+   "in": 0.0,
+   "len": 2.533333333333333,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/pen.mp4",
+   "in": 0.0,
+   "len": 1.0,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/handshake.mp4",
+   "in": 0.0,
+   "len": 2.0,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/cnc.mp4",
+   "in": 0.25,
+   "len": 1.0,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/lift2.mp4",
+   "in": 0.0,
+   "len": 0.7666666666666667,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/L2a.mp4",
+   "in": 0.0,
+   "len": 1.5,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/camlock.mp4",
+   "in": 0.5,
+   "len": 0.7,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/L3a.mp4",
+   "in": 0.5833333333333334,
+   "len": 3.2,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/lights.mp4",
+   "in": 0.20833333333333334,
+   "len": 1.7,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/L4a.mp4",
+   "in": 2.0833333333333335,
+   "len": 3.8,
+   "mode": "vo",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  },
+  {
+   "file": "shots/bookend.mp4",
+   "in": 0.25,
+   "len": 2.4,
+   "mode": "sfx",
+   "ar": null,
+   "en": null,
+   "a": 0,
+   "b": 0,
+   "zoom": null
+  }
+ ],
+ "extra": [
+  [
+   0,
+   "نبدأ بالتصميم…",
+   "We start with the design",
+   3.06,
+   4.08
+  ],
+  [
+   0,
+   "وما ننفّذ إلا بعد اعتمادك",
+   "and build nothing until you approve",
+   4.4,
+   6.36
+  ],
+  [
+   0,
+   "بعدها التصنيع في مصنعنا بالرياض",
+   "Then fabrication in our Riyadh factory",
+   6.5,
+   8.48
+  ],
+  [
+   0,
+   "والتركيب في موقعك على نفس المقاسات",
+   "And installation on site, to the same measurements",
+   10.436666666666666,
+   13.156666666666666
+  ],
+  [
+   0,
+   "أسرع جناح سوّيناه:",
+   "Our fastest booth:",
+   13.696666666666667,
+   14.956666666666667
+  ],
+  [
+   0,
+   "٢٤ ساعة في المصنع",
+   "24 hours in the factory",
+   15.246666666666666,
+   16.836666666666666
+  ],
+  [
+   0,
+   "و٩ ساعات في الموقع",
+   "9 hours on site",
+   17.046666666666667,
+   18.436666666666667
+  ]
+ ],
+ "dialog": "dialog.wav",
+ "music": "/tmp/mus_bt.wav",
+ "endcard": "endcard.mp4",
+ "endcard_len": 4.4,
+ "loud_shot": 1
+}

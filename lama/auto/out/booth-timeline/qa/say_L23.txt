@@ -1,0 +1,36 @@
+== L3 full (untrimmed) start
+wat tarkiib fii mawqiak alaa nafs al maqaasaat   -130.54
+uwat tarkiib fii mawqiak alaa nafs al maqaasaat   -137.78
+iwat tarkiib fii mawqiak alaa nafs al maqaasaat   -136.52
+mwat tarkiib fii mawqiak alaa nafs al maqaasaat   -133.42
+== L3 trimmed start
+HTTP Error 429 thrown while requesting GET https://huggingface.co/api/models/MahmoudAshraf/mms-300m-1130-forced-aligner/tree/main/additional_chat_templates
+Rate limited. Waiting 18.0s before retry [Retry 1/5].
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+wat tarkiib fii mawqiak alaa nafs al maqaasaat   -118.03
+uwat tarkiib fii mawqiak alaa nafs al maqaasaat   -128.86
+iwat tarkiib fii mawqiak alaa nafs al maqaasaat   -129.13
+== L3 mawqiak
+mawqiak alaa nafs al maqaasaat   -118.03
+mawqiik alaa nafs al maqaasaat   -124.63
+mawqiuk alaa nafs al maqaasaat   -125.98
+mawgiak alaa nafs al maqaasaat   -123.28
+== L3 end
+maqaasaat        -118.03
+magaasaat        -122.34
+maqaasaati       -128.10
+miqaasaat        -123.17
+== L2 start
+badhaa at tasniia fii masnana bir riyaad   -125.53
+ibadhaa at tasniia fii masnana bir riyaad   -136.77
+badahaa at tasniia fii masnana bir riyaad   -130.51
+== L2 masnana
+masnana bir riyaad   -125.53
+masnaana bir riyaad   -127.08
+masanana bir riyaad   -133.78
+masnanaa bir riyaad   -130.93
+== L2 riyaad
+bir riyaad       -125.53
+bil riyaad       -117.98
+bi riyaad        -120.52
+biriyaadi        -130.93

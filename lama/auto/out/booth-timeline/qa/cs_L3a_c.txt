@@ -1,0 +1,8 @@
+heard : والتركيب في موقعك على نفس المقاسات.
+script: والتَّرْكيب في مَوْقِعَك على نَفْس المَقاسات
+speech 0.00s -> 3.46s
+line match 1.0  weak words: []
+lipsync corr=+0.34 lag=+125ms mouth-open-in-silence=33% frames-without-face=0
+anchors: موقعك gap@0=0.002 gap@+0.42s=0.074 closed ; المقاسات gap@0=0.008 gap@+0.42s=0.068 closed
+lips ok by bilabial anchors (corr is unreliable on this clip) - still LOOK at the frames
+PASS (words ok) (lips ok)

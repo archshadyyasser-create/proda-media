@@ -1,0 +1,8 @@
+heard : أسرع جناح سوينة 24 ساعة في المصنع وتسع ساعات في الموقع.
+script: أَسْرَع جَناح سَوَّيْناه: أَرْبَعَة وعِشْرين ساعَة في المَصْنَع، وتِسِع ساعات في المَوْقِع
+speech 0.14s -> 5.18s
+line match 0.99  weak words: []
+lipsync corr=+0.26 lag=-83ms mouth-open-in-silence=29% frames-without-face=0
+anchors: المصنع gap@0=0.000 gap@+0.42s=0.010 closed ; الموقع gap@0=0.002 gap@+0.42s=0.002 closed
+lips ok by bilabial anchors (corr is unreliable on this clip) - still LOOK at the frames
+PASS (words ok) (lips ok)
