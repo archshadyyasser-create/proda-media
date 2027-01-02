@@ -2212,7 +2212,7 @@
    "pillar": "معارض",
    "title_ar": "كم ياخذ تنفيذ الجناح؟",
    "title_en": "How long does a booth take?",
-   "status": "in_progress",
+   "status": "scheduled",
    "shots": [
     {
      "sec": 4,
@@ -2255,8 +2255,8 @@
      "sub_en": "Our fastest: 24 hours to build, 9 hours to install"
     }
    ],
-   "slot": "2027-01-24",
-   "note": "Moved 18->24 Dec on 15 Dec: booth-3-mistakes took 18 Dec; 24 Dec has no booth post on D-1/D/D+1. | Calendar rebuilt 16 Dec (Shady): slot 2026-12-24 -> 2026-12-28, 18:00. | 21 Dec: slot 2026-12-28 -> 2027-01-24, 18:00, because Shady approved real-footage factory reels on 25, 27, 28, 30, 31 Dec. | 1 Jan run B leftovers (PREPPED): 4 inserts pulled to lama/auto/out/booth-timeline/shots/ and looked at: hook.mp4 (4 s, /u/0 project bb2f339b, start/end frames: empty taped plot at night -> finished white curved island booth at dawn, crew in black work tops time-lapse; good, no logos or text), crew.mp4 (3 s, /u/1 project 2ff95830: one worker in black vest on the taped plot, five more walk in and line up; good), chalk.mp4 (3 s, /u/0: chalk-line snap; use only 0.4-1.3 s, the dust grows into an unreal blue smoke cloud after 1.5 s), cnc.mp4 (3 s, /u/1: CNC bit cutting a curved white MDF panel, chips fly; good, bit moves little). Camera note: the hook is eye-level-ish from ~3 m, not the 6 m gallery angle in the plan; bookend must reuse the hook's last frame. Also from /u/4 (project 7f6c15e5, 45 credits) and /u/2 (project 1ddde837, 12): pen.mp4 (hand ticks the printed elevation; the monitor shows a CAD screen, check for readable UI text at full size), lift.mp4 (two workers in black vests set the curved white panel on a trolley, camera slides; good), camlock.mp4 (hex key turns in a cam-lock; weak, the seam barely closes), tape.mp4 (tape blade held then retracts; use 0-1 s), lights.mp4 (top-down lights-on; lights come on ~0.7 s, BUT the booth layout differs from the hook booth: cut it very short or redo from the hook frame), bookend.mp4 (4 s, same locked frame as the hook's end, opening morning, visitors in thobes, abayas and suits seen from behind walk in; good; made from frames/hook_end.jpg). Still needed: 3 Lama takes (look E: design studio turn, factory walk from behind, closer at the booth); no Lama take made yet, so line QA is all still to do.",
+   "slot": "2027-02-06",
+   "note": "Moved 18->24 Dec on 15 Dec: booth-3-mistakes took 18 Dec; 24 Dec has no booth post on D-1/D/D+1. | Calendar rebuilt 16 Dec (Shady): slot 2026-12-24 -> 2026-12-28, 18:00. | 21 Dec: slot 2026-12-28 -> 2027-01-24, 18:00, because Shady approved real-footage factory reels on 25, 27, 28, 30, 31 Dec. | 1 Jan run B leftovers (PREPPED): 4 inserts pulled to lama/auto/out/booth-timeline/shots/ and looked at: hook.mp4 (4 s, /u/0 project bb2f339b, start/end frames: empty taped plot at night -> finished white curved island booth at dawn, crew in black work tops time-lapse; good, no logos or text), crew.mp4 (3 s, /u/1 project 2ff95830: one worker in black vest on the taped plot, five more walk in and line up; good), chalk.mp4 (3 s, /u/0: chalk-line snap; use only 0.4-1.3 s, the dust grows into an unreal blue smoke cloud after 1.5 s), cnc.mp4 (3 s, /u/1: CNC bit cutting a curved white MDF panel, chips fly; good, bit moves little). Camera note: the hook is eye-level-ish from ~3 m, not the 6 m gallery angle in the plan; bookend must reuse the hook's last frame. Also from /u/4 (project 7f6c15e5, 45 credits) and /u/2 (project 1ddde837, 12): pen.mp4 (hand ticks the printed elevation; the monitor shows a CAD screen, check for readable UI text at full size), lift.mp4 (two workers in black vests set the curved white panel on a trolley, camera slides; good), camlock.mp4 (hex key turns in a cam-lock; weak, the seam barely closes), tape.mp4 (tape blade held then retracts; use 0-1 s), lights.mp4 (top-down lights-on; lights come on ~0.7 s, BUT the booth layout differs from the hook booth: cut it very short or redo from the hook frame), bookend.mp4 (4 s, same locked frame as the hook's end, opening morning, visitors in thobes, abayas and suits seen from behind walk in; good; made from frames/hook_end.jpg). Still needed: 3 Lama takes (look E: design studio turn, factory walk from behind, closer at the booth); no Lama take made yet, so line QA is all still to do. | 2 Jan run A: FINISHED. Lama takes L1-L4 (look E), handshake + lift2 (PRODA vest logo from the logo ref) inserts; crew/lift/tape/truck not used (crew and old lift vests had no PRODA logo). SAME-TOPIC: 24 Jan had the 25 Jan LinkedIn Dal coffee post about booth hospitality on D+1, and 26-29 Jan / 1-3 Feb all have booth posts next door, so moved 24 Jan -> 6 Feb (5 Feb sizes reel, 7 Feb sizes LinkedIn: no booth subject). architects-office moved 6 Feb -> 11 Feb.",
    "look": "E",
    "director_notes": {
     "written": "2026-12-31 by the ad-study task (DIRECTING.md lessons 20-23 of 31 Dec, plus lessons 7, 11, 12, base rules, RUNBOOK 0b/0e/0f/0g). Suggested shot plan for the production run; every take still goes through RUNBOOK 0d.",
@@ -2406,6 +2406,11 @@
     "sound": "Three steps (lesson 8 and lesson 20): chalk snap alone on the opener; pen tick in the design step; percussion enters on the CNC cut; cam-lock click; full bed on the top-down lights-on. Original or library music only (tools/lama/music).",
     "budget": "Inserts (3 s Omni Flash from free Nano Banana frames, RUNBOOK 0e): chalk snap, hook time-lapse (start/end frames), pen tick, CNC, panel lift, cam lock, crew assembles, tape measure, top-down lights-on, bookend = 10. Shots 13 and 14 reuse second takes of shot 6 and the hook. Make the bookend from the hook's end frame edited to morning with visitors in Nano Banana. Lama takes: 3 (design studio turn, factory walk from behind, closer at the booth). Spend credits first on the hook time-lapse and the crew-assembles shot.",
     "rules_check": "Product (the booth, its parts, the factory, the crew) is the main subject in 12 of 15 shots; Lama moves in all three of her shots (walks and turns, walks from behind, turns to camera), two are wide or full body, only one face shot (RUNBOOK 0g); every worker in a black PRODA vest, logos soft; factory = «مصنع»; no client names, logos or readable text on the booth, screen, drawing or tablet; no Christmas or winter imagery (white walls with warm wood, no red-green pairs, no snow); numbers only 24 h and 9 h, which are on the confirmed list."
+   },
+   "scheduled": {
+    "reel": "2027-02-06 18:00 IG REEL + TikTok + YT Short, Metricool 498750565",
+    "story": "2027-02-06 18:30, Metricool 498750823",
+    "linkedin": "2027-02-06 11:00, Metricool 498750872"
    }
   },
   {
@@ -2414,7 +2419,7 @@
    "pillar": "مجسمات",
    "title_ar": "فوم ولا فايبر؟",
    "title_en": "Foam or fiberglass?",
-   "status": "todo",
+   "status": "prepped",
    "shots": [
     {
      "sec": 4,
@@ -2458,7 +2463,7 @@
     }
    ],
    "slot": "2027-01-26",
-   "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-26 -> 2026-12-30, 18:00. | 21 Dec: slot 2026-12-30 -> 2027-01-26, 18:00, because Shady approved real-footage factory reels on 25, 27, 28, 30, 31 Dec.",
+   "note": "Calendar rebuilt 16 Dec (Shady): slot 2026-12-26 -> 2026-12-30, 18:00. | 21 Dec: slot 2026-12-30 -> 2027-01-26, 18:00, because Shady approved real-footage factory reels on 25, 27, 28, 30, 31 Dec. | 2 Jan run A leftovers (PREPPED, /u/3 sh.yasser project 61fee89f): knock_foam.mp4 (3 s, gloved knuckles knock twice on raw white foam crescent, macro) in lama/auto/out/foam-vs-fiberglass/shots/; the gold fiberglass knock START FRAME (same macro framing, free image) is in the same Flow project, not animated yet (no credits left). WARNING: 25 Jan 18:00 Dal reel «وش داخل المجسم؟» (steel, foam, fiberglass, paint layers) + 28 Jan LinkedIn of the same = same subject as this idea: move this reel off 26 Jan before scheduling.",
    "look": "C",
    "director_notes": {
     "written": "2027-01-01 by the ad-study task (DIRECTING.md lessons 24-27 of 1 Jan 2027, plus lessons 8, 17, 18, 20, 21, base rules, RUNBOOK 0b/0e/0f/0g). Suggested shot plan for the production run; every take still goes through RUNBOOK 0d.",
@@ -2787,7 +2792,7 @@
    "title_en": "Your new office, from the first wall to the last chair",
    "status": "todo",
    "look": "B",
-   "slot": "2027-02-06",
+   "slot": "2027-02-11",
    "shots": [
     {
      "sec": 4,
@@ -2830,7 +2835,7 @@
      "sub_en": "PRODA Architects"
     }
    ],
-   "note": "Written 1 Jan 2027 by Lama run B (fewer than 5 todo ideas left). Lines pass line_check (tashkeel as written). Slot is a proposal: check CALENDAR.md, Ramadan times (9-21 Feb posts at 21:30) and the same-topic rule before scheduling. Follow RUNBOOK 0b/0e/0f/0g: product first, motion inserts, one Lama close-up at most."
+   "note": "Written 1 Jan 2027 by Lama run B (fewer than 5 todo ideas left). Lines pass line_check (tashkeel as written). Slot is a proposal: check CALENDAR.md, Ramadan times (9-21 Feb posts at 21:30) and the same-topic rule before scheduling. Follow RUNBOOK 0b/0e/0f/0g: product first, motion inserts, one Lama close-up at most. | 2 Jan: slot 6 Feb -> 11 Feb (tentative; booth-timeline took 6 Feb). Check SAME-TOPIC before scheduling."
   },
   {
    "n": 26,
