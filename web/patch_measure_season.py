@@ -6,6 +6,9 @@
 2. Season swap: Ramadan, Founding Day and Eid first on /malls/ and /ar/malls/ (Winter moved last);
    Winter tile taken off the mall-catalogue grid of both home pages (4 tiles, Ramadan first);
    new /malls/ meta and og descriptions without "Winter"; og:image Ramadan; JSON-LD Service on /malls/.
+3. Speed promise (Shady, 2 Jan 2027: "48 ساعة لاي حاجة"): the call-to-action line of the home, malls,
+   sculptures, character, Ramadan kiosk, stand-cost and every show page says PRODA replies with a first
+   design or a quote within 48 hours (exact-string edits, EN and AR).
 
 Run inside a clone of archshadyyasser-create/proda-site (the only approved way to publish, see
 web/PUBLISHING.md):  python3 patch_measure_season.py public [--gsc TOKEN]
@@ -28,6 +31,41 @@ HOME_GRID_TEXT = {
 }
 GRID4_CSS = ('<style>.mlg.m4{grid-template-columns:repeat(4,minmax(0,1fr))}'
              '@media(max-width:900px){.mlg.m4{grid-template-columns:1fr 1fr}.mlg.m4 a:first-child{grid-column:auto}}</style>')
+W48_EN = ' We reply within 48 hours with a first design or a quote.'
+W48_AR = ' ونرد عليك خلال ٤٨ ساعة بأول تصميم أو عرض سعر.'
+PROMISE = [
+    ('and we will come back with the next step.', 'and within 48 hours we come back with a first design or a quote.'),
+    ('ونرجع لك بالخطوة الجاية.', 'ونرجع لك خلال 48 ساعة بأول تصميم أو عرض سعر.'),
+    ('Send a photo and the size of the atrium on WhatsApp, or visit our factory in Al Sulay, Riyadh.',
+     'Send a photo and the size of the atrium on WhatsApp, or visit our factory in Al Sulay, Riyadh.' + W48_EN),
+    ('أرسلوا صورة الساحة ومقاسها على الواتساب، أو زورونا في المصنع بحي السلي في الرياض.',
+     'أرسلوا صورة الساحة ومقاسها على الواتساب، أو زورونا في المصنع بحي السلي في الرياض. ونرد عليكم خلال ٤٨ ساعة بأول تصميم أو عرض سعر.'),
+    ('Send a photo of the space, a rough size and your idea on WhatsApp, or visit our factory in Al Sulay, Riyadh.',
+     'Send a photo of the space, a rough size and your idea on WhatsApp, or visit our factory in Al Sulay, Riyadh.' + W48_EN),
+    ('أرسل صورة المكان والمقاس التقريبي والفكرة على الواتساب، أو زورنا في المصنع بحي السلي في الرياض.',
+     'أرسل صورة المكان والمقاس التقريبي والفكرة على الواتساب، أو زورنا في المصنع بحي السلي في الرياض.' + W48_AR),
+    ('Message us on WhatsApp and we send a concept and an offer.', 'Message us on WhatsApp and we send a concept and an offer within 48 hours.'),
+    ('كلّمنا على الواتساب ونرسل لك تصور وعرض.', 'كلّمنا على الواتساب ونرسل لك تصور وعرض خلال ٤٨ ساعة.'),
+    ('Tell us about your space and we open WhatsApp with your message ready to send.',
+     'Tell us about your space and we open WhatsApp with your message ready to send.' + W48_EN),
+    ('عطنا تفاصيل مساحتك، ونفتح لك واتساب ورسالتك جاهزة للإرسال.', 'عطنا تفاصيل مساحتك، ونفتح لك واتساب ورسالتك جاهزة للإرسال.' + W48_AR),
+    ('Pick your stand size and show, and we will open WhatsApp with your message ready to send.',
+     'Pick your stand size and show, and we will open WhatsApp with your message ready to send.' + W48_EN),
+    ('اختر مقاس جناحك واسم المعرض، ونفتح لك واتساب ورسالتك جاهزة للإرسال.', 'اختر مقاس جناحك واسم المعرض، ونفتح لك واتساب ورسالتك جاهزة للإرسال.' + W48_AR),
+    ('On WhatsApp or by email: the stand size, its position in the hall plan, and what you want to show.',
+     'On WhatsApp or by email: the stand size, its position in the hall plan, and what you want to show.' + W48_EN),
+    ('على الواتساب أو الإيميل: مساحة الجناح، ومكانه في مخطط القاعة، ووش تبي تعرض.',
+     'على الواتساب أو الإيميل: مساحة الجناح، ومكانه في مخطط القاعة، ووش تبي تعرض.' + W48_AR),
+]
+
+
+def add_promise(t):
+    for old, new in PROMISE:
+        if new not in t:
+            t = t.replace(old, new)
+    return t
+
+
 ORDER = ['ramadan', 'founding', 'eid', 'fanzone', 'winter']
 
 
@@ -97,6 +135,7 @@ def main():
             t = swap_home(t, 'en' if rel == 'index.html' else 'ar')
             if gsc and 'google-site-verification' not in t:
                 t = t.replace('<head>', '<head><meta name="google-site-verification" content="%s">' % gsc, 1)
+        t = add_promise(t)
         t = add_tracker(t)
         if t != t0:
             f.write_text(t, encoding='utf-8')
